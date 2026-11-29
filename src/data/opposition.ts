@@ -4749,6 +4749,20 @@ const bariReferenceMatches = [
     date: '2026-11-24',
     videoFile: 'https://vimeo.com/1250467789/c6369f5be6',
   },
+  {
+    id: 'bari-ref-spezia',
+    title: {
+      en: 'Spezia vs Bari 3–4',
+      it: 'Spezia vs Bari 3–4',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 10',
+      it: 'Primavera 2 · Giornata 10',
+    },
+    score: '3–4',
+    date: '2026-11-28',
+    videoFile: 'https://vimeo.com/1250987720/24e53476c0',
+  },
 ] as const;
 
 const bariStudioReports = [

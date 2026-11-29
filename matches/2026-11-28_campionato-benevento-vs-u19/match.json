@@ -36,7 +36,10 @@
     "colorClass": "u19",
     "logo": "napoli-logo.png"
   },
-  "score": null,
+  "score": {
+    "home": 3,
+    "away": 0
+  },
   "goals": [],
   "timeline": [],
   "formations": [],
@@ -44,5 +47,180 @@
   "teamStats": [],
   "goalkeepers": [],
   "clips": [],
-  "analysisVideos": []
+  "analysisVideos": [
+    {
+      "id": "gps-report-1h",
+      "title": {
+        "en": "K-Sport GPS report — 1st half",
+        "it": "Report GPS K-Sport — 1° tempo"
+      },
+      "description": {
+        "en": "SSC Napoli Primavera K-Sport 1st-half GPS analytics vs Benevento (10 players, 4 pages).",
+        "it": "Report GPS 1° tempo K-Sport SSC Napoli Primavera vs Benevento (10 giocatori, 4 pagine)."
+      },
+      "videoFile": "gps/Report_GPS_1H_BENEVENTO-NAPOLI_2026_11_28.pdf",
+      "kind": "pdf",
+      "tags": [
+        "pdf",
+        "gps",
+        "physical"
+      ]
+    }
+  ],
+  "vimeo": {
+    "folderId": "31449872",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31449872",
+    "lastSyncedAt": "2026-11-29T10:47:07.499Z"
+  },
+  "video": {
+    "fullMatch": "https://vimeo.com/1250985438/9dee468a31",
+    "notes": {
+      "en": "Full match hosted on Vimeo.",
+      "it": "Partita intera su Vimeo."
+    }
+  },
+  "gpsStats": [
+    {
+      "half": {
+        "en": "GPS — 1st Half",
+        "it": "GPS — 1° Tempo"
+      },
+      "summary": {
+        "en": "Chiummariello led distance (5965 m) and density (120 m/min, tied with De Stefano). Melnyk high intensity (>16 km/h: 1223 m) and decelerations (49). De Stefano 20–24 km/h (363.28 m) and metabolic power (11.0 W/kg). Santella sprint (333.88 m >24 km/h). Pereyra top speed (32.52 km/h). Esposito accelerations (36). Favicchio recovery (75.23%). 1H average of the 10 players tracked: 5398 m.",
+        "it": "Chiummariello distanza (5965 m) e densità (120 m/min, a pari con De Stefano). Melnyk alta intensità (>16 km/h: 1223 m) e decelerazioni (49). De Stefano 20–24 km/h (363,28 m) e potenza metabolica (11,0 W/kg). Santella sprint (333,88 m >24 km/h). Pereyra velocità max (32,52 km/h). Esposito accelerazioni (36). Favicchio recovery (75,23%). Media 1° tempo dei 10 giocatori monitorati: 5398 m."
+      },
+      "players": [
+        {
+          "player": "Chiummariello",
+          "totalDistanceM": 5965,
+          "distancePerMin": 120,
+          "distanceOver16KmhM": 1070,
+          "distance20to24KmhM": 220.68,
+          "distanceOver24KmhM": 80.63,
+          "metabolicPowerWkg": 10.9,
+          "accelerationsOver3": 27,
+          "decelerationsUnder3": 31,
+          "maxSpeedKmh": 29.65,
+          "recoveryPct": 62.23
+        },
+        {
+          "player": "De Stefano",
+          "totalDistanceM": 5883,
+          "distancePerMin": 120,
+          "distanceOver16KmhM": 1185,
+          "distance20to24KmhM": 363.28,
+          "distanceOver24KmhM": 165.28,
+          "metabolicPowerWkg": 11,
+          "accelerationsOver3": 28,
+          "decelerationsUnder3": 31,
+          "maxSpeedKmh": 31.42,
+          "recoveryPct": 63.94
+        },
+        {
+          "player": "Melnyk",
+          "totalDistanceM": 5810,
+          "distancePerMin": 116,
+          "distanceOver16KmhM": 1223,
+          "distance20to24KmhM": 339.69,
+          "distanceOver24KmhM": 273.99,
+          "metabolicPowerWkg": 10.9,
+          "accelerationsOver3": 26,
+          "decelerationsUnder3": 49,
+          "maxSpeedKmh": 31.4,
+          "recoveryPct": 66.28
+        },
+        {
+          "player": "Santella",
+          "totalDistanceM": 5593,
+          "distancePerMin": 111,
+          "distanceOver16KmhM": 1097,
+          "distance20to24KmhM": 253.39,
+          "distanceOver24KmhM": 333.88,
+          "metabolicPowerWkg": 10.1,
+          "accelerationsOver3": 17,
+          "decelerationsUnder3": 20,
+          "maxSpeedKmh": 32.4,
+          "recoveryPct": 68.76
+        },
+        {
+          "player": "Baridò",
+          "totalDistanceM": 5508,
+          "distancePerMin": 115,
+          "distanceOver16KmhM": 825,
+          "distance20to24KmhM": 205.59,
+          "distanceOver24KmhM": 18.99,
+          "metabolicPowerWkg": 10.1,
+          "accelerationsOver3": 16,
+          "decelerationsUnder3": 13,
+          "maxSpeedKmh": 26.51,
+          "recoveryPct": 67.02
+        },
+        {
+          "player": "Pereyra",
+          "totalDistanceM": 5315,
+          "distancePerMin": 104,
+          "distanceOver16KmhM": 784,
+          "distance20to24KmhM": 221,
+          "distanceOver24KmhM": 112.23,
+          "metabolicPowerWkg": 9.7,
+          "accelerationsOver3": 29,
+          "decelerationsUnder3": 32,
+          "maxSpeedKmh": 32.52,
+          "recoveryPct": 74.37
+        },
+        {
+          "player": "Esposito",
+          "totalDistanceM": 5129,
+          "distancePerMin": 104,
+          "distanceOver16KmhM": 962,
+          "distance20to24KmhM": 280.35,
+          "distanceOver24KmhM": 144.98,
+          "metabolicPowerWkg": 9.6,
+          "accelerationsOver3": 36,
+          "decelerationsUnder3": 27,
+          "maxSpeedKmh": 29.35,
+          "recoveryPct": 74.17
+        },
+        {
+          "player": "Favicchio",
+          "totalDistanceM": 5009,
+          "distancePerMin": 102,
+          "distanceOver16KmhM": 1050,
+          "distance20to24KmhM": 342.13,
+          "distanceOver24KmhM": 152.66,
+          "metabolicPowerWkg": 9.8,
+          "accelerationsOver3": 25,
+          "decelerationsUnder3": 41,
+          "maxSpeedKmh": 29.51,
+          "recoveryPct": 75.23
+        },
+        {
+          "player": "Natale",
+          "totalDistanceM": 4896,
+          "distancePerMin": 97,
+          "distanceOver16KmhM": 593,
+          "distance20to24KmhM": 109.64,
+          "distanceOver24KmhM": 83.82,
+          "metabolicPowerWkg": 8.9,
+          "accelerationsOver3": 14,
+          "decelerationsUnder3": 20,
+          "maxSpeedKmh": 28.61,
+          "recoveryPct": 73.71
+        },
+        {
+          "player": "Zappalà",
+          "totalDistanceM": 4871,
+          "distancePerMin": 98,
+          "distanceOver16KmhM": 712,
+          "distance20to24KmhM": 220.84,
+          "distanceOver24KmhM": 121.13,
+          "metabolicPowerWkg": 9.4,
+          "accelerationsOver3": 25,
+          "decelerationsUnder3": 32,
+          "maxSpeedKmh": 30.36,
+          "recoveryPct": 72.38
+        }
+      ]
+    }
+  ]
 }

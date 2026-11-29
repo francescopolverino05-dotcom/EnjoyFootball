@@ -19,7 +19,7 @@
     "it": "Video su Vimeo — esegui npm run sync-vimeo -- --training 2026-11-23_lunedi"
   },
   "video": {
-    "fullSession": "https://vimeo.com/1250652507/e7777e9b84",
+    "fullSession": "https://vimeo.com/1250652765/4fb133da48",
     "notes": {
       "en": "Synced from Vimeo after upload.",
       "it": "Sincronizzato da Vimeo dopo il caricamento."
@@ -126,7 +126,7 @@
   "vimeo": {
     "folderId": "31435830",
     "folderUrl": "https://vimeo.com/user/170593333/folder/31435830",
-    "lastSyncedAt": "2026-11-27T15:56:59.249Z"
+    "lastSyncedAt": "2026-11-29T10:47:06.410Z"
   },
   "setPieces": {
     "parts": [
