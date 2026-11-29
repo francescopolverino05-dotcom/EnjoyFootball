@@ -102,7 +102,7 @@ export default function OpponentPage() {
           label: f.label,
           system: f.system,
           players: isPrimavera2TeamId(opponent.id)
-            ? applyPrimavera2PitchNumbers(f.players)
+            ? applyPrimavera2PitchNumbers(f.players, f.system)
             : f.players,
           subs: parseSubs(typeof f.notes === 'string' ? f.notes : f.notes?.en, f.players, opponent.squad),
         }))
@@ -118,7 +118,7 @@ export default function OpponentPage() {
                 ? opponent.starters
                 : placeholderPlayersForSystem(system, opponent.id);
               return isPrimavera2TeamId(opponent.id)
-                ? applyPrimavera2PitchNumbers(raw)
+                ? applyPrimavera2PitchNumbers(raw, system)
                 : raw;
             })(),
           };

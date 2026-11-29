@@ -61,21 +61,54 @@ export function roleForPrimavera2Shirt(
 }
 
 /**
+ * Bari 4-3-1-2 (rombo) pitch numbers. Only this system uses this map;
+ * the default P2 map stays 4-3-3 (LCM 8, RCM 10, no CAM/LST/RST).
+ */
+export const PRIMAVERA2_4312_POSITION_SHIRT: Record<string, number> = {
+  GK: 1,
+  RB: 2,
+  LB: 3,
+  CDM: 4,
+  RCB: 5,
+  LCB: 6,
+  RCM: 7,
+  CAM: 8,
+  RST: 9,
+  LCM: 10,
+  LST: 11,
+};
+
+export function isPrimavera24312System(system?: string | null): boolean {
+  if (!system) return false;
+  const key = system.trim().replace(/–/g, '-');
+  return key === '1-4-3-1-2' || key === '4-3-1-2';
+}
+
+/**
  * Shirt for a P2 pitch/depth slot. `null` when the role is not in the map
  * (shown as a blank token; PitchPlayer.number uses 0 for the same).
+ * Pass the formation system so 4-3-1-2 (Bari, currently the only user)
+ * gets screenshot numbers instead of the default 4-3-3 map.
  */
 export function shirtNumberForPrimavera2Role(
-  role: string | undefined | null
+  role: string | undefined | null,
+  system?: string | null
 ): number | null {
   if (!role) return null;
-  return PRIMAVERA2_POSITION_SHIRT[role.trim().toUpperCase()] ?? null;
+  const map = isPrimavera24312System(system)
+    ? PRIMAVERA2_4312_POSITION_SHIRT
+    : PRIMAVERA2_POSITION_SHIRT;
+  return map[role.trim().toUpperCase()] ?? null;
 }
 
 /** Replace XI/starter numbers with the P2 position map (0 = unmapped / blank). */
-export function applyPrimavera2PitchNumbers(players: PitchPlayer[]): PitchPlayer[] {
+export function applyPrimavera2PitchNumbers(
+  players: PitchPlayer[],
+  system?: string | null
+): PitchPlayer[] {
   return players.map((player) => {
     const role = roleForPrimavera2Shirt(player);
-    const number = shirtNumberForPrimavera2Role(role) ?? 0;
+    const number = shirtNumberForPrimavera2Role(role, system) ?? 0;
     return { ...player, number };
   });
 }

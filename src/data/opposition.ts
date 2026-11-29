@@ -985,111 +985,48 @@ if (villarreal) {
 }
 
 /**
- * Bari XI — 4-3-1-2 rombo (shirt slots RTL: 1; 2-5-6-3; 7-4-8; 10; 9-11).
- * Sources: Salernitana tabellino · Latina distinta · TM 5014172 Ascoli · TM 5014185 Palermo MD3 · TM 4913072 Palermo Coppa.
- * (LCB is #6 De Lucia on sheets; CDM is #4 Mundo — not a second #4 in the back.)
+ * Bari usual XI and depth — 4-3-1-2 rombo (1 GK; 2 RB, 5 RCB, 6 LCB, 3 LB;
+ * 10 LCM, 4 CDM, 7 RCM; 8 CAM; 11 LST, 9 RST). Numbers are by position, not
+ * real shirts. Last 7 distinte (Napoli 17/10–Spezia 28/11); Spezia one-off
+ * numbers omitted from those slots (Valoroso #3, Legrottaglie #7, Mundo #10,
+ * Felice #8) and not remapped.
  */
 const bari = OPPONENTS.find((o) => o.id === 'bari');
 if (bari) {
   bari.formationSystem = '1-4-3-1-2';
-  // Coppa Italia (2 Dec 2026): old scouted XIs cleared — updated formations coming.
-  bari.starters = [];
+  // Coppa Italia (2 Dec 2026): last-match scouted XIs stay cleared; usual XI is in starters.
+  bari.starters = [
+    { number: 1, name: 'Mezzapesa', role: 'GK', teamId: 'bari', isGk: true, top: '10%', left: '50%' },
+    { number: 2, name: 'Dimonte', role: 'RB', teamId: 'bari', top: '26%', left: '18%' },
+    { number: 5, name: 'Caputo', role: 'RCB', teamId: 'bari', top: '24%', left: '38%' },
+    { number: 6, name: 'De Lucia', role: 'LCB', teamId: 'bari', top: '24%', left: '62%' },
+    { number: 3, name: 'Legrottaglie', role: 'LB', teamId: 'bari', top: '26%', left: '82%' },
+    { number: 7, name: 'Valoroso', role: 'RCM', teamId: 'bari', top: '45%', left: '28%' },
+    { number: 4, name: 'Pizzo', role: 'CDM', teamId: 'bari', top: '42%', left: '50%' },
+    { number: 10, name: 'Campagna', role: 'LCM', teamId: 'bari', top: '45%', left: '72%' },
+    { number: 8, name: 'Grimaldi', role: 'CAM', teamId: 'bari', top: '60%', left: '50%' },
+    { number: 9, name: 'Scifoni', role: 'RST', teamId: 'bari', top: '75%', left: '38%' },
+    { number: 11, name: 'Keita', role: 'LST', teamId: 'bari', top: '75%', left: '62%' },
+  ];
   bari.scoutedFormations = [];
-  /** Depth kept as a working sheet until new Coppa scouted XIs land. */
   bari.squadDepth = {
     system: '1-4-3-1-2',
     note: {
-      en: 'Previous scouted XIs cleared for Coppa Italia (2 Dec 2026). Depth sheet retained until updated formations are added.',
-      it: 'Formazioni scoutate precedenti rimosse per la Coppa Italia (2 dic 2026). Depth chart mantenuto finché non arrivano le nuove XI.',
+      en: 'Last 7 matches (Napoli 17/10, Pescara 24/10, Torino Coppa 27/10, Pisa 1/11, Monopoli 7/11, Catanzaro 21/11, Spezia 28/11) from the distinte, mapped to 4-3-1-2. Spezia one-off numbers omitted from those slots (Valoroso #3, Legrottaglie #7, Mundo #10, Felice #8). Order = most starts in that slot.',
+      it: 'Ultime 7 partite (Napoli 17/10, Pescara 24/10, Torino Coppa 27/10, Pisa 1/11, Monopoli 7/11, Catanzaro 21/11, Spezia 28/11) dalle distinte, mappate sul 4-3-1-2. Numeri eccezionali dello Spezia esclusi da quei ruoli (Valoroso n. 3, Legrottaglie n. 7, Mundo n. 10, Felice n. 8). Ordine = più titolari in quel ruolo.',
     },
     slots: [
-      {
-        role: 'GK',
-        top: '10%',
-        left: '50%',
-        players: [
-          { name: 'Mezzapesa', starts: 3 },
-          { name: 'Cipolla', starts: 1 },
-          { name: 'Falbo', starts: 1 },
-        ],
-      },
-      {
-        role: 'RB',
-        top: '26%',
-        left: '18%',
-        players: [{ name: 'Emiliano', starts: 5 }],
-      },
-      {
-        role: 'RCB',
-        top: '24%',
-        left: '38%',
-        players: [{ name: 'Dimonte', starts: 5 }],
-      },
-      {
-        role: 'LCB',
-        top: '24%',
-        left: '62%',
-        players: [{ name: 'De Lucia', starts: 5 }],
-      },
-      {
-        role: 'LB',
-        top: '26%',
-        left: '82%',
-        players: [
-          { name: 'Legrottaglie', starts: 3 },
-          { name: 'Spadavecchia', starts: 1 },
-          { name: 'Caputo', starts: 1 },
-        ],
-      },
-      {
-        role: 'RCM',
-        top: '45%',
-        left: '28%',
-        players: [
-          { name: 'Vitale', starts: 3 },
-          { name: 'Valoroso', starts: 2 },
-        ],
-      },
-      {
-        role: 'CDM',
-        top: '42%',
-        left: '50%',
-        players: [{ name: 'Mundo', starts: 5 }],
-      },
-      {
-        role: 'LCM',
-        top: '45%',
-        left: '72%',
-        players: [{ name: 'Alonso Cam.', starts: 5 }],
-      },
-      {
-        role: 'CAM',
-        top: '60%',
-        left: '50%',
-        players: [
-          { name: 'Scarano', starts: 4 },
-          { name: 'Grimaldi', starts: 1 },
-        ],
-      },
-      {
-        role: 'RST',
-        top: '75%',
-        left: '38%',
-        players: [
-          { name: 'Leone', starts: 3 },
-          { name: 'Scifoni', starts: 2 },
-        ],
-      },
-      {
-        role: 'LST',
-        top: '75%',
-        left: '62%',
-        players: [
-          { name: 'Italia', starts: 3 },
-          { name: 'Felice', starts: 1 },
-          { name: 'Keita', starts: 1 },
-        ],
-      },
+      { role: 'GK', top: '10%', left: '50%', shirt: 1, players: [{ name: 'Mezzapesa', starts: 6 }, { name: 'Falbo', starts: 1 }] },
+      { role: 'RB', top: '26%', left: '18%', shirt: 2, players: [{ name: 'Dimonte', starts: 4 }, { name: 'Emiliano', starts: 3 }] },
+      { role: 'RCB', top: '24%', left: '38%', shirt: 5, players: [{ name: 'Caputo', starts: 3 }, { name: 'Dimonte', starts: 2 }, { name: 'Vilums', starts: 2 }] },
+      { role: 'LCB', top: '24%', left: '62%', shirt: 6, players: [{ name: 'De Lucia', starts: 7 }] },
+      { role: 'LB', top: '26%', left: '82%', shirt: 3, players: [{ name: 'Legrottaglie', starts: 6 }] },
+      { role: 'RCM', top: '45%', left: '28%', shirt: 7, players: [{ name: 'Valoroso', starts: 4 }, { name: 'Vitale', starts: 2 }] },
+      { role: 'CDM', top: '42%', left: '50%', shirt: 4, players: [{ name: 'Pizzo', starts: 4 }, { name: 'Mundo', starts: 3 }] },
+      { role: 'LCM', top: '45%', left: '72%', shirt: 10, players: [{ name: 'Campagna', starts: 4 }, { name: 'De Ruvo', starts: 2 }] },
+      { role: 'CAM', top: '60%', left: '50%', shirt: 8, players: [{ name: 'Grimaldi', starts: 2 }, { name: 'De Ruvo', starts: 2 }, { name: 'Mundo', starts: 2 }] },
+      { role: 'RST', top: '75%', left: '38%', shirt: 9, players: [{ name: 'Scifoni', starts: 3 }, { name: 'Felice', starts: 2 }, { name: 'Italia', starts: 2 }] },
+      { role: 'LST', top: '75%', left: '62%', shirt: 11, players: [{ name: 'Keita', starts: 7 }] },
     ],
   };
   /** Squad bios from staff list (no shirt numbers — pitch uses role slots only). */
