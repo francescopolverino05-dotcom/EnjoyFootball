@@ -51,6 +51,27 @@ type OpponentTab =
   | 'gk'
   | 'setPieces';
 
+
+/** True when the usual/most-likely XI is the same set of names as the newest scouted match. */
+function samePlayerNameSet(
+  a: { name: string }[],
+  b: { name: string }[],
+): boolean {
+  const norm = (name: string) =>
+    name
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .trim()
+      .toLowerCase();
+  const sa = new Set(a.map((p) => norm(p.name)));
+  const sb = new Set(b.map((p) => norm(p.name)));
+  if (sa.size === 0 || sa.size !== sb.size) return false;
+  for (const name of sa) {
+    if (!sb.has(name)) return false;
+  }
+  return true;
+}
+
 export default function OpponentPage() {
   const { slug } = useParams<{ slug: string }>();
   const opponent = slug ? getOpponentBySlug(slug) : undefined;
@@ -95,17 +116,34 @@ export default function OpponentPage() {
   const pack = getFixturePack(opponent, selectedSlug);
   const refSlotLimit = referenceMatchSlotLimit(selectedMatch);
   const systems = formationSystemsFor(opponent);
+  const scoutedPitches: Formation[] = (opponent.scoutedFormations ?? []).map((f) => ({
+    teamId: `${opponent.id}-${f.id}`,
+    label: f.label,
+    system: f.system,
+    players: isPrimavera2TeamId(opponent.id)
+      ? applyPrimavera2PitchNumbers(f.players, f.system)
+      : f.players,
+    subs: parseSubs(typeof f.notes === 'string' ? f.notes : f.notes?.en, f.players, opponent.squad),
+  }));
+  const prependMostLikely =
+    scoutedPitches.length > 0 &&
+    opponent.starters.length > 0 &&
+    !samePlayerNameSet(opponent.starters, scoutedPitches[0].players);
   const formations: Formation[] =
-    opponent.scoutedFormations && opponent.scoutedFormations.length > 0
-      ? opponent.scoutedFormations.map((f) => ({
-          teamId: `${opponent.id}-${f.id}`,
-          label: f.label,
-          system: f.system,
-          players: isPrimavera2TeamId(opponent.id)
-            ? applyPrimavera2PitchNumbers(f.players, f.system)
-            : f.players,
-          subs: parseSubs(typeof f.notes === 'string' ? f.notes : f.notes?.en, f.players, opponent.squad),
-        }))
+    scoutedPitches.length > 0
+      ? prependMostLikely
+        ? [
+            {
+              teamId: `${opponent.id}-most-likely`,
+              label: { en: 'Most likely XI', it: 'XI probabile' },
+              system: opponent.formationSystem,
+              players: isPrimavera2TeamId(opponent.id)
+                ? applyPrimavera2PitchNumbers(opponent.starters, opponent.formationSystem)
+                : opponent.starters,
+            },
+            ...scoutedPitches,
+          ]
+        : scoutedPitches
       : systems.map((system, index) => {
           const useScoutedStarters =
             index === 0 && opponent.starters.length > 0;

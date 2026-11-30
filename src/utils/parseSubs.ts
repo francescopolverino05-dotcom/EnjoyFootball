@@ -75,6 +75,9 @@ export function parseSubs(
       name = stripShirt(r[1]);
       minute = formatMinute(r[2]);
       replaced = stripShirt(r[3]);
+    } else if ((r = part.match(/^(.+?)\s+for\s+(.+)$/i))) {
+      name = stripShirt(r[1]);
+      replaced = stripShirt(r[2]);
     } else name = stripShirt(part);
     name = name?.trim();
     if (!name) continue;

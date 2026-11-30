@@ -994,7 +994,7 @@ if (villarreal) {
 const bari = OPPONENTS.find((o) => o.id === 'bari');
 if (bari) {
   bari.formationSystem = '1-4-3-1-2';
-  // Coppa Italia (2 Dec 2026): last-match scouted XIs stay cleared; usual XI is in starters.
+  // Usual/most likely XI stays in starters (Coppa Italia, 2 Dec 2026). Last 7 printed XIs are in scoutedFormations.
   bari.starters = [
     { number: 1, name: 'Mezzapesa', role: 'GK', teamId: 'bari', isGk: true, top: '10%', left: '50%' },
     { number: 2, name: 'Dimonte', role: 'RB', teamId: 'bari', top: '26%', left: '18%' },
@@ -1008,7 +1008,128 @@ if (bari) {
     { number: 9, name: 'Scifoni', role: 'RST', teamId: 'bari', top: '75%', left: '38%' },
     { number: 11, name: 'Keita', role: 'LST', teamId: 'bari', top: '75%', left: '62%' },
   ];
-  bari.scoutedFormations = [];
+  const bari4312 = (p: {
+    GK: string;
+    RB: string;
+    RCB: string;
+    LCB: string;
+    LB: string;
+    RCM: string;
+    CDM: string;
+    LCM: string;
+    CAM: string;
+    RST: string;
+    LST: string;
+  }): PitchPlayer[] => {
+    const teamId = 'bari';
+    return [
+      { number: 1, name: p.GK, role: 'GK', teamId, isGk: true, top: '10%', left: '50%' },
+      { number: 2, name: p.RB, role: 'RB', teamId, top: '26%', left: '18%' },
+      { number: 5, name: p.RCB, role: 'RCB', teamId, top: '24%', left: '38%' },
+      { number: 6, name: p.LCB, role: 'LCB', teamId, top: '24%', left: '62%' },
+      { number: 3, name: p.LB, role: 'LB', teamId, top: '26%', left: '82%' },
+      { number: 7, name: p.RCM, role: 'RCM', teamId, top: '45%', left: '28%' },
+      { number: 4, name: p.CDM, role: 'CDM', teamId, top: '42%', left: '50%' },
+      { number: 10, name: p.LCM, role: 'LCM', teamId, top: '45%', left: '72%' },
+      { number: 8, name: p.CAM, role: 'CAM', teamId, top: '60%', left: '50%' },
+      { number: 9, name: p.RST, role: 'RST', teamId, top: '75%', left: '38%' },
+      { number: 11, name: p.LST, role: 'LST', teamId, top: '75%', left: '62%' },
+    ];
+  };
+
+  bari.scoutedFormations = [
+    {
+      id: 'bari-vs-spezia',
+      label: { en: 'vs Spezia (3–4)', it: 'vs Spezia (3–4)' },
+      system: '4-3-1-2',
+      players: bari4312({
+        GK: 'Mezzapesa', RB: 'Dimonte', RCB: 'Caputo', LCB: 'De Lucia', LB: 'Valoroso',
+        RCM: 'Legrottaglie', CDM: 'Pizzo', LCM: 'Mundo', CAM: 'Felice', RST: 'Italia', LST: 'Keita',
+      }),
+      notes: {
+        en: "Primavera 2 MD10, 28 Nov 2026, away at Stadio Ferdeghini, Spezia 3–4 Bari (official distinta). 4-3-1-2 as printed (one-off numbers: Valoroso #3, Legrottaglie #7, Mundo #10, Felice #8): Mezzapesa 1; Dimonte 2, Caputo 5, De Lucia 6, Valoroso 3; Legrottaglie 7, Pizzo 4, Mundo 10; Felice 8; Italia 9, Keita 11. HT 2–1. Bari goals as listed on the sheet: #10 45′ pt, #8 13′ st, #15 18′ st, #16 41′ st (the 45′ pt scorer is listed only as #10). Subs: De Ruvo for Pizzo HT, Campagna for Felice HT, Napoleone for Italia 32′ st, Scifoni for Keita 38′ st. The sheet also lists Felice (#8) off at HT and as scorer at 13′ st. Yellow: #10 30′ pt, #9 10′ st, #16 35′ st. No reds. Coach Anaclerio.",
+        it: "Primavera 2 gior. 10, 28 nov 2026, trasferta allo Stadio Ferdeghini, Spezia 3–4 Bari (distinta ufficiale). 4-3-1-2 come in distinta (numeri eccezionali: Valoroso n. 3, Legrottaglie n. 7, Mundo n. 10, Felice n. 8): Mezzapesa 1; Dimonte 2, Caputo 5, De Lucia 6, Valoroso 3; Legrottaglie 7, Pizzo 4, Mundo 10; Felice 8; Italia 9, Keita 11. Intervallo 2–1. Gol del Bari come in distinta: n. 10 45′ pt, n. 8 13′ st, n. 15 18′ st, n. 16 41′ st (il marcatore del 45′ pt è indicato solo come n. 10). Sub: De Ruvo per Pizzo INT, Campagna per Felice INT, Napoleone per Italia 32′ st, Scifoni per Keita 38′ st. La distinta indica anche Felice (n. 8) uscito all'intervallo e marcatore al 13′ st. Gialli: n. 10 30′ pt, n. 9 10′ st, n. 16 35′ st. Nessun rosso. All. Anaclerio.",
+      },
+    },
+    {
+      id: 'bari-vs-catanzaro',
+      label: { en: 'vs Catanzaro (1–1)', it: 'vs Catanzaro (1–1)' },
+      system: '4-3-1-2',
+      players: bari4312({
+        GK: 'Mezzapesa', RB: 'Dimonte', RCB: 'Caputo', LCB: 'De Lucia', LB: 'Legrottaglie',
+        RCM: 'Valoroso', CDM: 'Mundo', LCM: 'Campagna', CAM: 'De Ruvo', RST: 'Italia', LST: 'Keita',
+      }),
+      notes: {
+        en: "Primavera 2 MD9, 21 Nov 2026, home, Bari 1–1 Catanzaro (distinta / official tabellino). 4-3-1-2: Mezzapesa 1; Dimonte 2, Caputo 5, De Lucia 6, Legrottaglie 3; Valoroso 7, Mundo 4, Campagna 10; De Ruvo 8; Italia 9, Keita 11. Subs: Virginia for Legrottaglie 46′, Scarano for Campagna 46′, Felice for De Ruvo 63′, Scifoni for Keita 81′, Pizzo for Scarano 88′. Scarano had already replaced Campagna #10.",
+        it: "Primavera 2 gior. 9, 21 nov 2026, casa, Bari 1–1 Catanzaro (distinta / tabellino ufficiale). 4-3-1-2: Mezzapesa 1; Dimonte 2, Caputo 5, De Lucia 6, Legrottaglie 3; Valoroso 7, Mundo 4, Campagna 10; De Ruvo 8; Italia 9, Keita 11. Sub: Virginia per Legrottaglie 46′, Scarano per Campagna 46′, Felice per De Ruvo 63′, Scifoni per Keita 81′, Pizzo per Scarano 88′. Scarano aveva già sostituito Campagna n. 10.",
+      },
+    },
+    {
+      id: 'bari-vs-monopoli',
+      label: { en: 'vs Monopoli (2–0)', it: 'vs Monopoli (2–0)' },
+      system: '4-3-1-2',
+      players: bari4312({
+        GK: 'Mezzapesa', RB: 'Dimonte', RCB: 'Caputo', LCB: 'De Lucia', LB: 'Legrottaglie',
+        RCM: 'Valoroso', CDM: 'Mundo', LCM: 'Campagna', CAM: 'De Ruvo', RST: 'Felice', LST: 'Keita',
+      }),
+      notes: {
+        en: "Primavera 2 MD8, 7 Nov 2026, home, Bari 2–0 Monopoli (distinta / official tabellino). 4-3-1-2: Mezzapesa 1; Dimonte 2, Caputo 5, De Lucia 6, Legrottaglie 3; Valoroso 7, Mundo 4, Campagna 10; De Ruvo 8; Felice 9, Keita 11. Subs: Barbera for Valoroso 63′, Scifoni for Felice 63′, Scarano for De Ruvo 73′, Italia for Keita 73′, Grimaldi for Campagna 85′.",
+        it: "Primavera 2 gior. 8, 7 nov 2026, casa, Bari 2–0 Monopoli (distinta / tabellino ufficiale). 4-3-1-2: Mezzapesa 1; Dimonte 2, Caputo 5, De Lucia 6, Legrottaglie 3; Valoroso 7, Mundo 4, Campagna 10; De Ruvo 8; Felice 9, Keita 11. Sub: Barbera per Valoroso 63′, Scifoni per Felice 63′, Scarano per De Ruvo 73′, Italia per Keita 73′, Grimaldi per Campagna 85′.",
+      },
+    },
+    {
+      id: 'bari-vs-pisa',
+      label: { en: 'vs Pisa (1–2)', it: 'vs Pisa (1–2)' },
+      system: '4-3-1-2',
+      players: bari4312({
+        GK: 'Mezzapesa', RB: 'Dimonte', RCB: 'Vilums', LCB: 'De Lucia', LB: 'Legrottaglie',
+        RCM: 'Valoroso', CDM: 'Pizzo', LCM: 'De Ruvo', CAM: 'Mundo', RST: 'Scifoni', LST: 'Keita',
+      }),
+      notes: {
+        en: "Primavera 2 MD7, 31 Oct 2026, away, Pisa 1–2 Bari (distinta for the XI and subs). 4-3-1-2: Mezzapesa 1; Dimonte 2, Vilums 5, De Lucia 6, Legrottaglie 3; Valoroso 7, Pizzo 4, De Ruvo 10; Mundo 8; Scifoni 9, Keita 11. Subs: Barbera for Pizzo HT, Felice for Scifoni 67′, Scarano for De Ruvo 77′, Italia for Keita 83′.",
+        it: "Primavera 2 gior. 7, 31 ott 2026, trasferta, Pisa 1–2 Bari (XI e sub dalla distinta). 4-3-1-2: Mezzapesa 1; Dimonte 2, Vilums 5, De Lucia 6, Legrottaglie 3; Valoroso 7, Pizzo 4, De Ruvo 10; Mundo 8; Scifoni 9, Keita 11. Sub: Barbera per Pizzo INT, Felice per Scifoni 67′, Scarano per De Ruvo 77′, Italia per Keita 83′.",
+      },
+    },
+    {
+      id: 'bari-vs-torino-coppa',
+      label: { en: 'vs Torino (1–1, 5–4 pens, Coppa)', it: 'vs Torino (1–1, 5–4 dcr, Coppa)' },
+      system: '4-3-1-2',
+      players: bari4312({
+        GK: 'Falbo', RB: 'Emiliano', RCB: 'Vilums', LCB: 'De Lucia', LB: 'Legrottaglie',
+        RCM: 'Valoroso', CDM: 'Pizzo', LCM: 'De Ruvo', CAM: 'Mundo', RST: 'Scifoni', LST: 'Keita',
+      }),
+      notes: {
+        en: "Coppa Italia Primavera first round, 27 Oct 2026, away, Torino 1–1 Bari (Bari won 5–4 on penalties). 4-3-1-2: Falbo 1; Emiliano 2, Vilums 5, De Lucia 6, Legrottaglie 3; Valoroso 7, Pizzo 4, De Ruvo 10; Mundo 8; Scifoni 9, Keita 11. Subs: Felice for De Ruvo 1′ st, Scarano for Pizzo 7′ st, Grimaldi for Scifoni 28′ st, Leone for Keita 28′ st, Napoleone for Emiliano. Scarano's minute is uncertain (Torino report 7′ st vs Transfermarkt +7). Napoleone came on for Emiliano through injury; the minute is unclear (reports conflict).",
+        it: "Coppa Italia Primavera primo turno, 27 ott 2026, trasferta, Torino 1–1 Bari (Bari vince 5–4 dcr). 4-3-1-2: Falbo 1; Emiliano 2, Vilums 5, De Lucia 6, Legrottaglie 3; Valoroso 7, Pizzo 4, De Ruvo 10; Mundo 8; Scifoni 9, Keita 11. Sub: Felice per De Ruvo 1′ st, Scarano per Pizzo 7′ st, Grimaldi per Scifoni 28′ st, Leone per Keita 28′ st, Napoleone per Emiliano. Il minuto di Scarano è incerto (tabellino Torino 7′ st, Transfermarkt +7). Napoleone è entrato per Emiliano per infortunio; il minuto non è chiaro (fonti in conflitto).",
+      },
+    },
+    {
+      id: 'bari-vs-pescara',
+      label: { en: 'vs Pescara (0–1)', it: 'vs Pescara (0–1)' },
+      system: '4-3-1-2',
+      players: bari4312({
+        GK: 'Mezzapesa', RB: 'Emiliano', RCB: 'Dimonte', LCB: 'De Lucia', LB: 'Legrottaglie',
+        RCM: 'Vitale', CDM: 'Pizzo', LCM: 'Campagna', CAM: 'Grimaldi', RST: 'Felice', LST: 'Keita',
+      }),
+      notes: {
+        en: "Primavera 2 MD6, 24 Oct 2026, home, Bari 0–1 Pescara (distinta / official tabellino). 4-3-1-2: Mezzapesa 1; Emiliano 2, Dimonte 5, De Lucia 6, Legrottaglie 3; Vitale 7, Pizzo 4, Campagna 10; Grimaldi 8; Felice 9, Keita 11. Subs: Mundo for Vitale 8′, Italia for Grimaldi 46′, De Ruvo for Felice 63′, Leone for Keita 63′, Scarano for Campagna 85′.",
+        it: "Primavera 2 gior. 6, 24 ott 2026, casa, Bari 0–1 Pescara (distinta / tabellino ufficiale). 4-3-1-2: Mezzapesa 1; Emiliano 2, Dimonte 5, De Lucia 6, Legrottaglie 3; Vitale 7, Pizzo 4, Campagna 10; Grimaldi 8; Felice 9, Keita 11. Sub: Mundo per Vitale 8′, Italia per Grimaldi 46′, De Ruvo per Felice 63′, Leone per Keita 63′, Scarano per Campagna 85′.",
+      },
+    },
+    {
+      id: 'bari-vs-napoli',
+      label: { en: 'vs Napoli (1–1)', it: 'vs Napoli (1–1)' },
+      system: '4-3-1-2',
+      players: bari4312({
+        GK: 'Mezzapesa', RB: 'Emiliano', RCB: 'Dimonte', LCB: 'De Lucia', LB: 'Legrottaglie',
+        RCM: 'Vitale', CDM: 'Mundo', LCM: 'Campagna', CAM: 'Grimaldi', RST: 'Scifoni', LST: 'Keita',
+      }),
+      notes: {
+        en: "Primavera 2 MD5, 17 Oct 2026, home, Bari 1–1 Napoli (our last meeting; distinta / official tabellino). 4-3-1-2: Mezzapesa 1; Emiliano 2, Dimonte 5, De Lucia 6, Legrottaglie 3; Vitale 7, Mundo 4, Campagna 10; Grimaldi 8; Scifoni 9, Keita 11. Subs: Scarano for Grimaldi 52′, Valoroso for Vitale 61′, Leone for Scifoni 61′, Caputo for Keita 77′.",
+        it: "Primavera 2 gior. 5, 17 ott 2026, casa, Bari 1–1 Napoli (ultimo precedente; distinta / tabellino ufficiale). 4-3-1-2: Mezzapesa 1; Emiliano 2, Dimonte 5, De Lucia 6, Legrottaglie 3; Vitale 7, Mundo 4, Campagna 10; Grimaldi 8; Scifoni 9, Keita 11. Sub: Scarano per Grimaldi 52′, Valoroso per Vitale 61′, Leone per Scifoni 61′, Caputo per Keita 77′.",
+      },
+    },
+  ];
   bari.squadDepth = {
     system: '1-4-3-1-2',
     note: {
