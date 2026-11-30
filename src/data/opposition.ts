@@ -4845,10 +4845,26 @@ const bariStudioReports = [
       it: 'Studio Bari',
     },
     description: {
-      en: 'Opposition studio report (Avversari → Studio Report).',
-      it: 'Studio report avversario (Avversari → Studio Report).',
+      en: 'Opposition studio report for our first league meeting (Avversari → Studio Report).',
+      it: 'Studio report avversario per il primo scontro di campionato (Avversari → Studio Report).',
     },
     videoFile: 'https://vimeo.com/1236350398/bbbe7d7a75',
+    tags: ['vimeo', 'opposition', 'studio-report'],
+  },
+];
+
+const bariCoppaStudioReports = [
+  {
+    id: 'bari-coppa-studio-report',
+    title: {
+      en: 'Studio Bari (Coppa Italia)',
+      it: 'Studio Bari (Coppa Italia)',
+    },
+    description: {
+      en: 'Opposition studio report for Coppa Italia Round of 32 (Avversari → Studio Report).',
+      it: 'Studio report avversario per i Sedicesimi di Coppa Italia (Avversari → Studio Report).',
+    },
+    videoFile: 'https://vimeo.com/1251490226/71cbc4f87c',
     tags: ['vimeo', 'opposition', 'studio-report'],
   },
 ];
@@ -4860,12 +4876,12 @@ attachReferencePack(
   [...bariStudioReports]
 );
 
-/** Coppa Italia Round of 32 — 2 Dec 2026: include our last league meeting. */
+/** Coppa Italia Round of 32 — 2 Dec 2026: Coppa studio + recent reference tapes. */
 attachReferencePack(
   'bari',
   '2026-12-02_coppa-italia-u19-vs-bari',
   [...bariReferenceMatches],
-  [...bariStudioReports]
+  [...bariCoppaStudioReports]
 );
 
 attachReferencePack('villarreal', '2026-10-13_uyl-villarreal-vs-u19', [
