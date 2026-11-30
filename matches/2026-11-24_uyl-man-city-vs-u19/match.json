@@ -36,7 +36,10 @@
     "colorClass": "u19",
     "logo": "napoli-logo.png"
   },
-  "score": "4-1",
+  "score": {
+    "home": 4,
+    "away": 1
+  },
   "goals": [],
   "timeline": [],
   "formations": [],
@@ -968,14 +971,15 @@
     }
   ],
   "vimeo": {
-    "folderId": "30427038",
+    "folderId": "31460071",
     "folderUrl": "https://vimeo.com/user/170593333/folder/30427038",
-    "lastSyncedAt": "2026-11-27T15:57:13.600Z"
+    "lastSyncedAt": "2026-11-30T11:29:17.790Z"
   },
   "video": {
     "notes": {
       "en": "Full match hosted on Vimeo.",
       "it": "Partita intera su Vimeo."
-    }
+    },
+    "fullMatch": "https://vimeo.com/1251260919/41028aa677"
   }
 }
