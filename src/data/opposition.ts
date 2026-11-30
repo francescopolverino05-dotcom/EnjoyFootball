@@ -1299,6 +1299,7 @@ if (bari) {
       name: 'Cristian Scifoni',
       position: 'RW',
       birthYear: 2008,
+      heightCm: 189,
       preferredFoot: 'Destro',
     },
     {
@@ -1324,6 +1325,19 @@ if (bari) {
       name: 'Amara Kader Sanogo',
       position: 'ST',
       birthYear: 2010,
+    },
+    {
+      name: 'Beniamino De Ruvo',
+      position: 'CAM',
+      birthYear: 2009,
+      dateOfBirth: '2009-10-10',
+      preferredFoot: 'Sinistro',
+    },
+    {
+      name: 'Kiswensida Virginia',
+      position: 'ST',
+      birthYear: 2007,
+      dateOfBirth: '2007-12-31',
     },
   ];
 }
