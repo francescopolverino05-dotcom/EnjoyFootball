@@ -1,0 +1,80 @@
+{
+  "id": "2026-11-30_lunedi-2-bari",
+  "slug": "2026-11-30_lunedi-2-bari",
+  "date": "2026-11-30",
+  "title": {
+    "en": "Lunedì (-2 Bari)",
+    "it": "Lunedì (-2 Bari)"
+  },
+  "focus": {
+    "en": "Possession work with Bari focus (10v10 + 8v6 overload)",
+    "it": "Possession work with Bari focus (10v10 + 8v6 overload)"
+  },
+  "sessionType": "strength",
+  "startTime": "09:00",
+  "endTime": "11:00",
+  "status": "published",
+  "notes": {
+    "en": "Videos hosted on Vimeo — run npm run sync-vimeo -- --training 2026-11-30_lunedi-2-bari",
+    "it": "Video su Vimeo — esegui npm run sync-vimeo -- --training 2026-11-30_lunedi-2-bari"
+  },
+  "video": {
+    "fullSession": "https://vimeo.com/1251655131/27cd020c7f",
+    "notes": {
+      "en": "Synced from Vimeo after upload.",
+      "it": "Sincronizzato da Vimeo dopo il caricamento."
+    },
+    "parts": [
+      {
+        "id": "vimeo-1251655131",
+        "title": {
+          "en": "10v10 possession (Bari focus)",
+          "it": "10v10 possession (Bari focus)"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1251655131/27cd020c7f",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1251655132",
+        "title": {
+          "en": "8v6 Possession Overload (Bari Focus)",
+          "it": "8v6 Possession Overload (Bari Focus)"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1251655132/c6b01b99a6",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      }
+    ]
+  },
+  "clips": [],
+  "analysisVideos": [],
+  "trainingDesign": [],
+  "goalkeepers": {
+    "video": {
+      "parts": []
+    },
+    "clips": [],
+    "trainingDesign": null,
+    "analysisVideos": []
+  },
+  "vimeo": {
+    "folderId": "31477710",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31477710",
+    "lastSyncedAt": "2026-12-01T13:08:40.666Z"
+  }
+}

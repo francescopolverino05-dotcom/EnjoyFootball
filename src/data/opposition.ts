@@ -4764,6 +4764,20 @@ const palermoReferenceMatches = [
     date: '2026-10-24',
     videoFile: 'https://vimeo.com/1250610568/313c2bea1d',
   },
+  {
+    id: 'palermo-ref-latina',
+    title: {
+      en: 'Palermo vs Latina 1–0',
+      it: 'Palermo vs Latina 1–0',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 10',
+      it: 'Primavera 2 · Giornata 10',
+    },
+    score: '1–0',
+    date: '2026-11-28',
+    videoFile: 'https://vimeo.com/1251666437/10f439c468',
+  },
 ];
 
 attachReferencePack(
