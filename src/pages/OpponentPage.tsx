@@ -326,6 +326,7 @@ export default function OpponentPage() {
                 depth={opponent.squadDepth}
                 teamId={opponent.id}
                 teamName={L(opponent.name)}
+                squad={opponent.squad}
                 showPositionShirts={isPrimavera2TeamId(opponent.id)}
               />
             ) : null}

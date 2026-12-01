@@ -13,6 +13,7 @@ import type { MostSubRow } from './mostSubs';
 import { shirtNumberForPrimavera2Role } from './primavera2Shirts';
 import { splitSquadListName } from './playerNameFormat';
 import { formatDateOfBirth, squadHasDateOfBirth } from './dateOfBirth';
+import { birthYearForDepthName } from './squadBirthYear';
 import blankPitch from '../assets/blank-pitch.png?inline';
 
 /** Page-2 squad list name as "SURNAME, Given" (HTML); see splitSquadListName for the rules. */
@@ -83,15 +84,6 @@ function shirtNumberForDepthName(
   return scored[0]?.number ?? null;
 }
 
-function formatDepthPlayerLabel(
-  name: string,
-  starts: number,
-  number: number | null
-): string {
-  const prefix = number != null ? `${number}. ` : '';
-  return `${prefix}${name} - ${starts}`;
-}
-
 function renderDepthSection(
   depth: OppositionSquadDepth,
   teamId: string,
@@ -111,9 +103,14 @@ function renderDepthSection(
           const number = positionShirtsOnDepth
             ? null
             : shirtNumberForDepthName(p.name, squad);
-          const label = formatDepthPlayerLabel(p.name, p.starts, number);
+          const prefix = number != null ? `${number}. ` : '';
+          const year = birthYearForDepthName(p.name, squad);
+          const yearHtml =
+            year != null ? `<span class="depth-year">${esc(String(year))}</span>` : '';
           return `<div class="depth-name ${index === 0 ? 'primary' : ''}">
-              <span class="depth-label">${esc(label)}</span>
+              <span class="depth-label">${esc(prefix + p.name)}</span>
+              ${yearHtml}
+              <span class="depth-starts">${esc(String(p.starts))}</span>
             </div>`;
         })
         .join('');
@@ -482,6 +479,7 @@ export function buildOppositionSquadPdfHtml(
       display: flex;
       align-items: baseline;
       justify-content: center;
+      gap: 4px;
       color: #475569;
       width: 100%;
     }
@@ -495,6 +493,18 @@ export function buildOppositionSquadPdfHtml(
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
+    }
+    .depth-year {
+      flex-shrink: 0;
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: #64748b;
+      font-variant-numeric: tabular-nums;
+    }
+    .depth-starts {
+      flex-shrink: 0;
+      font-weight: 700;
+      color: #64748b;
     }
     .squad-section.page-break {
       page-break-before: always;

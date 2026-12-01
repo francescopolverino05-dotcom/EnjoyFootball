@@ -1,13 +1,20 @@
 import { useLanguage } from '../i18n/LanguageContext';
-import { squadDepthMatchCount, type OppositionSquadDepth } from '../types/opposition';
+import {
+  squadDepthMatchCount,
+  type OppositionSquadDepth,
+  type OppositionSquadPlayer,
+} from '../types/opposition';
 import { withGoalkeeperInSystem } from '../utils/formationSystem';
 import { shirtNumberForPrimavera2Role } from '../utils/primavera2Shirts';
+import { birthYearForDepthName } from '../utils/squadBirthYear';
 
 interface SquadDepthPanelProps {
   depth: OppositionSquadDepth;
   teamId: string;
   /** Shown as “{team} Squad” on the pitch card. */
   teamName: string;
+  /** Used to look up each depth name’s birth year. */
+  squad?: OppositionSquadPlayer[];
   /** Primavera 2: show Francesco's position-map number on the slot token. */
   showPositionShirts?: boolean;
 }
@@ -16,6 +23,7 @@ export default function SquadDepthPanel({
   depth,
   teamId,
   teamName,
+  squad = [],
   showPositionShirts = false,
 }: SquadDepthPanelProps) {
   const { t, L, locale } = useLanguage();
@@ -53,15 +61,21 @@ export default function SquadDepthPanel({
                   : ''}
               </div>
               <div className="squad-depth-stack">
-                {slot.players.map((p, index) => (
-                  <div
-                    key={`${slot.role}-${p.name}`}
-                    className={`squad-depth-stack-name ${index === 0 ? 'primary' : ''}`}
-                  >
-                    <span className="squad-depth-stack-label">{p.name}</span>
-                    <span className="squad-depth-starts">{p.starts}</span>
-                  </div>
-                ))}
+                {slot.players.map((p, index) => {
+                  const birthYear = birthYearForDepthName(p.name, squad);
+                  return (
+                    <div
+                      key={`${slot.role}-${p.name}`}
+                      className={`squad-depth-stack-name ${index === 0 ? 'primary' : ''}`}
+                    >
+                      <span className="squad-depth-stack-label">{p.name}</span>
+                      {birthYear != null ? (
+                        <span className="squad-depth-birth-year">{birthYear}</span>
+                      ) : null}
+                      <span className="squad-depth-starts">{p.starts}</span>
+                    </div>
+                  );
+                })}
               </div>
             </div>
           ))}

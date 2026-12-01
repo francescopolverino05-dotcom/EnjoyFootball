@@ -942,7 +942,7 @@ button {
   flex-direction: column;
   align-items: center;
   width: max-content;
-  max-width: 148px;
+  max-width: 168px;
   z-index: 2;
 }
 
@@ -1011,6 +1011,15 @@ button {
   font-size: 11px;
   font-weight: 700;
   color: var(--text-gray);
+}
+
+.squad-depth-birth-year {
+  flex-shrink: 0;
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--text-gray);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
 }
 
 .pitch-player.villarreal {
@@ -5077,7 +5086,7 @@ a.gacon-ind-row:hover {
   }
 
   .squad-depth-slot {
-    max-width: 120px;
+    max-width: 136px;
   }
 
   .squad-depth-stack-name {
@@ -5090,6 +5099,10 @@ a.gacon-ind-row:hover {
 
   .squad-depth-stack-label {
     max-width: 108px;
+  }
+
+  .squad-depth-birth-year {
+    font-size: 9px;
   }
 
   .pitch-canvas {
