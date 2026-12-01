@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-01_martedi-1-bari",
+  "slug": "2026-12-01_martedi-1-bari",
+  "date": "2026-12-01",
+  "title": {
+    "en": "Martedì (-1 Bari)",
+    "it": "Martedì (-1 Bari)"
+  },
+  "focus": {
+    "en": "Defensive/offensive phases, attacking set pieces, penalties",
+    "it": "Defensive/offensive phases, attacking set pieces, penalties"
+  },
+  "sessionType": "metabolic",
+  "startTime": "09:00",
+  "endTime": "11:00",
+  "status": "published",
+  "notes": {
+    "en": "Videos hosted on Vimeo — run npm run sync-vimeo -- --training 2026-12-01_martedi-1-bari",
+    "it": "Video su Vimeo — esegui npm run sync-vimeo -- --training 2026-12-01_martedi-1-bari"
+  },
+  "video": {
+    "fullSession": "https://vimeo.com/1251724690/bd2f8765d7",
+    "notes": {
+      "en": "Synced from Vimeo after upload.",
+      "it": "Sincronizzato da Vimeo dopo il caricamento."
+    },
+    "parts": [
+      {
+        "id": "vimeo-1251725371",
+        "title": {
+          "en": "Fase Difensiva",
+          "it": "Fase Difensiva"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1251725371/f8428cca27",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1251725259",
+        "title": {
+          "en": "Transizione Difensiva",
+          "it": "Transizione Difensiva"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1251725259/ed1d1286d6",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1251724690",
+        "title": {
+          "en": "Fase Offensiva",
+          "it": "Fase Offensiva"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1251724690/bd2f8765d7",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1251724691",
+        "title": {
+          "en": "Rigori",
+          "it": "Rigori"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1251724691/a760a477c0",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      }
+    ]
+  },
+  "clips": [],
+  "analysisVideos": [],
+  "trainingDesign": [],
+  "goalkeepers": {
+    "video": {
+      "parts": []
+    },
+    "clips": [],
+    "trainingDesign": null,
+    "analysisVideos": []
+  },
+  "vimeo": {
+    "folderId": "31481338",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31481338",
+    "lastSyncedAt": "2026-12-01T16:07:55.676Z"
+  },
+  "setPieces": {
+    "parts": [
+      {
+        "id": "vimeo-1251724686",
+        "title": {
+          "en": "Punizioni Offensivi",
+          "it": "Punizioni Offensivi"
+        },
+        "videoFile": "https://vimeo.com/1251724686/e988720bb8",
+        "tags": [
+          "vimeo",
+          "training",
+          "set-pieces"
+        ]
+      },
+      {
+        "id": "vimeo-1251724687",
+        "title": {
+          "en": "Angoli Offensivi",
+          "it": "Angoli Offensivi"
+        },
+        "videoFile": "https://vimeo.com/1251724687/ca810dfeb3",
+        "tags": [
+          "vimeo",
+          "training",
+          "set-pieces"
+        ]
+      }
+    ]
+  }
+}
