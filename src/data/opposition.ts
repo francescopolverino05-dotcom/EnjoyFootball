@@ -4363,6 +4363,20 @@ attachReferencePack('pescara', '2026-12-05_campionato-u19-vs-pescara', [
     date: '2026-11-21',
     videoFile: 'https://vimeo.com/1250592460/8223c0559f',
   },
+  {
+    id: 'pescara-ref-pisa',
+    title: {
+      en: 'Pisa vs Pescara 6–1',
+      it: 'Pisa vs Pescara 6–1',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 10',
+      it: 'Primavera 2 · Giornata 10',
+    },
+    score: '6–1',
+    date: '2026-11-28',
+    videoFile: 'https://vimeo.com/1251676730/a065cbc3f5',
+  },
 ]);
 
 attachReferencePack('benevento', '2026-11-28_campionato-benevento-vs-u19', [
@@ -5325,6 +5339,20 @@ attachReferencePack('club-brugge', '2026-12-08_uyl-u19-vs-club-brugge', [
     },
     score: '1–1',
     videoFile: 'https://vimeo.com/1235985370/b1003a19f9',
+  },
+  {
+    id: 'brugge-ref-liverpool',
+    title: {
+      en: 'Club Brugge vs Liverpool 4–3',
+      it: 'Club Brugge vs Liverpool 4–3',
+    },
+    competition: {
+      en: 'UEFA Youth League · Matchday 5',
+      it: 'UEFA Youth League · Giornata 5',
+    },
+    score: '4–3',
+    date: '2026-11-25',
+    videoFile: 'https://vimeo.com/1251677408/6d037843b8',
   },
 ]);
 
