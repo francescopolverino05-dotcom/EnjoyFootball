@@ -57,7 +57,7 @@ export default function SquadDepthPanel({
                 title={slot.role}
               >
                 {showPositionShirts
-                  ? (slot.shirt ?? shirtNumberForPrimavera2Role(slot.role, depth.system) ?? '')
+                  ? (slot.shirt ?? shirtNumberForPrimavera2Role(slot.role, depth.system, teamId) ?? '')
                   : ''}
               </div>
               <div className="squad-depth-stack">

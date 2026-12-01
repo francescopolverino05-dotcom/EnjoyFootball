@@ -147,7 +147,7 @@ function buildMatchView(pack: NonNullable<ReturnType<typeof getLeagueMatchStats>
       teamId: `${pack.home.teamId}-xi`,
       label: { en: pack.home.name, it: pack.home.name },
       system: homeScout.system,
-      players: (isPrimavera2TeamId(pack.home.teamId) ? applyPrimavera2PitchNumbers(homeScout.players, homeScout.system) : homeScout.players).map((p) => ({
+      players: (isPrimavera2TeamId(pack.home.teamId) ? applyPrimavera2PitchNumbers(homeScout.players, homeScout.system, pack.home.teamId) : homeScout.players).map((p) => ({
         ...p,
         teamId: pack.home.teamId,
       })),
@@ -162,7 +162,7 @@ function buildMatchView(pack: NonNullable<ReturnType<typeof getLeagueMatchStats>
       teamId: `${pack.away.teamId}-xi`,
       label: { en: pack.away.name, it: pack.away.name },
       system: awayScout.system,
-      players: (isPrimavera2TeamId(pack.away.teamId) ? applyPrimavera2PitchNumbers(awayScout.players, awayScout.system) : awayScout.players).map((p) => ({
+      players: (isPrimavera2TeamId(pack.away.teamId) ? applyPrimavera2PitchNumbers(awayScout.players, awayScout.system, pack.away.teamId) : awayScout.players).map((p) => ({
         ...p,
         teamId: pack.away.teamId,
       })),

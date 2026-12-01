@@ -104,7 +104,7 @@ function renderDepthSection(
     .map((slot) => {
       const isGk = slot.role === 'GK';
       const slotNumber = positionShirtsOnDepth
-        ? (slot.shirt ?? shirtNumberForPrimavera2Role(slot.role, depth.system))
+        ? (slot.shirt ?? shirtNumberForPrimavera2Role(slot.role, depth.system, teamId))
         : null;
       const names = slot.players
         .map((p, index) => {

@@ -85,30 +85,48 @@ export function isPrimavera24312System(system?: string | null): boolean {
 }
 
 /**
+ * Per-opponent overrides of the default P2 4-3-3 map (team id → map).
+ * Pescara (confirmed by Francesco): RW 7, RCM 8, LW 10, LCM 11; everything else as default.
+ */
+export const PRIMAVERA2_TEAM_POSITION_SHIRT: Record<string, Record<string, number>> = {
+  pescara: {
+    ...PRIMAVERA2_POSITION_SHIRT,
+    RW: 7,
+    RCM: 8,
+    LW: 10,
+    LCM: 11,
+  },
+};
+
+/**
  * Shirt for a P2 pitch/depth slot. `null` when the role is not in the map
  * (shown as a blank token; PitchPlayer.number uses 0 for the same).
  * Pass the formation system so 4-3-1-2 (Bari, currently the only user)
- * gets screenshot numbers instead of the default 4-3-3 map.
+ * gets screenshot numbers instead of the default 4-3-3 map. Pass the team id
+ * so a per-opponent override (PRIMAVERA2_TEAM_POSITION_SHIRT) is used.
  */
 export function shirtNumberForPrimavera2Role(
   role: string | undefined | null,
-  system?: string | null
+  system?: string | null,
+  teamId?: string | null
 ): number | null {
   if (!role) return null;
+  const teamMap = teamId ? PRIMAVERA2_TEAM_POSITION_SHIRT[teamId] : undefined;
   const map = isPrimavera24312System(system)
     ? PRIMAVERA2_4312_POSITION_SHIRT
-    : PRIMAVERA2_POSITION_SHIRT;
+    : teamMap ?? PRIMAVERA2_POSITION_SHIRT;
   return map[role.trim().toUpperCase()] ?? null;
 }
 
 /** Replace XI/starter numbers with the P2 position map (0 = unmapped / blank). */
 export function applyPrimavera2PitchNumbers(
   players: PitchPlayer[],
-  system?: string | null
+  system?: string | null,
+  teamId?: string | null
 ): PitchPlayer[] {
   return players.map((player) => {
     const role = roleForPrimavera2Shirt(player);
-    const number = shirtNumberForPrimavera2Role(role, system) ?? 0;
+    const number = shirtNumberForPrimavera2Role(role, system, teamId ?? player.teamId) ?? 0;
     return { ...player, number };
   });
 }
