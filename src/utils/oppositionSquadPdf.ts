@@ -12,8 +12,7 @@ import { withGoalkeeperInSystem } from './formationSystem';
 import type { MostSubRow } from './mostSubs';
 import { shirtNumberForPrimavera2Role } from './primavera2Shirts';
 import { splitSquadListName } from './playerNameFormat';
-import { formatDateOfBirth, squadHasDateOfBirth } from './dateOfBirth';
-import { birthYearForDepthName } from './squadBirthYear';
+import { birthYearOfPlayer } from './squadBirthYear';
 import blankPitch from '../assets/blank-pitch.png?inline';
 
 /** Page-2 squad list name as "SURNAME, Given" (HTML); see splitSquadListName for the rules. */
@@ -84,6 +83,15 @@ function shirtNumberForDepthName(
   return scored[0]?.number ?? null;
 }
 
+function formatDepthPlayerLabel(
+  name: string,
+  starts: number,
+  number: number | null
+): string {
+  const prefix = number != null ? `${number}. ` : '';
+  return `${prefix}${name} - ${starts}`;
+}
+
 function renderDepthSection(
   depth: OppositionSquadDepth,
   teamId: string,
@@ -103,16 +111,9 @@ function renderDepthSection(
           const number = positionShirtsOnDepth
             ? null
             : shirtNumberForDepthName(p.name, squad);
-          const prefix = number != null ? `${number}. ` : '';
-          const year = birthYearForDepthName(p.name, squad);
-          const yearHtml =
-            year != null ? `<span class="depth-year">${esc(String(year))}</span>` : '';
+          const label = formatDepthPlayerLabel(p.name, p.starts, number);
           return `<div class="depth-name ${index === 0 ? 'primary' : ''}">
-              <span class="depth-line">
-                <span class="depth-label">${esc(prefix + p.name)}</span>
-                <span class="depth-starts">${esc(String(p.starts))}</span>
-              </span>
-              ${yearHtml}
+              <span class="depth-label">${esc(label)}</span>
             </div>`;
         })
         .join('');
@@ -264,18 +265,19 @@ export function buildOppositionSquadPdfHtml(
   options?: OppositionSquadPdfOptions
 ): string {
   const locale = options?.locale ?? 'en';
-  const showDob = squadHasDateOfBirth(players);
+  const yearColHeader = locale === 'it' ? 'Anno' : 'Year of birth';
+  const showYear = players.some((p) => birthYearOfPlayer(p) != null);
   const rowList = sortOppositionSquadByDepth(
     withSubRoleFallback(players, options?.mostSubs ?? [])
   ).map((p) => {
       const height =
         p.heightCm != null ? `${p.heightCm} ${labels.heightUnit}` : '—';
-      const dob = formatDateOfBirth(p.dateOfBirth);
+      const year = birthYearOfPlayer(p);
       const numCell = options?.hideShirtNumbers
         ? ''
         : `<td class="num">${p.number != null ? esc(String(p.number)) : '—'}</td>`;
-      const dobCell = showDob
-        ? `<td class="meta dob">${esc(dob || '—')}</td>`
+      const dobCell = showYear
+        ? `<td class="meta dob">${esc(year != null ? String(year) : '—')}</td>`
         : '';
       return `<tr>
         ${numCell}
@@ -304,7 +306,7 @@ export function buildOppositionSquadPdfHtml(
           ${hideShirtNumbers ? '' : `<th>${esc(labels.colNumber)}</th>`}
           <th>${esc(labels.colPlayer)}</th>
           <th>${esc(labels.colRole)}</th>
-          ${showDob ? `<th class="dob">${esc(labels.colDob ?? 'DoB')}</th>` : ''}
+          ${showYear ? `<th class="dob">${esc(yearColHeader)}</th>` : ''}
           <th>${esc(labels.colHeight)}</th>
           <th>${esc(labels.colFoot)}</th>
         </tr>
@@ -315,7 +317,7 @@ export function buildOppositionSquadPdfHtml(
   const squadClass = [
     squadDensity !== 'normal' ? `squad-${squadDensity}` : '',
     hideShirtNumbers ? 'squad-no-num' : '',
-    showDob ? 'has-dob' : '',
+    showYear ? 'has-dob' : '',
   ]
     .filter(Boolean)
     .map((c) => ` ${c}`)
@@ -479,47 +481,21 @@ export function buildOppositionSquadPdfHtml(
     }
     .depth-name {
       display: flex;
-      flex-direction: column;
-      align-items: center;
+      align-items: baseline;
       justify-content: center;
-      gap: 0;
       color: #475569;
       width: 100%;
-      line-height: 1.2;
-    }
-    .depth-slot.is-gk .depth-name {
-      align-items: flex-end;
     }
     .depth-name.primary {
       font-weight: 700;
       color: #0f172a;
       font-size: 9.5pt;
     }
-    .depth-line {
-      display: flex;
-      align-items: baseline;
-      justify-content: center;
-      gap: 4px;
-    }
     .depth-label {
       max-width: 160px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-    }
-    .depth-year {
-      flex-shrink: 0;
-      font-size: 7.5pt;
-      font-weight: 700;
-      color: #1e3a8a;
-      font-variant-numeric: tabular-nums;
-      letter-spacing: 0.02em;
-      line-height: 1.1;
-    }
-    .depth-starts {
-      flex-shrink: 0;
-      font-weight: 700;
-      color: #64748b;
     }
     .squad-section.page-break {
       page-break-before: always;
