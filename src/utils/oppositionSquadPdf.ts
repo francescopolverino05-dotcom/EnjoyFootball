@@ -108,9 +108,11 @@ function renderDepthSection(
           const yearHtml =
             year != null ? `<span class="depth-year">${esc(String(year))}</span>` : '';
           return `<div class="depth-name ${index === 0 ? 'primary' : ''}">
-              <span class="depth-label">${esc(prefix + p.name)}</span>
+              <span class="depth-line">
+                <span class="depth-label">${esc(prefix + p.name)}</span>
+                <span class="depth-starts">${esc(String(p.starts))}</span>
+              </span>
               ${yearHtml}
-              <span class="depth-starts">${esc(String(p.starts))}</span>
             </div>`;
         })
         .join('');
@@ -477,16 +479,27 @@ export function buildOppositionSquadPdfHtml(
     }
     .depth-name {
       display: flex;
-      align-items: baseline;
+      flex-direction: column;
+      align-items: center;
       justify-content: center;
-      gap: 4px;
+      gap: 0;
       color: #475569;
       width: 100%;
+      line-height: 1.2;
+    }
+    .depth-slot.is-gk .depth-name {
+      align-items: flex-end;
     }
     .depth-name.primary {
       font-weight: 700;
       color: #0f172a;
       font-size: 9.5pt;
+    }
+    .depth-line {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 4px;
     }
     .depth-label {
       max-width: 160px;
@@ -497,9 +510,11 @@ export function buildOppositionSquadPdfHtml(
     .depth-year {
       flex-shrink: 0;
       font-size: 7.5pt;
-      font-weight: 600;
-      color: #64748b;
+      font-weight: 700;
+      color: #1e3a8a;
       font-variant-numeric: tabular-nums;
+      letter-spacing: 0.02em;
+      line-height: 1.1;
     }
     .depth-starts {
       flex-shrink: 0;
