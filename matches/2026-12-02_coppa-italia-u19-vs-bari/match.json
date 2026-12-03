@@ -6,8 +6,8 @@
     "it": "Napoli vs Bari"
   },
   "subtitle": {
-    "en": "Coppa Italia Primavera · Round of 32 · 2 Dec 2026",
-    "it": "Coppa Italia Primavera · Sedicesimi di finale · 2 dic 2026"
+    "en": "Coppa Italia Primavera · Round of 32 · Cercola · 2 Dec 2026 · Bari won 7–6 on penalties",
+    "it": "Coppa Italia Primavera · Sedicesimi · Cercola · 2 dic 2026 · Bari vince 7–6 ai rigori"
   },
   "date": "2026-12-02",
   "firstLegSlug": "2026-10-17_campionato-bari-vs-u19",
@@ -41,17 +41,318 @@
     "home": 1,
     "away": 1
   },
-  "goals": [],
-  "timeline": [],
-  "formations": [],
+  "goals": [
+    {
+      "minute": 14,
+      "scorer": "Saviano",
+      "teamId": "u19"
+    },
+    {
+      "minute": 65,
+      "scorer": "De Ruvo",
+      "teamId": "bari"
+    }
+  ],
+  "timeline": [
+    {
+      "minute": 1,
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 1,
+      "label": {
+        "en": "Kick-off · Stadio Giuseppe Piccolo, Cercola",
+        "it": "Inizio · Stadio Giuseppe Piccolo, Cercola"
+      }
+    },
+    {
+      "minute": 14,
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 15,
+      "label": {
+        "en": "1–0 Saviano",
+        "it": "1–0 Saviano"
+      }
+    },
+    {
+      "minute": 45,
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 47,
+      "label": {
+        "en": "Half-time 1–0",
+        "it": "Intervallo 1–0"
+      }
+    },
+    {
+      "minute": 45,
+      "type": "substitution",
+      "teamId": "bari",
+      "positionPercent": 48,
+      "label": {
+        "en": "Italia on / Vitale off",
+        "it": "Italia entra / Vitale esce"
+      }
+    },
+    {
+      "minute": 57,
+      "type": "other",
+      "teamId": "bari",
+      "positionPercent": 60,
+      "label": {
+        "en": "Keita yellow",
+        "it": "Keita ammonito"
+      }
+    },
+    {
+      "minute": 61,
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 64,
+      "label": {
+        "en": "Anic and Rovetini on / Riccio and Saviano off",
+        "it": "Anic e Rovetini entrano / Riccio e Saviano escono"
+      }
+    },
+    {
+      "minute": 65,
+      "type": "goal",
+      "teamId": "bari",
+      "positionPercent": 68,
+      "label": {
+        "en": "1–1 De Ruvo",
+        "it": "1–1 De Ruvo"
+      }
+    },
+    {
+      "minute": 69,
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 73,
+      "label": {
+        "en": "Baridò on / De Stefano off",
+        "it": "Baridò entra / De Stefano esce"
+      }
+    },
+    {
+      "minute": 89,
+      "type": "substitution",
+      "teamId": "bari",
+      "positionPercent": 93,
+      "label": {
+        "en": "Scattarelli and Bitetto on / Keita and Alonso off",
+        "it": "Scattarelli e Bitetto entrano / Keita e Alonso escono"
+      }
+    },
+    {
+      "minute": 90,
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 95,
+      "label": {
+        "en": "3 minutes added",
+        "it": "3 minuti di recupero"
+      }
+    },
+    {
+      "minute": 95,
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 99,
+      "label": {
+        "en": "Full time 1–1 · penalties, Bari win 7–6",
+        "it": "Fine 1–1 · rigori, Bari vince 7–6"
+      }
+    }
+  ],
+  "formations": [
+    {
+      "teamId": "u19",
+      "label": {
+        "en": "Napoli Primavera",
+        "it": "Napoli Primavera"
+      },
+      "system": "",
+      "players": [
+        {
+          "number": 0,
+          "name": "Spinelli",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%",
+          "role": "GK",
+          "isGk": true
+        },
+        {
+          "number": 0,
+          "name": "Melnyk",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Santella",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "De Stefano",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Branchizio",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Marotta",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Liccardo",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Chiummariello",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Saviano",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Riccio",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Mané",
+          "teamId": "u19",
+          "positionUnknown": true,
+          "left": "50%"
+        }
+      ]
+    },
+    {
+      "teamId": "bari",
+      "label": {
+        "en": "Bari",
+        "it": "Bari"
+      },
+      "system": "",
+      "players": [
+        {
+          "number": 0,
+          "name": "Falbo",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%",
+          "role": "GK",
+          "isGk": true
+        },
+        {
+          "number": 0,
+          "name": "Dimonte",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Valoroso",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Mundo",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Caputo",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "De Lucia",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Vitale",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "De Ruvo",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Scifoni",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Alonso",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        },
+        {
+          "number": 0,
+          "name": "Keita",
+          "teamId": "bari",
+          "positionUnknown": true,
+          "left": "50%"
+        }
+      ]
+    }
+  ],
   "dynamics": [],
   "teamStats": [],
   "goalkeepers": [],
   "video": {
     "fullMatch": "https://vimeo.com/1252174345/da3dee18fc",
     "notes": {
-      "en": "Full match hosted on Vimeo. 1–1 after 120 minutes; Bari won 7–6 on penalties.",
-      "it": "Partita intera su Vimeo. 1–1 dopo 120 minuti; Bari ha vinto 7–6 ai rigori."
+      "en": "Full match on Vimeo. 1–1 after 90+5; straight to penalties, Bari won 7–6.",
+      "it": "Partita intera su Vimeo. 1–1 dopo il 90+5; si va direttamente ai rigori, Bari vince 7–6."
     }
   },
   "vimeo": {
@@ -60,5 +361,444 @@
     "lastSyncedAt": "2026-12-03T00:03:00.000Z"
   },
   "clips": [],
-  "analysisVideos": []
+  "analysisVideos": [
+    {
+      "id": "gps-report-full-match",
+      "title": {
+        "en": "K-Sport GPS report — full match",
+        "it": "Report GPS K-Sport — partita intera"
+      },
+      "description": {
+        "en": "SSC Napoli Primavera K-Sport full-match GPS vs Bari (10 players, 4 pages).",
+        "it": "Report GPS partita intera K-Sport SSC Napoli Primavera vs Bari (10 giocatori, 4 pagine)."
+      },
+      "videoFile": "gps/Report_GPS_NAPOLI-BARI_2026_12_02.pdf",
+      "kind": "pdf",
+      "tags": [
+        "pdf",
+        "gps",
+        "physical"
+      ]
+    }
+  ],
+  "durationMinutes": 95,
+  "appearances": {
+    "notes": {
+      "en": "Lineups, goals and substitutions from CalcioNapoli24 (2 Dec 2026). Kick-off 15:00 at Stadio Giuseppe Piccolo, Cercola. Coaches: Antonio Nocerino and Michele Anaclerio. The site printed names only, so no shape or shirt numbers are shown. Alonso is Leonardo Alonso Campagna. Open play: Saviano 14′, De Ruvo 65′. After 90+5, straight to penalties (no extra time). Named shoot-out order: Baridò miss, Mundo goal, Esposito goal, Napoleone goal, Chiummariello goal, Bitetto goal, Rovetini goal, Scattarelli goal, Anic goal, Emiliano miss, Marotta goal, Dimonte goal; then an unnamed Napoli goal, an unnamed Bari goal, Branchizio miss, and the Bari winner. Napoli 6–7 Bari. Esposito, Napoleone and Emiliano took penalties without a published entry minute.",
+      "it": "Formazioni, gol e cambi da CalcioNapoli24 (2 dic 2026). Calcio d’inizio alle 15 allo Stadio Giuseppe Piccolo di Cercola. Allenatori: Antonio Nocerino e Michele Anaclerio. Il sito indica solo i nomi, quindi niente modulo né numeri. Alonso è Leonardo Alonso Campagna. Tempi regolamentari: Saviano 14′, De Ruvo 65′. Dopo il 90+5 si va ai rigori, senza tempi supplementari. Sequenza indicata: Baridò errore, Mundo gol, Esposito gol, Napoleone gol, Chiummariello gol, Bitetto gol, Rovetini gol, Scattarelli gol, Anic gol, Emiliano errore, Marotta gol, Dimonte gol; poi un gol del Napoli senza nome, un gol del Bari senza nome, errore di Branchizio e il rigore decisivo del Bari. Napoli 6–7 Bari. Esposito, Napoleone ed Emiliano calciano senza minuto di ingresso pubblicato."
+    },
+    "home": [
+      {
+        "name": "Spinelli",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Melnyk",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Santella",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "De Stefano",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 69
+      },
+      {
+        "name": "Branchizio",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Marotta",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Liccardo",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Chiummariello",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Saviano",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 61,
+        "goals": [
+          14
+        ]
+      },
+      {
+        "name": "Riccio",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 61
+      },
+      {
+        "name": "Mané",
+        "teamId": "u19",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Capasso",
+        "teamId": "u19",
+        "starter": false
+      },
+      {
+        "name": "Candela",
+        "teamId": "u19",
+        "starter": false
+      },
+      {
+        "name": "Lieto",
+        "teamId": "u19",
+        "starter": false
+      },
+      {
+        "name": "Natale",
+        "teamId": "u19",
+        "starter": false
+      },
+      {
+        "name": "Esposito",
+        "teamId": "u19",
+        "starter": false,
+        "notes": {
+          "en": "Penalty taker. The report does not give the minute he came on.",
+          "it": "Rigorista. Il tabellino non indica il minuto di ingresso."
+        }
+      },
+      {
+        "name": "Anic",
+        "teamId": "u19",
+        "starter": false,
+        "onMinute": 61
+      },
+      {
+        "name": "Rovetini",
+        "teamId": "u19",
+        "starter": false,
+        "onMinute": 61
+      },
+      {
+        "name": "Favicchio",
+        "teamId": "u19",
+        "starter": false
+      },
+      {
+        "name": "Baridò",
+        "teamId": "u19",
+        "starter": false,
+        "onMinute": 69
+      }
+    ],
+    "away": [
+      {
+        "name": "Falbo",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Dimonte",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Valoroso",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Mundo",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Caputo",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "De Lucia",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Vitale",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 45
+      },
+      {
+        "name": "De Ruvo",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0,
+        "goals": [
+          65
+        ]
+      },
+      {
+        "name": "Scifoni",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Alonso",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 89
+      },
+      {
+        "name": "Keita",
+        "teamId": "bari",
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 89,
+        "yellowCards": [
+          57
+        ]
+      },
+      {
+        "name": "Cipolla",
+        "teamId": "bari",
+        "starter": false
+      },
+      {
+        "name": "Scattarelli",
+        "teamId": "bari",
+        "starter": false,
+        "onMinute": 89
+      },
+      {
+        "name": "Vilums",
+        "teamId": "bari",
+        "starter": false
+      },
+      {
+        "name": "Ferrarese",
+        "teamId": "bari",
+        "starter": false
+      },
+      {
+        "name": "Bitetto",
+        "teamId": "bari",
+        "starter": false,
+        "onMinute": 89
+      },
+      {
+        "name": "Pizzo",
+        "teamId": "bari",
+        "starter": false
+      },
+      {
+        "name": "Emiliano",
+        "teamId": "bari",
+        "starter": false,
+        "notes": {
+          "en": "Penalty taker. The report does not give the minute he came on.",
+          "it": "Rigorista. Il tabellino non indica il minuto di ingresso."
+        }
+      },
+      {
+        "name": "Leone",
+        "teamId": "bari",
+        "starter": false
+      },
+      {
+        "name": "Napoleone",
+        "teamId": "bari",
+        "starter": false,
+        "notes": {
+          "en": "Penalty taker. The report does not give the minute he came on.",
+          "it": "Rigorista. Il tabellino non indica il minuto di ingresso."
+        }
+      },
+      {
+        "name": "Italia",
+        "teamId": "bari",
+        "starter": false,
+        "onMinute": 45
+      },
+      {
+        "name": "Felice",
+        "teamId": "bari",
+        "starter": false
+      }
+    ]
+  },
+  "gpsStats": [
+    {
+      "half": {
+        "en": "GPS — full match",
+        "it": "GPS — partita intera"
+      },
+      "summary": {
+        "en": "Chiummariello led distance (11947 m) and high intensity (>16 km/h: 2245 m), plus 20–24 km/h (525.28 m). Riccio led density (121 m/min) and metabolic power (10.9 W/kg). Melnyk decelerations (52) and accelerations tied with De Stefano (34). Mané sprint (232.97 m >24 km/h) and the highest plausible top speed (32.08 km/h). Branchizio recovery (76.69%). Saviano Smax is printed as 48.00 km/h, an outlier on the sheet. Full-match average of the 10 players tracked: 9544 m.",
+        "it": "Chiummariello distanza (11947 m) e alta intensità (>16 km/h: 2245 m), più i 20–24 km/h (525,28 m). Riccio densità (121 m/min) e potenza metabolica (10,9 W/kg). Melnyk decelerazioni (52) e accelerazioni a pari con De Stefano (34). Mané sprint (232,97 m >24 km/h) e la velocità massima credibile più alta (32,08 km/h). Branchizio recovery (76,69%). La Smax di Saviano è indicata 48,00 km/h, un valore anomalo sul report. Media partita intera dei 10 giocatori monitorati: 9544 m."
+      },
+      "players": [
+        {
+          "player": "Branchizio",
+          "totalDistanceM": 9424,
+          "distancePerMin": 93,
+          "distanceOver16KmhM": 1020,
+          "distance20to24KmhM": 238.99,
+          "distanceOver24KmhM": 31.91,
+          "metabolicPowerWkg": 8.2,
+          "accelerationsOver3": 25,
+          "decelerationsUnder3": 28,
+          "maxSpeedKmh": 30.66,
+          "recoveryPct": 76.69
+        },
+        {
+          "player": "Chiummariello",
+          "totalDistanceM": 11947,
+          "distancePerMin": 118,
+          "distanceOver16KmhM": 2245,
+          "distance20to24KmhM": 525.28,
+          "distanceOver24KmhM": 179.89,
+          "metabolicPowerWkg": 10.7,
+          "accelerationsOver3": 22,
+          "decelerationsUnder3": 46,
+          "maxSpeedKmh": 29.7,
+          "recoveryPct": 62.83
+        },
+        {
+          "player": "De Stefano",
+          "totalDistanceM": 8465,
+          "distancePerMin": 109,
+          "distanceOver16KmhM": 1184,
+          "distance20to24KmhM": 276.78,
+          "distanceOver24KmhM": 104.75,
+          "metabolicPowerWkg": 10.1,
+          "accelerationsOver3": 34,
+          "decelerationsUnder3": 35,
+          "maxSpeedKmh": 28.33,
+          "recoveryPct": 67.32
+        },
+        {
+          "player": "Liccardo",
+          "totalDistanceM": 8986,
+          "distancePerMin": 102,
+          "distanceOver16KmhM": 1375,
+          "distance20to24KmhM": 386.77,
+          "distanceOver24KmhM": 167.25,
+          "metabolicPowerWkg": 9.1,
+          "accelerationsOver3": 21,
+          "decelerationsUnder3": 30,
+          "maxSpeedKmh": 30.78,
+          "recoveryPct": 70.42
+        },
+        {
+          "player": "Mané",
+          "totalDistanceM": 10864,
+          "distancePerMin": 96,
+          "distanceOver16KmhM": 1317,
+          "distance20to24KmhM": 279.69,
+          "distanceOver24KmhM": 232.97,
+          "metabolicPowerWkg": 8.7,
+          "accelerationsOver3": 30,
+          "decelerationsUnder3": 47,
+          "maxSpeedKmh": 32.08,
+          "recoveryPct": 74.58
+        },
+        {
+          "player": "Marotta",
+          "totalDistanceM": 10712,
+          "distancePerMin": 94,
+          "distanceOver16KmhM": 968,
+          "distance20to24KmhM": 188.8,
+          "distanceOver24KmhM": 118.4,
+          "metabolicPowerWkg": 8.3,
+          "accelerationsOver3": 19,
+          "decelerationsUnder3": 33,
+          "maxSpeedKmh": 30.41,
+          "recoveryPct": 75.59
+        },
+        {
+          "player": "Melnyk",
+          "totalDistanceM": 10587,
+          "distancePerMin": 105,
+          "distanceOver16KmhM": 1257,
+          "distance20to24KmhM": 322.32,
+          "distanceOver24KmhM": 226.19,
+          "metabolicPowerWkg": 9.6,
+          "accelerationsOver3": 34,
+          "decelerationsUnder3": 52,
+          "maxSpeedKmh": 31.04,
+          "recoveryPct": 69.03
+        },
+        {
+          "player": "Riccio",
+          "totalDistanceM": 9032,
+          "distancePerMin": 121,
+          "distanceOver16KmhM": 1494,
+          "distance20to24KmhM": 329.34,
+          "distanceOver24KmhM": 219.52,
+          "metabolicPowerWkg": 10.9,
+          "accelerationsOver3": 20,
+          "decelerationsUnder3": 20,
+          "maxSpeedKmh": 31.27,
+          "recoveryPct": 62.56
+        },
+        {
+          "player": "Santella",
+          "totalDistanceM": 8535,
+          "distancePerMin": 98,
+          "distanceOver16KmhM": 1272,
+          "distance20to24KmhM": 369.71,
+          "distanceOver24KmhM": 141.08,
+          "metabolicPowerWkg": 8.9,
+          "accelerationsOver3": 24,
+          "decelerationsUnder3": 28,
+          "maxSpeedKmh": 28.68,
+          "recoveryPct": 73.36
+        },
+        {
+          "player": "Saviano",
+          "totalDistanceM": 6890,
+          "distancePerMin": 105,
+          "distanceOver16KmhM": 1039,
+          "distance20to24KmhM": 317.67,
+          "distanceOver24KmhM": 98.75,
+          "metabolicPowerWkg": 9.3,
+          "accelerationsOver3": 11,
+          "decelerationsUnder3": 19,
+          "maxSpeedKmh": 48.0,
+          "recoveryPct": 72.0
+        }
+      ]
+    }
+  ]
 }
