@@ -172,86 +172,96 @@
         "en": "Napoli Primavera",
         "it": "Napoli Primavera"
       },
-      "system": "",
+      "system": "3-4-1-2",
       "players": [
         {
-          "number": 0,
+          "number": 1,
           "name": "Spinelli",
           "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%",
           "role": "GK",
+          "bottom": "10%",
+          "left": "50%",
           "isGk": true
         },
         {
-          "number": 0,
-          "name": "Melnyk",
-          "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%"
-        },
-        {
-          "number": 0,
-          "name": "Santella",
-          "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%"
-        },
-        {
-          "number": 0,
-          "name": "De Stefano",
-          "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%"
-        },
-        {
-          "number": 0,
-          "name": "Branchizio",
-          "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%"
-        },
-        {
-          "number": 0,
-          "name": "Marotta",
-          "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%"
-        },
-        {
-          "number": 0,
+          "number": 15,
           "name": "Liccardo",
           "teamId": "u19",
-          "positionUnknown": true,
+          "role": "RCB",
+          "bottom": "24%",
+          "left": "25%"
+        },
+        {
+          "number": 6,
+          "name": "Marotta",
+          "teamId": "u19",
+          "role": "CB",
+          "bottom": "22%",
           "left": "50%"
         },
         {
-          "number": 0,
+          "number": 5,
+          "name": "Branchizio",
+          "teamId": "u19",
+          "role": "LCB",
+          "bottom": "24%",
+          "left": "75%"
+        },
+        {
+          "number": 3,
+          "name": "Santella",
+          "teamId": "u19",
+          "role": "RWB",
+          "bottom": "44%",
+          "left": "10%"
+        },
+        {
+          "number": 8,
           "name": "Chiummariello",
           "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%"
+          "role": "RCM",
+          "bottom": "40%",
+          "left": "37%"
         },
         {
-          "number": 0,
-          "name": "Saviano",
+          "number": 4,
+          "name": "De Stefano",
           "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%"
+          "role": "LCM",
+          "bottom": "40%",
+          "left": "63%"
         },
         {
-          "number": 0,
+          "number": 7,
+          "name": "Melnyk",
+          "teamId": "u19",
+          "role": "LWB",
+          "bottom": "44%",
+          "left": "90%"
+        },
+        {
+          "number": 10,
           "name": "Riccio",
           "teamId": "u19",
-          "positionUnknown": true,
+          "role": "CAM",
+          "bottom": "58%",
           "left": "50%"
         },
         {
-          "number": 0,
+          "number": 11,
           "name": "Mané",
           "teamId": "u19",
-          "positionUnknown": true,
-          "left": "50%"
+          "role": "RS",
+          "bottom": "76%",
+          "left": "35%"
+        },
+        {
+          "number": 9,
+          "name": "Saviano",
+          "teamId": "u19",
+          "role": "LS",
+          "bottom": "76%",
+          "left": "65%"
         }
       ]
     },
@@ -261,86 +271,96 @@
         "en": "Bari",
         "it": "Bari"
       },
-      "system": "",
+      "system": "4-3-1-2",
       "players": [
         {
-          "number": 0,
+          "number": 1,
           "name": "Falbo",
           "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%",
           "role": "GK",
+          "top": "10%",
+          "left": "50%",
           "isGk": true
         },
         {
-          "number": 0,
+          "number": 2,
           "name": "Dimonte",
           "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%"
+          "role": "RB",
+          "top": "26%",
+          "left": "18%"
         },
         {
-          "number": 0,
-          "name": "Valoroso",
-          "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%"
-        },
-        {
-          "number": 0,
-          "name": "Mundo",
-          "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%"
-        },
-        {
-          "number": 0,
+          "number": 5,
           "name": "Caputo",
           "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%"
+          "role": "RCB",
+          "top": "24%",
+          "left": "38%"
         },
         {
-          "number": 0,
+          "number": 6,
           "name": "De Lucia",
           "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%"
+          "role": "LCB",
+          "top": "24%",
+          "left": "62%"
         },
         {
-          "number": 0,
+          "number": 3,
+          "name": "Valoroso",
+          "teamId": "bari",
+          "role": "LB",
+          "top": "26%",
+          "left": "82%"
+        },
+        {
+          "number": 7,
           "name": "Vitale",
           "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%"
+          "role": "RCM",
+          "top": "45%",
+          "left": "28%"
         },
         {
-          "number": 0,
-          "name": "De Ruvo",
+          "number": 4,
+          "name": "Mundo",
           "teamId": "bari",
-          "positionUnknown": true,
+          "role": "CDM",
+          "top": "42%",
           "left": "50%"
         },
         {
-          "number": 0,
-          "name": "Scifoni",
-          "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%"
-        },
-        {
-          "number": 0,
+          "number": 10,
           "name": "Alonso",
           "teamId": "bari",
-          "positionUnknown": true,
+          "role": "LCM",
+          "top": "45%",
+          "left": "72%"
+        },
+        {
+          "number": 8,
+          "name": "De Ruvo",
+          "teamId": "bari",
+          "role": "CAM",
+          "top": "60%",
           "left": "50%"
         },
         {
-          "number": 0,
+          "number": 9,
+          "name": "Scifoni",
+          "teamId": "bari",
+          "role": "RST",
+          "top": "75%",
+          "left": "38%"
+        },
+        {
+          "number": 11,
           "name": "Keita",
           "teamId": "bari",
-          "positionUnknown": true,
-          "left": "50%"
+          "role": "LST",
+          "top": "75%",
+          "left": "62%"
         }
       ]
     }
@@ -384,8 +404,8 @@
   "durationMinutes": 95,
   "appearances": {
     "notes": {
-      "en": "Lineups, goals and substitutions from CalcioNapoli24 (2 Dec 2026). Kick-off 15:00 at Stadio Giuseppe Piccolo, Cercola. Coaches: Antonio Nocerino and Michele Anaclerio. The site printed names only, so no shape or shirt numbers are shown. Alonso is Leonardo Alonso Campagna. Open play: Saviano 14′, De Ruvo 65′. After 90+5, straight to penalties (no extra time). Named shoot-out order: Baridò miss, Mundo goal, Esposito goal, Napoleone goal, Chiummariello goal, Bitetto goal, Rovetini goal, Scattarelli goal, Anic goal, Emiliano miss, Marotta goal, Dimonte goal; then an unnamed Napoli goal, an unnamed Bari goal, Branchizio miss, and the Bari winner. Napoli 6–7 Bari. Esposito, Napoleone and Emiliano took penalties without a published entry minute.",
-      "it": "Formazioni, gol e cambi da CalcioNapoli24 (2 dic 2026). Calcio d’inizio alle 15 allo Stadio Giuseppe Piccolo di Cercola. Allenatori: Antonio Nocerino e Michele Anaclerio. Il sito indica solo i nomi, quindi niente modulo né numeri. Alonso è Leonardo Alonso Campagna. Tempi regolamentari: Saviano 14′, De Ruvo 65′. Dopo il 90+5 si va ai rigori, senza tempi supplementari. Sequenza indicata: Baridò errore, Mundo gol, Esposito gol, Napoleone gol, Chiummariello gol, Bitetto gol, Rovetini gol, Scattarelli gol, Anic gol, Emiliano errore, Marotta gol, Dimonte gol; poi un gol del Napoli senza nome, un gol del Bari senza nome, errore di Branchizio e il rigore decisivo del Bari. Napoli 6–7 Bari. Esposito, Napoleone ed Emiliano calciano senza minuto di ingresso pubblicato."
+      "en": "Lineups, goals and substitutions from CalcioNapoli24 (2 Dec 2026). Kick-off 15:00 at Stadio Giuseppe Piccolo, Cercola. Coaches: Antonio Nocerino and Michele Anaclerio. Napoli 3-4-1-2, Bari 4-3-1-2. Alonso is Leonardo Alonso Campagna. Open play: Saviano 14′, De Ruvo 65′. After 90+5, straight to penalties (no extra time). Named shoot-out order: Baridò miss, Mundo goal, Esposito goal, Napoleone goal, Chiummariello goal, Bitetto goal, Rovetini goal, Scattarelli goal, Anic goal, Emiliano miss, Marotta goal, Dimonte goal; then an unnamed Napoli goal, an unnamed Bari goal, Branchizio miss, and the Bari winner. Napoli 6–7 Bari. Esposito, Napoleone and Emiliano took penalties without a published entry minute.",
+      "it": "Formazioni, gol e cambi da CalcioNapoli24 (2 dic 2026). Calcio d’inizio alle 15 allo Stadio Giuseppe Piccolo di Cercola. Allenatori: Antonio Nocerino e Michele Anaclerio. Napoli 3-4-1-2, Bari 4-3-1-2. Alonso è Leonardo Alonso Campagna. Tempi regolamentari: Saviano 14′, De Ruvo 65′. Dopo il 90+5 si va ai rigori, senza tempi supplementari. Sequenza indicata: Baridò errore, Mundo gol, Esposito gol, Napoleone gol, Chiummariello gol, Bitetto gol, Rovetini gol, Scattarelli gol, Anic gol, Emiliano errore, Marotta gol, Dimonte gol; poi un gol del Napoli senza nome, un gol del Bari senza nome, errore di Branchizio e il rigore decisivo del Bari. Napoli 6–7 Bari. Esposito, Napoleone ed Emiliano calciano senza minuto di ingresso pubblicato."
     },
     "home": [
       {
