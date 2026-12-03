@@ -16,7 +16,7 @@
     "en": "Coppa Italia",
     "it": "Coppa Italia"
   },
-  "status": "draft",
+  "status": "published",
   "homeTeam": {
     "id": "u19",
     "name": {
@@ -38,8 +38,8 @@
     "logo": "logos/bari.png"
   },
   "score": {
-    "home": null,
-    "away": null
+    "home": 1,
+    "away": 1
   },
   "goals": [],
   "timeline": [],
@@ -48,11 +48,16 @@
   "teamStats": [],
   "goalkeepers": [],
   "video": {
-    "fullMatch": null,
+    "fullMatch": "https://vimeo.com/1252174345/da3dee18fc",
     "notes": {
-      "en": "Coppa Italia Round of 32 — Napoli vs Bari (2 Dec 2026). Full match video TBA.",
-      "it": "Coppa Italia Sedicesimi — Napoli vs Bari (2 dic 2026). Video gara completo in arrivo."
+      "en": "Full match hosted on Vimeo. 1–1 after 120 minutes; Bari won 7–6 on penalties.",
+      "it": "Partita intera su Vimeo. 1–1 dopo 120 minuti; Bari ha vinto 7–6 ai rigori."
     }
+  },
+  "vimeo": {
+    "folderId": "31420496",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31420496",
+    "lastSyncedAt": "2026-12-03T00:03:00.000Z"
   },
   "clips": [],
   "analysisVideos": []

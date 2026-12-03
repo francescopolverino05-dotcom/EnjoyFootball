@@ -1927,7 +1927,8 @@
               "date": "2026-12-02",
               "home": "Napoli",
               "away": "Bari",
-              "score": null,
+              "score": "1-1",
+              "penalties": "6-7",
               "ourClub": "napoli",
               "us": true,
               "matchSlug": "2026-12-02_coppa-italia-u19-vs-bari"
