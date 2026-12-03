@@ -1346,7 +1346,7 @@ if (bari) {
  * Pescara U19 — Primavera 2 girone B, next league opponent (5 Dec 2026).
  * 4-3-3 read from the distinta numbers; Francesco confirmed the numbering:
  * Pescara 2/3/5/6 = back four, 4/8/11 = midfield three, 7/9/10 = front three.
- * Pescara-only pitch numbers (override of the default P2 4-3-3 map): RW 7, RCM 8, LW 10, LCM 11.
+ * Pescara-only pitch numbers (override of the default P2 4-3-3 map): CDM 8, RCM 4, RW 7, LW 10, LCM 11.
  * Depth = last 7 distinte (Ascoli 10/10 – Pisa 28/11).
  */
 const pescara = OPPONENTS.find((o) => o.id === 'pescara');
@@ -1360,8 +1360,8 @@ if (pescara) {
       { number: 5, name: p.RCB, role: 'RCB', teamId, top: '22%', left: '38%' },
       { number: 6, name: p.LCB, role: 'LCB', teamId, top: '22%', left: '62%' },
       { number: 3, name: p.LB, role: 'LB', teamId, top: '24%', left: '82%' },
-      { number: 4, name: p.CDM, role: 'CDM', teamId, top: '40%', left: '50%' },
-      { number: 8, name: p.RCM, role: 'RCM', teamId, top: '52%', left: '32%' },
+      { number: 8, name: p.CDM, role: 'CDM', teamId, top: '40%', left: '50%' },
+      { number: 4, name: p.RCM, role: 'RCM', teamId, top: '52%', left: '32%' },
       { number: 11, name: p.LCM, role: 'LCM', teamId, top: '52%', left: '68%' },
       { number: 7, name: p.RW, role: 'RW', teamId, top: '70%', left: '18%' },
       { number: 9, name: p.ST, role: 'ST', teamId, top: '78%', left: '50%' },
@@ -1377,8 +1377,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Bonassi", RB: "Marrone", RCB: "Troiano", LCB: "Valori", LB: "Rossi", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Morazzini", ST: "Giacalone", LW: "Shehaj" }),
       notes: {
-        en: "Primavera 2 MD10, 28 Nov 2026, away, Pisa 6–1 Pescara (official distinta). Goal: Shehaj 62′. 4-3-3 (Pescara numbering): Bonassi 1; Marrone 2, Troiano 5, Valori 6, Rossi 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Giacalone 9, Shehaj 10. Subs: Mantini for Rossi 60′, Centi for Morazzini 60′, Spinosi for Bonetto 60′, Tarantelli for Lettieri 72′, Muzi for Marrone 85′.",
-        it: "Primavera 2 gior. 10, 28 nov 2026, trasferta, Pisa 6–1 Pescara (distinta ufficiale). Gol: Shehaj 62′. 4-3-3 (numerazione Pescara): Bonassi 1; Marrone 2, Troiano 5, Valori 6, Rossi 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Giacalone 9, Shehaj 10. Sub: Mantini per Rossi 60′, Centi per Morazzini 60′, Spinosi per Bonetto 60′, Tarantelli per Lettieri 72′, Muzi per Marrone 85′.",
+        en: "Primavera 2 MD10, 28 Nov 2026, away, Pisa 6–1 Pescara (official distinta). Goal: Shehaj 62′. 4-3-3 (Pescara numbering): Bonassi 1; Marrone 2, Troiano 5, Valori 6, Rossi 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Giacalone 9, Shehaj 10. Subs: Mantini for Rossi 60′, Centi for Morazzini 60′, Spinosi for Bonetto 60′, Tarantelli for Lettieri 72′, Muzi for Marrone 85′.",
+        it: "Primavera 2 gior. 10, 28 nov 2026, trasferta, Pisa 6–1 Pescara (distinta ufficiale). Gol: Shehaj 62′. 4-3-3 (numerazione Pescara): Bonassi 1; Marrone 2, Troiano 5, Valori 6, Rossi 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Giacalone 9, Shehaj 10. Sub: Mantini per Rossi 60′, Centi per Morazzini 60′, Spinosi per Bonetto 60′, Tarantelli per Lettieri 72′, Muzi per Marrone 85′.",
       },
     },
     {
@@ -1387,8 +1387,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Bonassi", RB: "Marrone", RCB: "Muzi", LCB: "Valori", LB: "Rossi", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Morazzini", ST: "Bacalini", LW: "Giacalone" }),
       notes: {
-        en: "Primavera 2 MD9, 21 Nov 2026, home, Pescara 5–0 Cosenza (distinta). Goals: Morazzini 2′, Lettieri 7′, Massini 10′, Giacalone 39′, Centi 72′. 4-3-3 (Pescara numbering): Bonassi 1; Marrone 2, Muzi 5, Valori 6, Rossi 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Bacalini 9, Giacalone 10. Subs: Centi for Morazzini 56′, Mantini for Marrone 56′, D'Aversa for Rossi 76′, Leonardi for Massini 76′, Graziano for Bacalini 76′.",
-        it: "Primavera 2 gior. 9, 21 nov 2026, casa, Pescara 5–0 Cosenza (distinta). Gol: Morazzini 2′, Lettieri 7′, Massini 10′, Giacalone 39′, Centi 72′. 4-3-3 (numerazione Pescara): Bonassi 1; Marrone 2, Muzi 5, Valori 6, Rossi 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Bacalini 9, Giacalone 10. Sub: Centi per Morazzini 56′, Mantini per Marrone 56′, D'Aversa per Rossi 76′, Leonardi per Massini 76′, Graziano per Bacalini 76′.",
+        en: "Primavera 2 MD9, 21 Nov 2026, home, Pescara 5–0 Cosenza (distinta). Goals: Morazzini 2′, Lettieri 7′, Massini 10′, Giacalone 39′, Centi 72′. 4-3-3 (Pescara numbering): Bonassi 1; Marrone 2, Muzi 5, Valori 6, Rossi 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Bacalini 9, Giacalone 10. Subs: Centi for Morazzini 56′, Mantini for Marrone 56′, D'Aversa for Rossi 76′, Leonardi for Massini 76′, Graziano for Bacalini 76′.",
+        it: "Primavera 2 gior. 9, 21 nov 2026, casa, Pescara 5–0 Cosenza (distinta). Gol: Morazzini 2′, Lettieri 7′, Massini 10′, Giacalone 39′, Centi 72′. 4-3-3 (numerazione Pescara): Bonassi 1; Marrone 2, Muzi 5, Valori 6, Rossi 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Bacalini 9, Giacalone 10. Sub: Centi per Morazzini 56′, Mantini per Marrone 56′, D'Aversa per Rossi 76′, Leonardi per Massini 76′, Graziano per Bacalini 76′.",
       },
     },
     {
@@ -1397,8 +1397,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Doronzo", RB: "Marrone", RCB: "Muzi", LCB: "Valori", LB: "Rossi", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Morazzini", ST: "Bacalini", LW: "Shehaj" }),
       notes: {
-        en: "Primavera 2 MD8, 7 Nov 2026, away, Perugia 3–2 Pescara (official distinta). 4-3-3 (Pescara numbering): Doronzo 1; Marrone 2, Muzi 5, Valori 6, Rossi 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Bacalini 9, Shehaj 10. Subs: Di Leonardo for Bonetto 66′, Giacalone for Bacalini 66′, Orsini for Morazzini 73′, Mantini for Marrone 73′, Turcu for Muzi 80′.",
-        it: "Primavera 2 gior. 8, 7 nov 2026, trasferta, Perugia 3–2 Pescara (distinta ufficiale). 4-3-3 (numerazione Pescara): Doronzo 1; Marrone 2, Muzi 5, Valori 6, Rossi 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Bacalini 9, Shehaj 10. Sub: Di Leonardo per Bonetto 66′, Giacalone per Bacalini 66′, Orsini per Morazzini 73′, Mantini per Marrone 73′, Turcu per Muzi 80′.",
+        en: "Primavera 2 MD8, 7 Nov 2026, away, Perugia 3–2 Pescara (official distinta). 4-3-3 (Pescara numbering): Doronzo 1; Marrone 2, Muzi 5, Valori 6, Rossi 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Bacalini 9, Shehaj 10. Subs: Di Leonardo for Bonetto 66′, Giacalone for Bacalini 66′, Orsini for Morazzini 73′, Mantini for Marrone 73′, Turcu for Muzi 80′.",
+        it: "Primavera 2 gior. 8, 7 nov 2026, trasferta, Perugia 3–2 Pescara (distinta ufficiale). 4-3-3 (numerazione Pescara): Doronzo 1; Marrone 2, Muzi 5, Valori 6, Rossi 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Bacalini 9, Shehaj 10. Sub: Di Leonardo per Bonetto 66′, Giacalone per Bacalini 66′, Orsini per Morazzini 73′, Mantini per Marrone 73′, Turcu per Muzi 80′.",
       },
     },
     {
@@ -1407,8 +1407,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Doronzo", RB: "Servalli", RCB: "Rossi", LCB: "Valori", LB: "Gui", CDM: "Di Leonardo", RCM: "Massini", LCM: "Bonetto", RW: "Morazzini", ST: "Shehaj", LW: "Giacalone" }),
       notes: {
-        en: "Primavera 2 MD7, 1 Nov 2026, home, Pescara 0–3 Spezia (distinta). 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Rossi 5, Valori 6, Gui 3; Di Leonardo 4; Massini 8, Bonetto 11; Morazzini 7, Shehaj 9, Giacalone 10. Subs: Lettieri for Di Leonardo 46′, Centi for Massini 65′, Marrone for Servalli 71′, Orsini for Gui 77′, Tarantelli for Bonetto 77′.",
-        it: "Primavera 2 gior. 7, 1 nov 2026, casa, Pescara 0–3 Spezia (distinta). 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Rossi 5, Valori 6, Gui 3; Di Leonardo 4; Massini 8, Bonetto 11; Morazzini 7, Shehaj 9, Giacalone 10. Sub: Lettieri per Di Leonardo 46′, Centi per Massini 65′, Marrone per Servalli 71′, Orsini per Gui 77′, Tarantelli per Bonetto 77′.",
+        en: "Primavera 2 MD7, 1 Nov 2026, home, Pescara 0–3 Spezia (distinta). 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Rossi 5, Valori 6, Gui 3; Di Leonardo 8; Massini 4, Bonetto 11; Morazzini 7, Shehaj 9, Giacalone 10. Subs: Lettieri for Di Leonardo 46′, Centi for Massini 65′, Marrone for Servalli 71′, Orsini for Gui 77′, Tarantelli for Bonetto 77′.",
+        it: "Primavera 2 gior. 7, 1 nov 2026, casa, Pescara 0–3 Spezia (distinta). 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Rossi 5, Valori 6, Gui 3; Di Leonardo 8; Massini 4, Bonetto 11; Morazzini 7, Shehaj 9, Giacalone 10. Sub: Lettieri per Di Leonardo 46′, Centi per Massini 65′, Marrone per Servalli 71′, Orsini per Gui 77′, Tarantelli per Bonetto 77′.",
       },
     },
     {
@@ -1417,8 +1417,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Doronzo", RB: "Servalli", RCB: "Valori", LCB: "Troiano", LB: "Gui", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Morazzini", ST: "Shehaj", LW: "Giacalone" }),
       notes: {
-        en: "Primavera 2 MD6, 24 Oct 2026, away, Bari 0–1 Pescara (distinta; subs from MondoPrimavera live report). Goal: Shehaj 90+′. 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Valori 5, Troiano 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Shehaj 9, Giacalone 10. Subs: Marrone for Servalli 57′, Di Leonardo for Bonetto 57′, Muzi for Valori 57′, Rossi for Gui 63′, Mantini for Troiano 71′.",
-        it: "Primavera 2 gior. 6, 24 ott 2026, trasferta, Bari 0–1 Pescara (distinta; cambi dalla diretta MondoPrimavera). Gol: Shehaj 90+′. 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Valori 5, Troiano 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Shehaj 9, Giacalone 10. Sub: Marrone per Servalli 57′, Di Leonardo per Bonetto 57′, Muzi per Valori 57′, Rossi per Gui 63′, Mantini per Troiano 71′.",
+        en: "Primavera 2 MD6, 24 Oct 2026, away, Bari 0–1 Pescara (distinta; subs from MondoPrimavera live report). Goal: Shehaj 90+′. 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Valori 5, Troiano 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Shehaj 9, Giacalone 10. Subs: Marrone for Servalli 57′, Di Leonardo for Bonetto 57′, Muzi for Valori 57′, Rossi for Gui 63′, Mantini for Troiano 71′.",
+        it: "Primavera 2 gior. 6, 24 ott 2026, trasferta, Bari 0–1 Pescara (distinta; cambi dalla diretta MondoPrimavera). Gol: Shehaj 90+′. 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Valori 5, Troiano 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Shehaj 9, Giacalone 10. Sub: Marrone per Servalli 57′, Di Leonardo per Bonetto 57′, Muzi per Valori 57′, Rossi per Gui 63′, Mantini per Troiano 71′.",
       },
     },
     {
@@ -1427,8 +1427,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Doronzo", RB: "Servalli", RCB: "Rossi", LCB: "Valori", LB: "Gui", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Morazzini", ST: "Shehaj", LW: "Giacalone" }),
       notes: {
-        en: "Primavera 2 MD5, 17 Oct 2026, home, Pescara 3–3 Salernitana (distinta). The sheet also lists a 46′ change \"4/18\" (Mantini for Massini), duplicated at 70′ – unclear. 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Rossi 5, Valori 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Shehaj 9, Giacalone 10. Subs: Bacalini for Morazzini 57′, Mantini for Massini 70′, Muzi for Servalli 78′, Centi for Giacalone 78′.",
-        it: "Primavera 2 gior. 5, 17 ott 2026, casa, Pescara 3–3 Salernitana (distinta). La distinta riporta anche \"4/18\" al 46′ (Mantini per Massini), ripetuto al 70′ – non chiaro. 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Rossi 5, Valori 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Shehaj 9, Giacalone 10. Sub: Bacalini per Morazzini 57′, Mantini per Massini 70′, Muzi per Servalli 78′, Centi per Giacalone 78′.",
+        en: "Primavera 2 MD5, 17 Oct 2026, home, Pescara 3–3 Salernitana (distinta). The sheet also lists a 46′ change \"4/18\" (Mantini for Massini), duplicated at 70′ – unclear. 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Rossi 5, Valori 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Shehaj 9, Giacalone 10. Subs: Bacalini for Morazzini 57′, Mantini for Massini 70′, Muzi for Servalli 78′, Centi for Giacalone 78′.",
+        it: "Primavera 2 gior. 5, 17 ott 2026, casa, Pescara 3–3 Salernitana (distinta). La distinta riporta anche \"4/18\" al 46′ (Mantini per Massini), ripetuto al 70′ – non chiaro. 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Rossi 5, Valori 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Shehaj 9, Giacalone 10. Sub: Bacalini per Morazzini 57′, Mantini per Massini 70′, Muzi per Servalli 78′, Centi per Giacalone 78′.",
       },
     },
     {
@@ -1437,8 +1437,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Doronzo", RB: "Servalli", RCB: "Rossi", LCB: "Valori", LB: "La Barba", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Giacalone", ST: "Turcu", LW: "Shehaj" }),
       notes: {
-        en: "Primavera 2 MD4, 10 Oct 2026, home, Pescara 5–2 Ascoli (distinta). Troiano suspended. 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Rossi 5, Valori 6, La Barba 3; Massini 4; Bonetto 8, Lettieri 11; Giacalone 7, Turcu 9, Shehaj 10. Subs: Centi for Turcu 54′, Di Leonardo for Bonetto 70′, Mantini for Massini 83′, Bacalini for Shehaj 83′.",
-        it: "Primavera 2 gior. 4, 10 ott 2026, casa, Pescara 5–2 Ascoli (distinta). Troiano squalificato. 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Rossi 5, Valori 6, La Barba 3; Massini 4; Bonetto 8, Lettieri 11; Giacalone 7, Turcu 9, Shehaj 10. Sub: Centi per Turcu 54′, Di Leonardo per Bonetto 70′, Mantini per Massini 83′, Bacalini per Shehaj 83′.",
+        en: "Primavera 2 MD4, 10 Oct 2026, home, Pescara 5–2 Ascoli (distinta). Troiano suspended. 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Rossi 5, Valori 6, La Barba 3; Massini 8; Bonetto 4, Lettieri 11; Giacalone 7, Turcu 9, Shehaj 10. Subs: Centi for Turcu 54′, Di Leonardo for Bonetto 70′, Mantini for Massini 83′, Bacalini for Shehaj 83′.",
+        it: "Primavera 2 gior. 4, 10 ott 2026, casa, Pescara 5–2 Ascoli (distinta). Troiano squalificato. 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Rossi 5, Valori 6, La Barba 3; Massini 8; Bonetto 4, Lettieri 11; Giacalone 7, Turcu 9, Shehaj 10. Sub: Centi per Turcu 54′, Di Leonardo per Bonetto 70′, Mantini per Massini 83′, Bacalini per Shehaj 83′.",
       },
     },
     {
@@ -1447,8 +1447,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Doronzo", RB: "Servalli", RCB: "Troiano", LCB: "Valori", LB: "Gui", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Giacalone", ST: "Bacalini", LW: "Shehaj" }),
       notes: {
-        en: "Primavera 2 MD3, 19 Sep 2026, away, Monopoli 2–2 Pescara (distinta). Troiano sent off 83′. 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Troiano 5, Valori 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Giacalone 7, Bacalini 9, Shehaj 10. Subs: Centi for Bonetto 46′, Turcu for Bacalini 66′, Muzi for Massini 66′, Mantini for Shehaj 79′, Cipollone for Servalli 84′.",
-        it: "Primavera 2 gior. 3, 19 set 2026, trasferta, Monopoli 2–2 Pescara (distinta). Troiano espulso 83′. 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Troiano 5, Valori 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Giacalone 7, Bacalini 9, Shehaj 10. Sub: Centi per Bonetto 46′, Turcu per Bacalini 66′, Muzi per Massini 66′, Mantini per Shehaj 79′, Cipollone per Servalli 84′.",
+        en: "Primavera 2 MD3, 19 Sep 2026, away, Monopoli 2–2 Pescara (distinta). Troiano sent off 83′. 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Troiano 5, Valori 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Giacalone 7, Bacalini 9, Shehaj 10. Subs: Centi for Bonetto 46′, Turcu for Bacalini 66′, Muzi for Massini 66′, Mantini for Shehaj 79′, Cipollone for Servalli 84′.",
+        it: "Primavera 2 gior. 3, 19 set 2026, trasferta, Monopoli 2–2 Pescara (distinta). Troiano espulso 83′. 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Troiano 5, Valori 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Giacalone 7, Bacalini 9, Shehaj 10. Sub: Centi per Bonetto 46′, Turcu per Bacalini 66′, Muzi per Massini 66′, Mantini per Shehaj 79′, Cipollone per Servalli 84′.",
       },
     },
     {
@@ -1457,8 +1457,8 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Doronzo", RB: "Marrone", RCB: "Troiano", LCB: "Valori", LB: "Gui", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Giacalone", ST: "Bacalini", LW: "Shehaj" }),
       notes: {
-        en: "Primavera 2 MD2, 12 Sep 2026, home, Pescara 3–1 Benevento (distinta). 4-3-3 (Pescara numbering): Doronzo 1; Marrone 2, Troiano 5, Valori 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Giacalone 7, Bacalini 9, Shehaj 10. Subs: Servalli for Marrone 61′, Orsini for Shehaj 71′, Mantini for Massini 71′, Turcu for Bacalini 87′, Di Leonardo for Lettieri 87′.",
-        it: "Primavera 2 gior. 2, 12 set 2026, casa, Pescara 3–1 Benevento (distinta). 4-3-3 (numerazione Pescara): Doronzo 1; Marrone 2, Troiano 5, Valori 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Giacalone 7, Bacalini 9, Shehaj 10. Sub: Servalli per Marrone 61′, Orsini per Shehaj 71′, Mantini per Massini 71′, Turcu per Bacalini 87′, Di Leonardo per Lettieri 87′.",
+        en: "Primavera 2 MD2, 12 Sep 2026, home, Pescara 3–1 Benevento (distinta). 4-3-3 (Pescara numbering): Doronzo 1; Marrone 2, Troiano 5, Valori 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Giacalone 7, Bacalini 9, Shehaj 10. Subs: Servalli for Marrone 61′, Orsini for Shehaj 71′, Mantini for Massini 71′, Turcu for Bacalini 87′, Di Leonardo for Lettieri 87′.",
+        it: "Primavera 2 gior. 2, 12 set 2026, casa, Pescara 3–1 Benevento (distinta). 4-3-3 (numerazione Pescara): Doronzo 1; Marrone 2, Troiano 5, Valori 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Giacalone 7, Bacalini 9, Shehaj 10. Sub: Servalli per Marrone 61′, Orsini per Shehaj 71′, Mantini per Massini 71′, Turcu per Bacalini 87′, Di Leonardo per Lettieri 87′.",
       },
     },
     {
@@ -1467,16 +1467,16 @@ if (pescara) {
       system: '4-3-3',
       players: pescara433({ GK: "Doronzo", RB: "Servalli", RCB: "Valori", LCB: "Troiano", LB: "Gui", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Morazzini", ST: "Bacalini", LW: "Shehaj" }),
       notes: {
-        en: "Primavera 2 MD1, 5 Sep 2026, away, Palermo 3–1 Pescara (official tabellino). 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Valori 5, Troiano 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Bacalini 9, Shehaj 10. Subs: Muzi for Troiano 46′, Turcu for Bacalini 58′, Giacalone for Morazzini 58′, Rossi for Valori 70′, Marrone for Gui 80′.",
-        it: "Primavera 2 gior. 1, 5 set 2026, trasferta, Palermo 3–1 Pescara (tabellino ufficiale). 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Valori 5, Troiano 6, Gui 3; Massini 4; Bonetto 8, Lettieri 11; Morazzini 7, Bacalini 9, Shehaj 10. Sub: Muzi per Troiano 46′, Turcu per Bacalini 58′, Giacalone per Morazzini 58′, Rossi per Valori 70′, Marrone per Gui 80′.",
+        en: "Primavera 2 MD1, 5 Sep 2026, away, Palermo 3–1 Pescara (official tabellino). 4-3-3 (Pescara numbering): Doronzo 1; Servalli 2, Valori 5, Troiano 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Bacalini 9, Shehaj 10. Subs: Muzi for Troiano 46′, Turcu for Bacalini 58′, Giacalone for Morazzini 58′, Rossi for Valori 70′, Marrone for Gui 80′.",
+        it: "Primavera 2 gior. 1, 5 set 2026, trasferta, Palermo 3–1 Pescara (tabellino ufficiale). 4-3-3 (numerazione Pescara): Doronzo 1; Servalli 2, Valori 5, Troiano 6, Gui 3; Massini 8; Bonetto 4, Lettieri 11; Morazzini 7, Bacalini 9, Shehaj 10. Sub: Muzi per Troiano 46′, Turcu per Bacalini 58′, Giacalone per Morazzini 58′, Rossi per Valori 70′, Marrone per Gui 80′.",
       },
     },
   ];
   pescara.squadDepth = {
     system: '1-4-3-3',
     note: {
-      en: 'Last 7 matches (Ascoli 10/10, Salernitana 17/10, Bari 24/10, Spezia 1/11, Perugia 7/11, Cosenza 21/11, Pisa 28/11) from the distinte, 4-3-3 with Pescara numbering (7 RW, 8 RCM, 10 LW, 11 LCM). Order = most starts in that slot.',
-      it: 'Ultime 7 partite (Ascoli 10/10, Salernitana 17/10, Bari 24/10, Spezia 1/11, Perugia 7/11, Cosenza 21/11, Pisa 28/11) dalle distinte, 4-3-3 con la numerazione del Pescara (7 ala destra, 8 mezzala destra, 10 ala sinistra, 11 mezzala sinistra). Ordine = più titolari in quel ruolo.',
+      en: 'Last 7 matches (Ascoli 10/10, Salernitana 17/10, Bari 24/10, Spezia 1/11, Perugia 7/11, Cosenza 21/11, Pisa 28/11) from the distinte, 4-3-3 with Pescara numbering (4 RCM, 7 RW, 8 CDM, 10 LW, 11 LCM). Order = most starts in that slot.',
+      it: 'Ultime 7 partite (Ascoli 10/10, Salernitana 17/10, Bari 24/10, Spezia 1/11, Perugia 7/11, Cosenza 21/11, Pisa 28/11) dalle distinte, 4-3-3 con la numerazione del Pescara (4 mezzala destra, 7 ala destra, 8 mediano, 10 ala sinistra, 11 mezzala sinistra). Ordine = più titolari in quel ruolo.',
     },
     slots: [
       { role: 'GK', top: '10%', left: '50%', shirt: 1, players: [{ name: "Doronzo", starts: 5 }, { name: "Bonassi", starts: 2 }] },
@@ -1484,8 +1484,8 @@ if (pescara) {
       { role: 'RCB', top: '22%', left: '38%', shirt: 5, players: [{ name: "Rossi", starts: 3 }, { name: "Muzi", starts: 2 }, { name: "Valori", starts: 1 }, { name: "Troiano", starts: 1 }] },
       { role: 'LCB', top: '22%', left: '62%', shirt: 6, players: [{ name: "Valori", starts: 6 }, { name: "Troiano", starts: 1 }] },
       { role: 'LB', top: '24%', left: '82%', shirt: 3, players: [{ name: "Gui", starts: 3 }, { name: "Rossi", starts: 3 }, { name: "La Barba", starts: 1 }] },
-      { role: 'CDM', top: '40%', left: '50%', shirt: 4, players: [{ name: "Massini", starts: 6 }, { name: "Di Leonardo", starts: 1 }] },
-      { role: 'RCM', top: '52%', left: '32%', shirt: 8, players: [{ name: "Bonetto", starts: 6 }, { name: "Massini", starts: 1 }] },
+      { role: 'CDM', top: '40%', left: '50%', shirt: 8, players: [{ name: "Massini", starts: 6 }, { name: "Di Leonardo", starts: 1 }] },
+      { role: 'RCM', top: '52%', left: '32%', shirt: 4, players: [{ name: "Bonetto", starts: 6 }, { name: "Massini", starts: 1 }] },
       { role: 'LCM', top: '52%', left: '68%', shirt: 11, players: [{ name: "Lettieri", starts: 6 }, { name: "Bonetto", starts: 1 }] },
       { role: 'RW', top: '70%', left: '18%', shirt: 7, players: [{ name: "Morazzini", starts: 6 }, { name: "Giacalone", starts: 1 }] },
       { role: 'ST', top: '78%', left: '50%', shirt: 9, players: [{ name: "Shehaj", starts: 3 }, { name: "Bacalini", starts: 2 }, { name: "Turcu", starts: 1 }, { name: "Giacalone", starts: 1 }] },
