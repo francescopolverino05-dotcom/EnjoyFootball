@@ -4564,6 +4564,20 @@ attachReferencePack('pescara', '2026-12-05_campionato-u19-vs-pescara', [
     date: '2026-11-28',
     videoFile: 'https://vimeo.com/1251676730/a065cbc3f5',
   },
+], [
+  {
+    id: 'pescara-studio-report',
+    title: {
+      en: 'Studio Pescara',
+      it: 'Studio Pescara',
+    },
+    description: {
+      en: 'Opposition studio report (Avversari → Studio Report).',
+      it: 'Studio report avversario (Avversari → Studio Report).',
+    },
+    videoFile: 'https://vimeo.com/1252527183/1ee75c02f4',
+    tags: ['vimeo', 'opposition', 'studio-report'],
+  },
 ]);
 
 attachReferencePack('benevento', '2026-11-28_campionato-benevento-vs-u19', [

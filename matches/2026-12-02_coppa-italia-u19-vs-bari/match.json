@@ -380,7 +380,1020 @@
     "folderUrl": "https://vimeo.com/user/170593333/folder/31420496",
     "lastSyncedAt": "2026-12-03T00:03:00.000Z"
   },
-  "clips": [],
+  "clips": [
+    {
+      "id": "coppa-bari-sp-defending-free-kicks-1252215615",
+      "title": {
+        "en": "Defending free kick 40",
+        "it": "Punizione subita 40"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 15:47",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 15:47"
+      },
+      "minute": 15,
+      "second": 47,
+      "videoFile": "https://vimeo.com/1252215615/44a3a14d57",
+      "section": "defending-free-kicks",
+      "labels": [
+        "defending-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252215614",
+      "title": {
+        "en": "Defending corner 19",
+        "it": "Angolo subito 19"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 16:12",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 16:12"
+      },
+      "minute": 16,
+      "second": 12,
+      "videoFile": "https://vimeo.com/1252215614/e0cea1f2db",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252215611",
+      "title": {
+        "en": "Defending corner 20",
+        "it": "Angolo subito 20"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 17:48",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 17:48"
+      },
+      "minute": 17,
+      "second": 48,
+      "videoFile": "https://vimeo.com/1252215611/a1bd901daa",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252215610",
+      "title": {
+        "en": "Defending corner 21",
+        "it": "Angolo subito 21"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 19:17",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 19:17"
+      },
+      "minute": 19,
+      "second": 17,
+      "videoFile": "https://vimeo.com/1252215610/f43fb76e56",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252215698",
+      "title": {
+        "en": "Defending corner 22",
+        "it": "Angolo subito 22"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 20:58",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 20:58"
+      },
+      "minute": 20,
+      "second": 58,
+      "videoFile": "https://vimeo.com/1252215698/64541c814d",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-free-kicks-1252215913",
+      "title": {
+        "en": "Free kick 13",
+        "it": "Punizione 13"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 21:32",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 21:32"
+      },
+      "minute": 21,
+      "second": 32,
+      "videoFile": "https://vimeo.com/1252215913/fbd3f0b9fc",
+      "section": "attacking-free-kicks",
+      "labels": [
+        "attacking-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252215950",
+      "title": {
+        "en": "Defending corner 23",
+        "it": "Angolo subito 23"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 22:26",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 22:26"
+      },
+      "minute": 22,
+      "second": 26,
+      "videoFile": "https://vimeo.com/1252215950/13c56d512e",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252216078",
+      "title": {
+        "en": "Defending corner 24",
+        "it": "Angolo subito 24"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 24:35",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 24:35"
+      },
+      "minute": 24,
+      "second": 35,
+      "videoFile": "https://vimeo.com/1252216078/fcd07cdb0f",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252216107",
+      "title": {
+        "en": "Defending corner 25",
+        "it": "Angolo subito 25"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 25:41",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 25:41"
+      },
+      "minute": 25,
+      "second": 41,
+      "videoFile": "https://vimeo.com/1252216107/d8a91c23a8",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252216128",
+      "title": {
+        "en": "Corner 0",
+        "it": "Angolo 0"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 25:53",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 25:53"
+      },
+      "minute": 25,
+      "second": 53,
+      "videoFile": "https://vimeo.com/1252216128/cf469077aa",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-free-kicks-1252216141",
+      "title": {
+        "en": "Defending free kick 41",
+        "it": "Punizione subita 41"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 27:54",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 27:54"
+      },
+      "minute": 27,
+      "second": 54,
+      "videoFile": "https://vimeo.com/1252216141/e5264883e0",
+      "section": "defending-free-kicks",
+      "labels": [
+        "defending-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252216180",
+      "title": {
+        "en": "Defending corner 26",
+        "it": "Angolo subito 26"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 28:39",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 28:39"
+      },
+      "minute": 28,
+      "second": 39,
+      "videoFile": "https://vimeo.com/1252216180/f66b515cfb",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-free-kicks-1252216215",
+      "title": {
+        "en": "Free kick 14",
+        "it": "Punizione 14"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 31:23",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 31:23"
+      },
+      "minute": 31,
+      "second": 23,
+      "videoFile": "https://vimeo.com/1252216215/c5bca25a0d",
+      "section": "attacking-free-kicks",
+      "labels": [
+        "attacking-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252216247",
+      "title": {
+        "en": "Corner 1",
+        "it": "Angolo 1"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 34:27",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 34:27"
+      },
+      "minute": 34,
+      "second": 27,
+      "videoFile": "https://vimeo.com/1252216247/986a6523b4",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-free-kicks-1252216362",
+      "title": {
+        "en": "Free kick 15",
+        "it": "Punizione 15"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 36:00",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 36:00"
+      },
+      "minute": 36,
+      "second": 0,
+      "videoFile": "https://vimeo.com/1252216362/549f7ff1f4",
+      "section": "attacking-free-kicks",
+      "labels": [
+        "attacking-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252216500",
+      "title": {
+        "en": "Corner 2",
+        "it": "Angolo 2"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 38:26",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 38:26"
+      },
+      "minute": 38,
+      "second": 26,
+      "videoFile": "https://vimeo.com/1252216500/c37e2ca9f0",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252216509",
+      "title": {
+        "en": "Corner 3",
+        "it": "Angolo 3"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 55:21",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 55:21"
+      },
+      "minute": 55,
+      "second": 21,
+      "videoFile": "https://vimeo.com/1252216509/469c64bc61",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252216519",
+      "title": {
+        "en": "Defending corner 27",
+        "it": "Angolo subito 27"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 57:58",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 57:58"
+      },
+      "minute": 57,
+      "second": 58,
+      "videoFile": "https://vimeo.com/1252216519/3fad17573b",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252216585",
+      "title": {
+        "en": "Defending corner 28",
+        "it": "Angolo subito 28"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 63:43",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 63:43"
+      },
+      "minute": 63,
+      "second": 43,
+      "videoFile": "https://vimeo.com/1252216585/b39bcfac8f",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252216609",
+      "title": {
+        "en": "Corner 4",
+        "it": "Angolo 4"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 64:45",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 64:45"
+      },
+      "minute": 64,
+      "second": 45,
+      "videoFile": "https://vimeo.com/1252216609/44739e5db8",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-free-kicks-1252216619",
+      "title": {
+        "en": "Defending free kick 42 · tiro - 7",
+        "it": "Punizione subita 42 · tiro - 7"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 65:07",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 65:07"
+      },
+      "minute": 65,
+      "second": 7,
+      "videoFile": "https://vimeo.com/1252216619/f262f181b1",
+      "section": "defending-free-kicks",
+      "labels": [
+        "defending-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252216649",
+      "title": {
+        "en": "Defending corner 29",
+        "it": "Angolo subito 29"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 65:53",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 65:53"
+      },
+      "minute": 65,
+      "second": 53,
+      "videoFile": "https://vimeo.com/1252216649/dc270e8dce",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-free-kicks-1252216747",
+      "title": {
+        "en": "Defending free kick 43",
+        "it": "Punizione subita 43"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 68:02",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 68:02"
+      },
+      "minute": 68,
+      "second": 2,
+      "videoFile": "https://vimeo.com/1252216747/7779f614df",
+      "section": "defending-free-kicks",
+      "labels": [
+        "defending-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252216772",
+      "title": {
+        "en": "Corner 5",
+        "it": "Angolo 5"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 68:52",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 68:52"
+      },
+      "minute": 68,
+      "second": 52,
+      "videoFile": "https://vimeo.com/1252216772/7fbbe322d0",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252216915",
+      "title": {
+        "en": "Defending corner 30",
+        "it": "Angolo subito 30"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 70:40",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 70:40"
+      },
+      "minute": 70,
+      "second": 40,
+      "videoFile": "https://vimeo.com/1252216915/7e663d6d34",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252216923",
+      "title": {
+        "en": "Defending corner 31",
+        "it": "Angolo subito 31"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 70:54",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 70:54"
+      },
+      "minute": 70,
+      "second": 54,
+      "videoFile": "https://vimeo.com/1252216923/db25b8f2b3",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252217029",
+      "title": {
+        "en": "Defending corner 32",
+        "it": "Angolo subito 32"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 72:30",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 72:30"
+      },
+      "minute": 72,
+      "second": 30,
+      "videoFile": "https://vimeo.com/1252217029/60a135e138",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252217039",
+      "title": {
+        "en": "Corner 6",
+        "it": "Angolo 6"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 75:56",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 75:56"
+      },
+      "minute": 75,
+      "second": 56,
+      "videoFile": "https://vimeo.com/1252217039/cccd79c2f9",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252217053",
+      "title": {
+        "en": "Defending corner 33",
+        "it": "Angolo subito 33"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 80:03",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 80:03"
+      },
+      "minute": 80,
+      "second": 3,
+      "videoFile": "https://vimeo.com/1252217053/d32e4f57a5",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252217056",
+      "title": {
+        "en": "Defending corner 34",
+        "it": "Angolo subito 34"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 80:09",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 80:09"
+      },
+      "minute": 80,
+      "second": 9,
+      "videoFile": "https://vimeo.com/1252217056/f3b74ff960",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252217093",
+      "title": {
+        "en": "Defending corner 35",
+        "it": "Angolo subito 35"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 80:39",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 80:39"
+      },
+      "minute": 80,
+      "second": 39,
+      "videoFile": "https://vimeo.com/1252217093/f4b28d1663",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252217124",
+      "title": {
+        "en": "Defending corner 36",
+        "it": "Angolo subito 36"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 82:10",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 82:10"
+      },
+      "minute": 82,
+      "second": 10,
+      "videoFile": "https://vimeo.com/1252217124/13e0ea969e",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252217127",
+      "title": {
+        "en": "Defending corner 37",
+        "it": "Angolo subito 37"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 84:22",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 84:22"
+      },
+      "minute": 84,
+      "second": 22,
+      "videoFile": "https://vimeo.com/1252217127/a0a3276cc6",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-free-kicks-1252217150",
+      "title": {
+        "en": "Free kick 16",
+        "it": "Punizione 16"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 84:41",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 84:41"
+      },
+      "minute": 84,
+      "second": 41,
+      "videoFile": "https://vimeo.com/1252217150/e915135bd7",
+      "section": "attacking-free-kicks",
+      "labels": [
+        "attacking-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252217149",
+      "title": {
+        "en": "Corner 7",
+        "it": "Angolo 7"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 85:09",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 85:09"
+      },
+      "minute": 85,
+      "second": 9,
+      "videoFile": "https://vimeo.com/1252217149/6e56462a9f",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252217270",
+      "title": {
+        "en": "Corner 8",
+        "it": "Angolo 8"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 85:33",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 85:33"
+      },
+      "minute": 85,
+      "second": 33,
+      "videoFile": "https://vimeo.com/1252217270/b42ddd875e",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-free-kicks-1252217283",
+      "title": {
+        "en": "Free kick 17",
+        "it": "Punizione 17"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 87:00",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 87:00"
+      },
+      "minute": 87,
+      "second": 0,
+      "videoFile": "https://vimeo.com/1252217283/dd8679e450",
+      "section": "attacking-free-kicks",
+      "labels": [
+        "attacking-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-free-kicks-1252217313",
+      "title": {
+        "en": "Free kick 18",
+        "it": "Punizione 18"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 87:29",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 87:29"
+      },
+      "minute": 87,
+      "second": 29,
+      "videoFile": "https://vimeo.com/1252217313/c8a688ad0e",
+      "section": "attacking-free-kicks",
+      "labels": [
+        "attacking-free-kicks",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252217357",
+      "title": {
+        "en": "Corner 9",
+        "it": "Angolo 9"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 89:50",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 89:50"
+      },
+      "minute": 89,
+      "second": 50,
+      "videoFile": "https://vimeo.com/1252217357/5a4cb49f6b",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252217437",
+      "title": {
+        "en": "Corner 10",
+        "it": "Angolo 10"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 89:54",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 89:54"
+      },
+      "minute": 89,
+      "second": 54,
+      "videoFile": "https://vimeo.com/1252217437/4300a34f0d",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252217489",
+      "title": {
+        "en": "Corner 11",
+        "it": "Angolo 11"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 91:02",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 91:02"
+      },
+      "minute": 91,
+      "second": 2,
+      "videoFile": "https://vimeo.com/1252217489/4fe6ace6ef",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252217507",
+      "title": {
+        "en": "Defending corner 38",
+        "it": "Angolo subito 38"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 91:40",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 91:40"
+      },
+      "minute": 91,
+      "second": 40,
+      "videoFile": "https://vimeo.com/1252217507/5bcc78c529",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-defending-corners-1252217583",
+      "title": {
+        "en": "Defending corner 39",
+        "it": "Angolo subito 39"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 92:28",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 92:28"
+      },
+      "minute": 92,
+      "second": 28,
+      "videoFile": "https://vimeo.com/1252217583/3729d1fbcf",
+      "section": "defending-corners",
+      "labels": [
+        "defending-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "coppa-bari-sp-attacking-corners-1252217595",
+      "title": {
+        "en": "Corner 12",
+        "it": "Angolo 12"
+      },
+      "comments": {
+        "en": "Napoli vs Bari, Coppa Italia, 2 Dec 2026 · 95:09",
+        "it": "Napoli vs Bari, Coppa Italia, 2 dic 2026 · 95:09"
+      },
+      "minute": 95,
+      "second": 9,
+      "videoFile": "https://vimeo.com/1252217595/82e2210aa8",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners",
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo",
+        "set-piece"
+      ]
+    }
+  ],
   "analysisVideos": [
     {
       "id": "gps-report-full-match",
