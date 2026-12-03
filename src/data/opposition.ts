@@ -3095,6 +3095,189 @@ if (porto) {
 }
 
 /**
+ * Club Brugge U19 — UEFA Youth League 2026/27 (next UYL opponent). Real UEFA shirt numbers.
+ * Sources: UEFA match sheets (lineups, coordinates, substitution events) for MD1–MD5; UEFA squad page (club numbers);
+ * Transfermarkt Club Brugge UEFA U19 (positions, heights, feet). Squad numbers = club numbers used from MD2 on;
+ * MD1 used 1–26 sheet numbers (Caes 16, Strouwen 24, Vandenberghe 12 only appear there).
+ * Left/right read from UEFA pitch coordinates (higher x = team's left, matching Wins/Penka left-footed).
+ */
+const brugge = OPPONENTS.find((o) => o.id === 'club-brugge');
+if (brugge) {
+  const vsAstonVilla: PitchPlayer[] = [
+    { number: 1, name: "Kestemont", teamId: 'club-brugge', role: 'GK', isGk: true, top: '8%', left: '50%' },
+    { number: 4, name: "Fejokwu", teamId: 'club-brugge', role: 'RB', top: '24%', left: '20%' },
+    { number: 5, name: "Haesaert", teamId: 'club-brugge', role: 'RCB', top: '24%', left: '40%' },
+    { number: 2, name: "Verlinden", teamId: 'club-brugge', role: 'LCB', top: '24%', left: '60%' },
+    { number: 3, name: "Wins", teamId: 'club-brugge', role: 'LB', top: '24%', left: '80%' },
+    { number: 10, name: "Kurtal", teamId: 'club-brugge', role: 'RDM', top: '44%', left: '36%' },
+    { number: 6, name: "Delorge", teamId: 'club-brugge', role: 'LDM', top: '44%', left: '64%' },
+    { number: 7, name: "Koren", teamId: 'club-brugge', role: 'CAM', top: '60%', left: '50%' },
+    { number: 11, name: "Ossohou", teamId: 'club-brugge', role: 'RW', top: '64%', left: '18%' },
+    { number: 16, name: "Caes", teamId: 'club-brugge', role: 'LW', top: '64%', left: '82%' },
+    { number: 9, name: "Soria", teamId: 'club-brugge', role: 'ST', top: '80%', left: '50%' },
+  ];
+  const vsInter: PitchPlayer[] = [
+    { number: 91, name: "Kestemont", teamId: 'club-brugge', role: 'GK', isGk: true, top: '8%', left: '50%' },
+    { number: 93, name: "Verlinden", teamId: 'club-brugge', role: 'RCB', top: '24%', left: '28%' },
+    { number: 54, name: "Coulibaly", teamId: 'club-brugge', role: 'CB', top: '22%', left: '50%' },
+    { number: 98, name: "Wins", teamId: 'club-brugge', role: 'LCB', top: '24%', left: '72%' },
+    { number: 95, name: "Elbay", teamId: 'club-brugge', role: 'RWB', top: '46%', left: '10%' },
+    { number: 48, name: "Billiet", teamId: 'club-brugge', role: 'RCM', top: '46%', left: '38%' },
+    { number: 76, name: "Delorge", teamId: 'club-brugge', role: 'LCM', top: '46%', left: '62%' },
+    { number: 78, name: "Kamara", teamId: 'club-brugge', role: 'LWB', top: '46%', left: '90%' },
+    { number: 85, name: "Koren", teamId: 'club-brugge', role: 'CAM', top: '62%', left: '50%' },
+    { number: 87, name: "Ossohou", teamId: 'club-brugge', role: 'RST', top: '80%', left: '38%' },
+    { number: 99, name: "Angulo", teamId: 'club-brugge', role: 'LST', top: '80%', left: '62%' },
+  ];
+  const vsLens: PitchPlayer[] = [
+    { number: 61, name: "Ostoici", teamId: 'club-brugge', role: 'GK', isGk: true, top: '8%', left: '50%' },
+    { number: 95, name: "Elbay", teamId: 'club-brugge', role: 'RB', top: '24%', left: '20%' },
+    { number: 74, name: "Haesaert", teamId: 'club-brugge', role: 'RCB', top: '24%', left: '40%' },
+    { number: 54, name: "Coulibaly", teamId: 'club-brugge', role: 'LCB', top: '24%', left: '60%' },
+    { number: 98, name: "Wins", teamId: 'club-brugge', role: 'LB', top: '24%', left: '80%' },
+    { number: 48, name: "Billiet", teamId: 'club-brugge', role: 'RDM', top: '44%', left: '36%' },
+    { number: 86, name: "Okon", teamId: 'club-brugge', role: 'LDM', top: '44%', left: '64%' },
+    { number: 72, name: "Da Silva", teamId: 'club-brugge', role: 'CAM', top: '60%', left: '50%' },
+    { number: 87, name: "Ossohou", teamId: 'club-brugge', role: 'RW', top: '64%', left: '18%' },
+    { number: 27, name: "Mike", teamId: 'club-brugge', role: 'LW', top: '64%', left: '82%' },
+    { number: 84, name: "Soria", teamId: 'club-brugge', role: 'ST', top: '80%', left: '50%' },
+  ];
+  const vsPsv: PitchPlayer[] = [
+    { number: 61, name: "Ostoici", teamId: 'club-brugge', role: 'GK', isGk: true, top: '8%', left: '50%' },
+    { number: 60, name: "Fejokwu", teamId: 'club-brugge', role: 'RCB', top: '24%', left: '28%' },
+    { number: 93, name: "Verlinden", teamId: 'club-brugge', role: 'CB', top: '22%', left: '50%' },
+    { number: 98, name: "Wins", teamId: 'club-brugge', role: 'LCB', top: '24%', left: '72%' },
+    { number: 72, name: "Da Silva", teamId: 'club-brugge', role: 'RWB', top: '46%', left: '10%' },
+    { number: 68, name: "Kurtal", teamId: 'club-brugge', role: 'RCM', top: '46%', left: '38%' },
+    { number: 76, name: "Delorge", teamId: 'club-brugge', role: 'LCM', top: '46%', left: '62%' },
+    { number: 42, name: "Penka", teamId: 'club-brugge', role: 'LWB', top: '46%', left: '90%' },
+    { number: 87, name: "Ossohou", teamId: 'club-brugge', role: 'RW', top: '70%', left: '20%' },
+    { number: 84, name: "Soria", teamId: 'club-brugge', role: 'ST', top: '80%', left: '50%' },
+    { number: 27, name: "Mike", teamId: 'club-brugge', role: 'LW', top: '70%', left: '80%' },
+  ];
+  const vsLiverpool: PitchPlayer[] = [
+    { number: 91, name: "Kestemont", teamId: 'club-brugge', role: 'GK', isGk: true, top: '8%', left: '50%' },
+    { number: 95, name: "Elbay", teamId: 'club-brugge', role: 'RB', top: '24%', left: '20%' },
+    { number: 93, name: "Verlinden", teamId: 'club-brugge', role: 'RCB', top: '24%', left: '40%' },
+    { number: 54, name: "Coulibaly", teamId: 'club-brugge', role: 'LCB', top: '24%', left: '60%' },
+    { number: 42, name: "Penka", teamId: 'club-brugge', role: 'LB', top: '24%', left: '80%' },
+    { number: 48, name: "Billiet", teamId: 'club-brugge', role: 'RDM', top: '44%', left: '36%' },
+    { number: 76, name: "Delorge", teamId: 'club-brugge', role: 'LDM', top: '44%', left: '64%' },
+    { number: 85, name: "Koren", teamId: 'club-brugge', role: 'CAM', top: '60%', left: '50%' },
+    { number: 87, name: "Ossohou", teamId: 'club-brugge', role: 'RW', top: '64%', left: '18%' },
+    { number: 27, name: "Mike", teamId: 'club-brugge', role: 'LW', top: '64%', left: '82%' },
+    { number: 89, name: "Van Britsom", teamId: 'club-brugge', role: 'ST', top: '80%', left: '50%' },
+  ];
+  brugge.formationSystem = '1-4-2-3-1';
+  brugge.starters = vsLiverpool;
+  brugge.scoutedFormations = [
+    {
+      id: "brugge-vs-liverpool",
+      label: { en: "vs Liverpool (4–3)", it: "vs Liverpool (4–3)" },
+      system: "4-2-3-1",
+      players: vsLiverpool,
+      notes: {
+        en: "UYL MD5, 25 Nov 2026, home, Club Brugge 4–3 Liverpool (UEFA 2049890). 4-2-3-1 from UEFA lineup coordinates: GK Kestemont #91; RB Elbay #95; RCB Verlinden #93; LCB Coulibaly #54; LB Penka #42; RDM Billiet #48; LDM Delorge #76; CAM Koren #85; RW Ossohou #87; LW Mike #27; ST Van Britsom #89. Subs: Maleko Mayeye for Mike 46′, Da Silva for Ossohou 65′, Fejokwu for Coulibaly 65′, Callens for Koren 75′, Kurtal for Delorge 84′.",
+        it: "gior. 5, 25 nov 2026, casa, Club Brugge 4–3 Liverpool (UEFA 2049890). 4-2-3-1 dalle coordinate UEFA: GK Kestemont #91; RB Elbay #95; RCB Verlinden #93; LCB Coulibaly #54; LB Penka #42; RDM Billiet #48; LDM Delorge #76; CAM Koren #85; RW Ossohou #87; LW Mike #27; ST Van Britsom #89. Sub: Maleko Mayeye per Mike 46′, Da Silva per Ossohou 65′, Fejokwu per Coulibaly 65′, Callens per Koren 75′, Kurtal per Delorge 84′.",
+      },
+    },
+    {
+      id: "brugge-vs-psv",
+      label: { en: "vs PSV (2–3)", it: "vs PSV (2–3)" },
+      system: "3-4-3",
+      players: vsPsv,
+      notes: {
+        en: "UYL MD4, 4 Nov 2026, away, PSV 3–2 Club Brugge (UEFA 2049870). 3-4-3 from UEFA lineup coordinates: GK Ostoici #61; RCB Fejokwu #60; CB Verlinden #93; LCB Wins #98; RWB Da Silva #72; RCM Kurtal #68; LCM Delorge #76; LWB Penka #42; RW Ossohou #87; ST Soria #84; LW Mike #27. Subs: Amengai for Mike 46′, Elbay for Fejokwu 46′, Kamara for Da Silva 61′, Mbambi for Soria 61′, Callens for Ossohou 89′.",
+        it: "gior. 4, 4 nov 2026, trasferta, PSV 3–2 Club Brugge (UEFA 2049870). 3-4-3 dalle coordinate UEFA: GK Ostoici #61; RCB Fejokwu #60; CB Verlinden #93; LCB Wins #98; RWB Da Silva #72; RCM Kurtal #68; LCM Delorge #76; LWB Penka #42; RW Ossohou #87; ST Soria #84; LW Mike #27. Sub: Amengai per Mike 46′, Elbay per Fejokwu 46′, Kamara per Da Silva 61′, Mbambi per Soria 61′, Callens per Ossohou 89′.",
+      },
+    },
+    {
+      id: "brugge-vs-lens",
+      label: { en: "vs Lens (4–2)", it: "vs Lens (4–2)" },
+      system: "4-2-3-1",
+      players: vsLens,
+      notes: {
+        en: "UYL MD3, 21 Oct 2026, home, Club Brugge 4–2 Lens (UEFA 2049855). 4-2-3-1 from UEFA lineup coordinates: GK Ostoici #61; RB Elbay #95; RCB Haesaert #74; LCB Coulibaly #54; LB Wins #98; RDM Billiet #48; LDM Okon #86; CAM Da Silva #72; RW Ossohou #87; LW Mike #27; ST Soria #84. Subs: Kurtal for Okon 62′, Amengai for Billiet 63′, Kamara for Ossohou 73′, Van Britsom for Soria 73′, Knouzi for Mike 79′.",
+        it: "gior. 3, 21 ott 2026, casa, Club Brugge 4–2 Lens (UEFA 2049855). 4-2-3-1 dalle coordinate UEFA: GK Ostoici #61; RB Elbay #95; RCB Haesaert #74; LCB Coulibaly #54; LB Wins #98; RDM Billiet #48; LDM Okon #86; CAM Da Silva #72; RW Ossohou #87; LW Mike #27; ST Soria #84. Sub: Kurtal per Okon 62′, Amengai per Billiet 63′, Kamara per Ossohou 73′, Van Britsom per Soria 73′, Knouzi per Mike 79′.",
+      },
+    },
+    {
+      id: "brugge-vs-inter",
+      label: { en: "vs Inter (1–1)", it: "vs Inter (1–1)" },
+      system: "3-4-1-2",
+      players: vsInter,
+      notes: {
+        en: "UYL MD2, 13 Oct 2026, away, Inter 1–1 Club Brugge (UEFA 2049823). 3-4-1-2 from UEFA lineup coordinates: GK Kestemont #91; RCB Verlinden #93; CB Coulibaly #54; LCB Wins #98; RWB Elbay #95; RCM Billiet #48; LCM Delorge #76; LWB Kamara #78; CAM Koren #85; RST Ossohou #87; LST Angulo #99. Subs: Amengai for Billiet 57′, Soria for Angulo 57′, Kurtal for Kamara 77′, Da Silva for Delorge 77′.",
+        it: "gior. 2, 13 ott 2026, trasferta, Inter 1–1 Club Brugge (UEFA 2049823). 3-4-1-2 dalle coordinate UEFA: GK Kestemont #91; RCB Verlinden #93; CB Coulibaly #54; LCB Wins #98; RWB Elbay #95; RCM Billiet #48; LCM Delorge #76; LWB Kamara #78; CAM Koren #85; RST Ossohou #87; LST Angulo #99. Sub: Amengai per Billiet 57′, Soria per Angulo 57′, Kurtal per Kamara 77′, Da Silva per Delorge 77′.",
+      },
+    },
+    {
+      id: "brugge-vs-aston-villa",
+      label: { en: "vs Aston Villa (5–3)", it: "vs Aston Villa (5–3)" },
+      system: "4-2-3-1",
+      players: vsAstonVilla,
+      notes: {
+        en: "UYL MD1, 8 Sep 2026, home, Club Brugge 5–3 Aston Villa (UEFA 2049808). 4-2-3-1 from UEFA lineup coordinates: GK Kestemont #1; RB Fejokwu #4; RCB Haesaert #5; LCB Verlinden #2; LB Wins #3; RDM Kurtal #10; LDM Delorge #6; CAM Koren #7; RW Ossohou #11; LW Caes #16; ST Soria #9. Subs: Strouwen for Fejokwu 63′, Mbambi for Soria 63′, Knouzi for Caes 73′, Callens for Ossohou 73′, Billiet for Delorge 79′.",
+        it: "gior. 1, 8 set 2026, casa, Club Brugge 5–3 Aston Villa (UEFA 2049808). 4-2-3-1 dalle coordinate UEFA: GK Kestemont #1; RB Fejokwu #4; RCB Haesaert #5; LCB Verlinden #2; LB Wins #3; RDM Kurtal #10; LDM Delorge #6; CAM Koren #7; RW Ossohou #11; LW Caes #16; ST Soria #9. Sub: Strouwen per Fejokwu 63′, Mbambi per Soria 63′, Knouzi per Caes 73′, Callens per Ossohou 73′, Billiet per Delorge 79′.",
+      },
+    },
+  ];
+  brugge.squadDepth = {
+    system: '1-4-2-3-1',
+    note: {
+      en: 'UYL MD1, MD3 and MD5 (Aston Villa 8/9, Lens 21/10, Liverpool 25/11): the three games played with a back four, 4-2-3-1 from UEFA lineup coordinates. MD2 Inter (3-4-1-2) and MD4 PSV (3-4-3) were back-three games and are only in the scouted XIs. Real club numbers shown. Order = most starts in that slot.',
+      it: 'UYL gior. 1, 3 e 5 (Aston Villa 8/9, Lens 21/10, Liverpool 25/11): le tre partite con difesa a quattro, 4-2-3-1 dalle coordinate UEFA. Inter gior. 2 (3-4-1-2) e PSV gior. 4 (3-4-3) erano a tre dietro e sono solo negli XI. Numeri di maglia reali del club. Ordine = più titolari in quel ruolo.',
+    },
+    slots: [
+      { role: 'GK', top: '10%', left: '50%', players: [{ name: "Kestemont", starts: 2 }, { name: "Ostoici", starts: 1 }] },
+      { role: 'RB', top: '28%', left: '14%', players: [{ name: "Elbay", starts: 2 }, { name: "Fejokwu", starts: 1 }] },
+      { role: 'RCB', top: '28%', left: '38%', players: [{ name: "Haesaert", starts: 2 }, { name: "Verlinden", starts: 1 }] },
+      { role: 'LCB', top: '28%', left: '62%', players: [{ name: "Coulibaly", starts: 2 }, { name: "Verlinden", starts: 1 }] },
+      { role: 'LB', top: '28%', left: '86%', players: [{ name: "Wins", starts: 2 }, { name: "Penka", starts: 1 }] },
+      { role: 'RDM', top: '48%', left: '36%', players: [{ name: "Billiet", starts: 2 }, { name: "Kurtal", starts: 1 }] },
+      { role: 'LDM', top: '48%', left: '64%', players: [{ name: "Delorge", starts: 2 }, { name: "Okon", starts: 1 }] },
+      { role: 'RW', top: '74%', left: '16%', players: [{ name: "Ossohou", starts: 3 }] },
+      { role: 'CAM', top: '62%', left: '50%', players: [{ name: "Koren", starts: 2 }, { name: "Da Silva", starts: 1 }] },
+      { role: 'LW', top: '74%', left: '84%', players: [{ name: "Mike", starts: 2 }, { name: "Caes", starts: 1 }] },
+      { role: 'ST', top: '84%', left: '50%', players: [{ name: "Soria", starts: 2 }, { name: "Van Britsom", starts: 1 }] },
+    ],
+  };
+  brugge.squad = [
+    { number: 91, name: "Thibeau Kestemont", position: 'GK', isGk: true, birthYear: 2008, heightCm: 189, preferredFoot: 'Destro' },
+    { number: 61, name: "Stefan Ostoici", position: 'GK', isGk: true, birthYear: 2009 },
+    { number: 12, name: "Xander Vandenberghe", position: 'GK', isGk: true, birthYear: 2009 },
+    { number: 54, name: "Samba Coulibaly", position: 'CB', birthYear: 2008, heightCm: 185 },
+    { number: 93, name: "Wout Verlinden", position: 'LCB', birthYear: 2007, preferredFoot: 'Destro' },
+    { number: 98, name: "Axl Wins", position: 'LB', birthYear: 2008, heightCm: 185, preferredFoot: 'Sinistro' },
+    { number: 42, name: "Godfried Penka", position: 'LB', birthYear: 2010, preferredFoot: 'Sinistro' },
+    { number: 60, name: "Emmanuel Fejokwu", position: 'RB', birthYear: 2010 },
+    { number: 74, name: "Mateo Haesaert", position: 'RCB', birthYear: 2009 },
+    { number: 75, name: "Dahrel Tchitchi", position: 'LCB', birthYear: 2008, heightCm: 193, preferredFoot: 'Sinistro' },
+    { number: 24, name: "Léni Strouwen", position: 'CB', birthYear: 2009, heightCm: 186 },
+    { number: 95, name: "Mohamed Galal Elbay", position: 'RB', birthYear: 2008 },
+    { number: 86, name: "Gianluca Okon-Engstler", position: 'CDM', birthYear: 2009, heightCm: 190, preferredFoot: 'Destro' },
+    { number: 68, name: "Utku Kurtal", position: 'CDM', birthYear: 2008 },
+    { number: 76, name: "Lucas Delorge", position: 'CDM', birthYear: 2007 },
+    { number: 48, name: "Jonah Billiet", position: 'CDM', birthYear: 2010 },
+    { number: 97, name: "Naim Amengai", position: 'CM', birthYear: 2008, heightCm: 180, preferredFoot: 'Destro' },
+    { number: 47, name: "Stan Troch", position: 'CM', birthYear: 2009 },
+    { number: 85, name: "Tian Nai Koren", position: 'CAM', birthYear: 2009, preferredFoot: 'Destro' },
+    { number: 72, name: "Jessi Da Silva", position: 'CAM', birthYear: 2008, heightCm: 177, preferredFoot: 'Destro' },
+    { number: 94, name: "Emiel Callens", position: 'CAM', birthYear: 2008 },
+    { number: 27, name: "Wisdom Mike", position: 'LW', birthYear: 2008, heightCm: 176, preferredFoot: 'Destro' },
+    { number: 16, name: "Jippe Caes", position: 'LW', birthYear: 2009 },
+    { number: 78, name: "Al-Hassan Kamara", position: 'RW', birthYear: 2009, heightCm: 180, preferredFoot: 'Destro' },
+    { number: 87, name: "Clever Ossohou", position: 'RW', birthYear: 2010, preferredFoot: 'Destro' },
+    { number: 49, name: "Mohamed Knouzi", position: 'RW', birthYear: 2011 },
+    { number: 89, name: "Jakke Van Britsom", position: 'ST', birthYear: 2007, heightCm: 185 },
+    { number: 84, name: "Matteo Soria", position: 'ST', birthYear: 2010, heightCm: 185 },
+    { number: 99, name: "Kevin Angulo", position: 'ST', birthYear: 2008, heightCm: 187 },
+    { number: 59, name: "Jeoffrey Mbambi", position: 'ST', birthYear: 2011, heightCm: 186, preferredFoot: 'Destro' },
+    { number: 37, name: "Djestone Maleko Mayeye", position: 'ST', birthYear: 2010 },
+  ];
+}
+
+/**
  * Spezia Primavera 2 — 4-3-3 with a single holding midfielder.
  * Shirt → role (starters 1–11): 1 GK; 2 RB, 5 LCB, 6 RCB, 3 LB; 4 CDM, 8 RCM, 10 LCM; 7 RW, 9 ST, 11 LW.
  * Sources: Ascoli–Spezia distinta (MD1) · Spezia–Palermo distinta (MD2) · Pisa–Spezia distinta (MD3) · Spezia–Monopoli TM screenshots + spezia1906 tabellino (MD4) · Spezia–Latina distinta (MD5).
