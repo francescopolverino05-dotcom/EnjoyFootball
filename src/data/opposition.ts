@@ -5738,6 +5738,20 @@ attachReferencePack('club-brugge', '2026-12-08_uyl-u19-vs-club-brugge', [
     date: '2026-11-25',
     videoFile: 'https://vimeo.com/1251677408/6d037843b8',
   },
+  {
+    id: 'brugge-ref-psv',
+    title: {
+      en: 'PSV vs Club Brugge 3–2',
+      it: 'PSV vs Club Brugge 3–2',
+    },
+    competition: {
+      en: 'UEFA Youth League · Matchday 4',
+      it: 'UEFA Youth League · Giornata 4',
+    },
+    score: '3–2',
+    date: '2026-11-04',
+    videoFile: 'https://vimeo.com/1252651481/bc41677e36',
+  },
 ]);
 
 attachReferencePack(

@@ -500,7 +500,7 @@ function isGoalkeeperTrainingVideo(name, parentFolderName = '') {
   if (/^(gk|goalkeeper|goalkeepers|portiere|portieri)\b/i.test(n)) {
     return true;
   }
-  if (/\bgoalkeepers?\b/i.test(n) || /\bportieri?\b/i.test(n)) {
+  if (/\bgoalkeepers?\b/i.test(n) || /\bportier[ei]\b/i.test(n)) {
     return true;
   }
   // e.g. "… GK distribution …" / "distribuzione portiere"
