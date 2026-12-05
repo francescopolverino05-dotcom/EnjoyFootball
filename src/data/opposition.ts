@@ -1390,12 +1390,12 @@ if (pescara) {
   pescara.scoutedFormations = [
     {
       id: 'pescara-at-napoli-md11',
-      label: { en: "at Napoli", it: "vs Napoli" },
+      label: { en: "at Napoli (0–3)", it: "vs Napoli (0–3)" },
       system: '4-2-3-1',
       players: pescara4231({ GK: "Doronzo", RB: "Rossi", RCB: "Troiano", LCB: "Valori", LB: "La Barba", RDM: "Massini", LDM: "Lettieri", RW: "Morazzini", AM: "Shehaj", LW: "Giacalone", ST: "Bacalini" }),
       notes: {
-        en: "Primavera 2 MD11, 5 Dec 2026, away, Napoli vs Pescara, 14:30 at Stadio G. Piccolo, Cercola (official distinta). 4-2-3-1 (sheet numbering): Doronzo 1; Rossi 2 (VC), Troiano 5, Valori 6, La Barba 3; Massini 4, Lettieri 8; Morazzini 7, Shehaj 10 (C), Giacalone 11; Bacalini 9. Bench: Bellini 12, Marrone 13, Muzi 14, D'Aversa 15, Leonardi 16, Di Leonardo 17, Tarantelli 18, Mantini 19, Turcu 20, Centi 21, Graziano 22, Ferrante 23. Coach: Stella Marco. Score, goals, cards and substitutions will be added during the match.",
-        it: "Primavera 2 gior. 11, 5 dic 2026, trasferta, Napoli vs Pescara, 14:30 allo Stadio G. Piccolo di Cercola (distinta ufficiale). 4-2-3-1 (numerazione della distinta): Doronzo 1; Rossi 2 (VC), Troiano 5, Valori 6, La Barba 3; Massini 4, Lettieri 8; Morazzini 7, Shehaj 10 (C), Giacalone 11; Bacalini 9. Panchina: Bellini 12, Marrone 13, Muzi 14, D'Aversa 15, Leonardi 16, Di Leonardo 17, Tarantelli 18, Mantini 19, Turcu 20, Centi 21, Graziano 22, Ferrante 23. Allenatore: Stella Marco. Risultato, gol, cartellini e sostituzioni verranno aggiunti durante la gara.",
+        en: "Primavera 2 MD11, 5 Dec 2026, away, Napoli 3–0 Pescara (HT 0–0), 14:30 at Stadio G. Piccolo, Cercola (official distinta). Goals: Favicchio 66′, Chiummariello 72′ (pen), Chiummariello 84′. 4-2-3-1 (sheet numbering): Doronzo 1; Rossi 2 (VC), Troiano 5, Valori 6, La Barba 3; Massini 4, Lettieri 8; Morazzini 7, Shehaj 10 (C), Giacalone 11; Bacalini 9. Subs: Marrone for Rossi 45′, Centi for Bacalini 66′, Di Leonardo for Morazzini 66′, Tarantelli for Massini 80′, Turcu for Shehaj 80′.",
+        it: "Primavera 2 gior. 11, 5 dic 2026, trasferta, Napoli 3–0 Pescara (intervallo 0–0), 14:30 allo Stadio G. Piccolo di Cercola (distinta ufficiale). Gol: Favicchio 66′, Chiummariello 72′ (rig.), Chiummariello 84′. 4-2-3-1 (numerazione della distinta): Doronzo 1; Rossi 2 (VC), Troiano 5, Valori 6, La Barba 3; Massini 4, Lettieri 8; Morazzini 7, Shehaj 10 (C), Giacalone 11; Bacalini 9. Sub: Marrone per Rossi 45′, Centi per Bacalini 66′, Di Leonardo per Morazzini 66′, Tarantelli per Massini 80′, Turcu per Shehaj 80′.",
       },
     },
     {

@@ -36,9 +36,169 @@
     "colorClass": "opponent",
     "logo": "logos/pescara.png"
   },
-  "score": null,
-  "goals": [],
-  "timeline": [],
+  "score": {
+    "home": 3,
+    "away": 0
+  },
+  "goals": [
+    {
+      "minute": 66,
+      "scorer": "Favicchio",
+      "teamId": "u19"
+    },
+    {
+      "minute": 72,
+      "scorer": "Chiummariello (pen)",
+      "teamId": "u19"
+    },
+    {
+      "minute": 84,
+      "scorer": "Chiummariello",
+      "teamId": "u19"
+    }
+  ],
+  "timeline": [
+    {
+      "minute": 1,
+      "label": {
+        "en": "Kick-off · Stadio G. Piccolo, Cercola",
+        "it": "Inizio · Stadio G. Piccolo, Cercola"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 1
+    },
+    {
+      "minute": 18,
+      "label": {
+        "en": "Candela yellow",
+        "it": "Candela ammonito"
+      },
+      "type": "card",
+      "teamId": "u19",
+      "positionPercent": 19
+    },
+    {
+      "minute": 45,
+      "label": {
+        "en": "Half-time 0–0",
+        "it": "Intervallo 0–0"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 47
+    },
+    {
+      "minute": 45,
+      "label": {
+        "en": "Liccardo and Baridò on / Candela and Rovetini off",
+        "it": "Liccardo e Baridò entrano / Candela e Rovetini escono"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 48
+    },
+    {
+      "minute": 45,
+      "label": {
+        "en": "Marrone on / Rossi off",
+        "it": "Marrone entra / Rossi esce"
+      },
+      "type": "substitution",
+      "teamId": "pescara",
+      "positionPercent": 49
+    },
+    {
+      "minute": 57,
+      "label": {
+        "en": "Mané on / Saviano off",
+        "it": "Mané entra / Saviano esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 61
+    },
+    {
+      "minute": 66,
+      "label": {
+        "en": "1–0 Favicchio",
+        "it": "1–0 Favicchio"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 70
+    },
+    {
+      "minute": 66,
+      "label": {
+        "en": "Centi and Di Leonardo on / Bacalini and Morazzini off",
+        "it": "Centi e Di Leonardo entrano / Bacalini e Morazzini escono"
+      },
+      "type": "substitution",
+      "teamId": "pescara",
+      "positionPercent": 71
+    },
+    {
+      "minute": 71,
+      "label": {
+        "en": "Santella and Anic on / Favicchio and Esposito off",
+        "it": "Santella e Anic entrano / Favicchio e Esposito escono"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 76
+    },
+    {
+      "minute": 72,
+      "label": {
+        "en": "2–0 Chiummariello (pen)",
+        "it": "2–0 Chiummariello (rig.)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 77
+    },
+    {
+      "minute": 80,
+      "label": {
+        "en": "Tarantelli and Turcu on / Massini and Shehaj off",
+        "it": "Tarantelli e Turcu entrano / Massini e Shehaj escono"
+      },
+      "type": "substitution",
+      "teamId": "pescara",
+      "positionPercent": 86
+    },
+    {
+      "minute": 84,
+      "label": {
+        "en": "3–0 Chiummariello",
+        "it": "3–0 Chiummariello"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 90
+    },
+    {
+      "minute": 90,
+      "label": {
+        "en": "3 minutes added (2nd half). 1st-half stoppage not recorded",
+        "it": "3 minuti di recupero (2º tempo). Recupero del 1º tempo non registrato"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 97
+    },
+    {
+      "minute": 93,
+      "label": {
+        "en": "Full time 3–0",
+        "it": "Fine gara 3–0"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 99
+    }
+  ],
   "formations": [
     {
       "teamId": "u19",
@@ -240,7 +400,104 @@
     }
   ],
   "dynamics": [],
-  "teamStats": [],
+  "teamStats": [
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Goals",
+        "it": "Gol"
+      },
+      "home": "3",
+      "away": "0"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d’angolo"
+      },
+      "home": "3",
+      "away": "5"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "3",
+      "away": "0"
+    },
+    {
+      "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d’angolo"
+      },
+      "home": "1",
+      "away": "4"
+    },
+    {
+      "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "0",
+      "away": "2"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d’angolo"
+      },
+      "home": "2",
+      "away": "1"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "2",
+      "away": "1"
+    }
+  ],
   "goalkeepers": [],
   "clips": [],
   "analysisVideos": [],
@@ -258,14 +515,25 @@
         "teamId": "u19",
         "number": 2,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "yellowCards": [
+          null
+        ],
+        "notes": {
+          "en": "Yellow card (minute unknown)",
+          "it": "Ammonito (minuto sconosciuto)"
+        }
       },
       {
         "name": "Candela",
         "teamId": "u19",
         "number": 3,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "offMinute": 45,
+        "yellowCards": [
+          18
+        ]
       },
       {
         "name": "De Stefano",
@@ -279,7 +547,14 @@
         "teamId": "u19",
         "number": 5,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "yellowCards": [
+          null
+        ],
+        "notes": {
+          "en": "Yellow card (minute unknown)",
+          "it": "Ammonito (minuto sconosciuto)"
+        }
       },
       {
         "name": "Marotta",
@@ -297,7 +572,8 @@
         "teamId": "u19",
         "number": 7,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "offMinute": 45
       },
       {
         "name": "Chiummariello",
@@ -308,28 +584,38 @@
         "notes": {
           "en": "Vice-captain",
           "it": "Vice-capitano"
-        }
+        },
+        "goals": [
+          72,
+          84
+        ]
       },
       {
         "name": "Saviano",
         "teamId": "u19",
         "number": 9,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "offMinute": 57
       },
       {
         "name": "Esposito",
         "teamId": "u19",
         "number": 10,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "offMinute": 71
       },
       {
         "name": "Favicchio",
         "teamId": "u19",
         "number": 11,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "goals": [
+          66
+        ],
+        "offMinute": 71
       },
       {
         "name": "Capasso",
@@ -353,19 +639,22 @@
         "name": "Liccardo",
         "teamId": "u19",
         "number": 15,
-        "starter": false
+        "starter": false,
+        "onMinute": 45
       },
       {
         "name": "Santella",
         "teamId": "u19",
         "number": 16,
-        "starter": false
+        "starter": false,
+        "onMinute": 71
       },
       {
         "name": "Anic",
         "teamId": "u19",
         "number": 17,
-        "starter": false
+        "starter": false,
+        "onMinute": 71
       },
       {
         "name": "D'Angelo",
@@ -377,13 +666,15 @@
         "name": "Mané",
         "teamId": "u19",
         "number": 19,
-        "starter": false
+        "starter": false,
+        "onMinute": 57
       },
       {
         "name": "Baridò",
         "teamId": "u19",
         "number": 20,
-        "starter": false
+        "starter": false,
+        "onMinute": 45
       },
       {
         "name": "Riccio",
@@ -409,7 +700,8 @@
         "notes": {
           "en": "Vice-captain",
           "it": "Vice-capitano"
-        }
+        },
+        "offMinute": 45
       },
       {
         "name": "La Barba",
@@ -423,7 +715,8 @@
         "teamId": "pescara",
         "number": 4,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "offMinute": 80
       },
       {
         "name": "Troiano",
@@ -444,7 +737,8 @@
         "teamId": "pescara",
         "number": 7,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "offMinute": 66
       },
       {
         "name": "Lettieri",
@@ -458,7 +752,8 @@
         "teamId": "pescara",
         "number": 9,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "offMinute": 66
       },
       {
         "name": "Shehaj",
@@ -469,7 +764,8 @@
         "notes": {
           "en": "Captain",
           "it": "Capitano"
-        }
+        },
+        "offMinute": 80
       },
       {
         "name": "Giacalone",
@@ -488,7 +784,8 @@
         "name": "Marrone",
         "teamId": "pescara",
         "number": 13,
-        "starter": false
+        "starter": false,
+        "onMinute": 45
       },
       {
         "name": "Muzi",
@@ -512,13 +809,15 @@
         "name": "Di Leonardo",
         "teamId": "pescara",
         "number": 17,
-        "starter": false
+        "starter": false,
+        "onMinute": 66
       },
       {
         "name": "Tarantelli",
         "teamId": "pescara",
         "number": 18,
-        "starter": false
+        "starter": false,
+        "onMinute": 80
       },
       {
         "name": "Mantini",
@@ -530,13 +829,15 @@
         "name": "Turcu",
         "teamId": "pescara",
         "number": 20,
-        "starter": false
+        "starter": false,
+        "onMinute": 80
       },
       {
         "name": "Centi",
         "teamId": "pescara",
         "number": 21,
-        "starter": false
+        "starter": false,
+        "onMinute": 66
       },
       {
         "name": "Graziano",
@@ -552,8 +853,8 @@
       }
     ],
     "notes": {
-      "en": "Starting XIs, benches, coaches and officials from the official distinta (5 Dec 2026). Kick-off 14:30 at Stadio G. Piccolo, Cercola. Both teams in a 4-2-3-1 (sheet numbering: 2 RB, 3 LB, 4 RDM, 5 RCB, 6 LCB, 8 LDM, 9 ST, 11 LW; Pescara 7 RW and 10 AM; Napoli 7 AM and 10 RW). Coaches: Antonio Nocerino (Napoli) and Marco Stella (Pescara). Referee: Marco Burattini (Roma 1); assistants Gianluca D'Aniello (Molfetta) and Leonardo Grimaldi (Bari). Score, goals, cards and substitutions will be added during the match.",
-      "it": "Titolari, panchine, allenatori e terna dalla distinta ufficiale (5 dic 2026). Calcio d’inizio alle 14:30 allo Stadio G. Piccolo di Cercola. Entrambe in 4-2-3-1 (numerazione della distinta: 2 terzino destro, 3 terzino sinistro, 4 mediano destro, 5 difensore centrale destro, 6 difensore centrale sinistro, 8 mediano sinistro, 9 attaccante, 11 ala sinistra; Pescara 7 ala destra e 10 trequartista; Napoli 7 trequartista e 10 ala destra). Allenatori: Antonio Nocerino (Napoli) e Marco Stella (Pescara). Arbitro: Marco Burattini (Roma 1); assistenti Gianluca D’Aniello (Molfetta) e Leonardo Grimaldi (Bari). Risultato, gol, cartellini e sostituzioni verranno aggiunti durante la gara."
+      "en": "Starting XIs, benches, coaches and officials from the official distinta (5 Dec 2026). Kick-off 14:30 at Stadio G. Piccolo, Cercola. Both teams in a 4-2-3-1 (sheet numbering: 2 RB, 3 LB, 4 RDM, 5 RCB, 6 LCB, 8 LDM, 9 ST, 11 LW; Pescara 7 RW and 10 AM; Napoli 7 AM and 10 RW). Coaches: Antonio Nocerino (Napoli) and Marco Stella (Pescara). Referee: Marco Burattini (Roma 1); assistants Gianluca D'Aniello (Molfetta) and Leonardo Grimaldi (Bari). Final score Napoli 3–0 Pescara (HT 0–0). Goals: Favicchio 66′, Chiummariello 72′ (pen), Chiummariello 84′. Substitutions, corners, offsides, stoppage and cards confirmed after the match. Yellow cards for Lieto and Zappalà have no published minute. Second-half stoppage was 3 minutes; first-half stoppage was not recorded.",
+      "it": "Titolari, panchine, allenatori e terna dalla distinta ufficiale (5 dic 2026). Calcio d’inizio alle 14:30 allo Stadio G. Piccolo di Cercola. Entrambe in 4-2-3-1 (numerazione della distinta: 2 terzino destro, 3 terzino sinistro, 4 mediano destro, 5 difensore centrale destro, 6 difensore centrale sinistro, 8 mediano sinistro, 9 attaccante, 11 ala sinistra; Pescara 7 ala destra e 10 trequartista; Napoli 7 trequartista e 10 ala destra). Allenatori: Antonio Nocerino (Napoli) e Marco Stella (Pescara). Arbitro: Marco Burattini (Roma 1); assistenti Gianluca D’Aniello (Molfetta) e Leonardo Grimaldi (Bari). Risultato finale Napoli 3–0 Pescara (intervallo 0–0). Gol: Favicchio 66′, Chiummariello 72′ (rig.), Chiummariello 84′. Sostituzioni, calci d’angolo, fuorigioco, recupero e cartellini confermati dopo la gara. Le ammonizioni di Lieto e Zappalà sono senza minuto pubblicato. Recupero del 2º tempo: 3 minuti; recupero del 1º tempo non registrato."
     }
   }
 }
