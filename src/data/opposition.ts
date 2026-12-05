@@ -1368,9 +1368,36 @@ if (pescara) {
       { number: 10, name: p.LW, role: 'LW', teamId, top: '70%', left: '82%' },
     ];
   };
+
+  const pescara4231 = (p: Record<'GK' | 'RB' | 'RCB' | 'LCB' | 'LB' | 'RDM' | 'LDM' | 'RW' | 'AM' | 'LW' | 'ST', string>): PitchPlayer[] => {
+    const teamId = 'pescara';
+    return [
+      { number: 1, name: p.GK, role: 'GK', teamId, isGk: true, top: '8%', left: '50%' },
+      { number: 2, name: p.RB, role: 'RB', teamId, top: '22%', left: '18%' },
+      { number: 5, name: p.RCB, role: 'RCB', teamId, top: '20%', left: '38%' },
+      { number: 6, name: p.LCB, role: 'LCB', teamId, top: '20%', left: '62%' },
+      { number: 3, name: p.LB, role: 'LB', teamId, top: '22%', left: '82%' },
+      { number: 4, name: p.RDM, role: 'RDM', teamId, top: '40%', left: '36%' },
+      { number: 8, name: p.LDM, role: 'LDM', teamId, top: '40%', left: '64%' },
+      { number: 7, name: p.RW, role: 'RW', teamId, top: '60%', left: '20%' },
+      { number: 10, name: p.AM, role: 'AM', teamId, top: '58%', left: '50%' },
+      { number: 11, name: p.LW, role: 'LW', teamId, top: '60%', left: '80%' },
+      { number: 9, name: p.ST, role: 'ST', teamId, top: '78%', left: '50%' },
+    ];
+  };
   // Usual / most likely XI (most starts per slot over the last 7; Rossi kept at LB as in the last 3 games, Muzi at RCB).
   pescara.starters = pescara433({ GK: "Doronzo", RB: "Servalli", RCB: "Muzi", LCB: "Valori", LB: "Rossi", CDM: "Massini", RCM: "Bonetto", LCM: "Lettieri", RW: "Morazzini", ST: "Shehaj", LW: "Giacalone" });
   pescara.scoutedFormations = [
+    {
+      id: 'pescara-at-napoli-md11',
+      label: { en: "at Napoli", it: "vs Napoli" },
+      system: '4-2-3-1',
+      players: pescara4231({ GK: "Doronzo", RB: "Rossi", RCB: "Troiano", LCB: "Valori", LB: "La Barba", RDM: "Massini", LDM: "Lettieri", RW: "Morazzini", AM: "Shehaj", LW: "Giacalone", ST: "Bacalini" }),
+      notes: {
+        en: "Primavera 2 MD11, 5 Dec 2026, away, Napoli vs Pescara, 14:30 at Stadio G. Piccolo, Cercola (official distinta). 4-2-3-1 (sheet numbering): Doronzo 1; Rossi 2 (VC), Troiano 5, Valori 6, La Barba 3; Massini 4, Lettieri 8; Morazzini 7, Shehaj 10 (C), Giacalone 11; Bacalini 9. Bench: Bellini 12, Marrone 13, Muzi 14, D'Aversa 15, Leonardi 16, Di Leonardo 17, Tarantelli 18, Mantini 19, Turcu 20, Centi 21, Graziano 22, Ferrante 23. Coach: Stella Marco. Score, goals, cards and substitutions will be added during the match.",
+        it: "Primavera 2 gior. 11, 5 dic 2026, trasferta, Napoli vs Pescara, 14:30 allo Stadio G. Piccolo di Cercola (distinta ufficiale). 4-2-3-1 (numerazione della distinta): Doronzo 1; Rossi 2 (VC), Troiano 5, Valori 6, La Barba 3; Massini 4, Lettieri 8; Morazzini 7, Shehaj 10 (C), Giacalone 11; Bacalini 9. Panchina: Bellini 12, Marrone 13, Muzi 14, D'Aversa 15, Leonardi 16, Di Leonardo 17, Tarantelli 18, Mantini 19, Turcu 20, Centi 21, Graziano 22, Ferrante 23. Allenatore: Stella Marco. Risultato, gol, cartellini e sostituzioni verranno aggiunti durante la gara.",
+      },
+    },
     {
       id: 'pescara-vs-pisa',
       label: { en: "vs Pisa (1–6)", it: "vs Pisa (1–6)" },

@@ -39,10 +39,521 @@
   "score": null,
   "goals": [],
   "timeline": [],
-  "formations": [],
+  "formations": [
+    {
+      "teamId": "u19",
+      "label": {
+        "en": "Napoli Primavera",
+        "it": "Napoli Primavera"
+      },
+      "system": "4-2-3-1",
+      "players": [
+        {
+          "number": 1,
+          "name": "Spinelli",
+          "teamId": "u19",
+          "role": "GK",
+          "bottom": "8%",
+          "left": "50%",
+          "isGk": true
+        },
+        {
+          "number": 2,
+          "name": "Zappalà",
+          "teamId": "u19",
+          "role": "RB",
+          "bottom": "22%",
+          "left": "18%"
+        },
+        {
+          "number": 5,
+          "name": "Lieto",
+          "teamId": "u19",
+          "role": "RCB",
+          "bottom": "20%",
+          "left": "38%"
+        },
+        {
+          "number": 6,
+          "name": "Marotta",
+          "teamId": "u19",
+          "role": "LCB",
+          "bottom": "20%",
+          "left": "62%"
+        },
+        {
+          "number": 3,
+          "name": "Candela",
+          "teamId": "u19",
+          "role": "LB",
+          "bottom": "22%",
+          "left": "82%"
+        },
+        {
+          "number": 4,
+          "name": "De Stefano",
+          "teamId": "u19",
+          "role": "RDM",
+          "bottom": "40%",
+          "left": "36%"
+        },
+        {
+          "number": 8,
+          "name": "Chiummariello",
+          "teamId": "u19",
+          "role": "LDM",
+          "bottom": "40%",
+          "left": "64%"
+        },
+        {
+          "number": 10,
+          "name": "Esposito",
+          "teamId": "u19",
+          "role": "RW",
+          "bottom": "60%",
+          "left": "20%"
+        },
+        {
+          "number": 7,
+          "name": "Rovetini",
+          "teamId": "u19",
+          "role": "AM",
+          "bottom": "58%",
+          "left": "50%"
+        },
+        {
+          "number": 11,
+          "name": "Favicchio",
+          "teamId": "u19",
+          "role": "LW",
+          "bottom": "60%",
+          "left": "80%"
+        },
+        {
+          "number": 9,
+          "name": "Saviano",
+          "teamId": "u19",
+          "role": "ST",
+          "bottom": "78%",
+          "left": "50%"
+        }
+      ]
+    },
+    {
+      "teamId": "pescara",
+      "label": {
+        "en": "Pescara",
+        "it": "Pescara"
+      },
+      "system": "4-2-3-1",
+      "players": [
+        {
+          "number": 1,
+          "name": "Doronzo",
+          "teamId": "pescara",
+          "role": "GK",
+          "top": "8%",
+          "left": "50%",
+          "isGk": true
+        },
+        {
+          "number": 2,
+          "name": "Rossi",
+          "teamId": "pescara",
+          "role": "RB",
+          "top": "22%",
+          "left": "18%"
+        },
+        {
+          "number": 5,
+          "name": "Troiano",
+          "teamId": "pescara",
+          "role": "RCB",
+          "top": "20%",
+          "left": "38%"
+        },
+        {
+          "number": 6,
+          "name": "Valori",
+          "teamId": "pescara",
+          "role": "LCB",
+          "top": "20%",
+          "left": "62%"
+        },
+        {
+          "number": 3,
+          "name": "La Barba",
+          "teamId": "pescara",
+          "role": "LB",
+          "top": "22%",
+          "left": "82%"
+        },
+        {
+          "number": 4,
+          "name": "Massini",
+          "teamId": "pescara",
+          "role": "RDM",
+          "top": "40%",
+          "left": "36%"
+        },
+        {
+          "number": 8,
+          "name": "Lettieri",
+          "teamId": "pescara",
+          "role": "LDM",
+          "top": "40%",
+          "left": "64%"
+        },
+        {
+          "number": 7,
+          "name": "Morazzini",
+          "teamId": "pescara",
+          "role": "RW",
+          "top": "60%",
+          "left": "20%"
+        },
+        {
+          "number": 10,
+          "name": "Shehaj",
+          "teamId": "pescara",
+          "role": "AM",
+          "top": "58%",
+          "left": "50%"
+        },
+        {
+          "number": 11,
+          "name": "Giacalone",
+          "teamId": "pescara",
+          "role": "LW",
+          "top": "60%",
+          "left": "80%"
+        },
+        {
+          "number": 9,
+          "name": "Bacalini",
+          "teamId": "pescara",
+          "role": "ST",
+          "top": "78%",
+          "left": "50%"
+        }
+      ]
+    }
+  ],
   "dynamics": [],
   "teamStats": [],
   "goalkeepers": [],
   "clips": [],
-  "analysisVideos": []
+  "analysisVideos": [],
+  "appearances": {
+    "home": [
+      {
+        "name": "Spinelli",
+        "teamId": "u19",
+        "number": 1,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Zappalà",
+        "teamId": "u19",
+        "number": 2,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Candela",
+        "teamId": "u19",
+        "number": 3,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "De Stefano",
+        "teamId": "u19",
+        "number": 4,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Lieto",
+        "teamId": "u19",
+        "number": 5,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Marotta",
+        "teamId": "u19",
+        "number": 6,
+        "starter": true,
+        "onMinute": 0,
+        "notes": {
+          "en": "Captain",
+          "it": "Capitano"
+        }
+      },
+      {
+        "name": "Rovetini",
+        "teamId": "u19",
+        "number": 7,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Chiummariello",
+        "teamId": "u19",
+        "number": 8,
+        "starter": true,
+        "onMinute": 0,
+        "notes": {
+          "en": "Vice-captain",
+          "it": "Vice-capitano"
+        }
+      },
+      {
+        "name": "Saviano",
+        "teamId": "u19",
+        "number": 9,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Esposito",
+        "teamId": "u19",
+        "number": 10,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Favicchio",
+        "teamId": "u19",
+        "number": 11,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Capasso",
+        "teamId": "u19",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Natale",
+        "teamId": "u19",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Branchizio",
+        "teamId": "u19",
+        "number": 14,
+        "starter": false
+      },
+      {
+        "name": "Liccardo",
+        "teamId": "u19",
+        "number": 15,
+        "starter": false
+      },
+      {
+        "name": "Santella",
+        "teamId": "u19",
+        "number": 16,
+        "starter": false
+      },
+      {
+        "name": "Anic",
+        "teamId": "u19",
+        "number": 17,
+        "starter": false
+      },
+      {
+        "name": "D'Angelo",
+        "teamId": "u19",
+        "number": 18,
+        "starter": false
+      },
+      {
+        "name": "Mané",
+        "teamId": "u19",
+        "number": 19,
+        "starter": false
+      },
+      {
+        "name": "Baridò",
+        "teamId": "u19",
+        "number": 20,
+        "starter": false
+      },
+      {
+        "name": "Riccio",
+        "teamId": "u19",
+        "number": 21,
+        "starter": false
+      }
+    ],
+    "away": [
+      {
+        "name": "Doronzo",
+        "teamId": "pescara",
+        "number": 1,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Rossi",
+        "teamId": "pescara",
+        "number": 2,
+        "starter": true,
+        "onMinute": 0,
+        "notes": {
+          "en": "Vice-captain",
+          "it": "Vice-capitano"
+        }
+      },
+      {
+        "name": "La Barba",
+        "teamId": "pescara",
+        "number": 3,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Massini",
+        "teamId": "pescara",
+        "number": 4,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Troiano",
+        "teamId": "pescara",
+        "number": 5,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Valori",
+        "teamId": "pescara",
+        "number": 6,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Morazzini",
+        "teamId": "pescara",
+        "number": 7,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Lettieri",
+        "teamId": "pescara",
+        "number": 8,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Bacalini",
+        "teamId": "pescara",
+        "number": 9,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Shehaj",
+        "teamId": "pescara",
+        "number": 10,
+        "starter": true,
+        "onMinute": 0,
+        "notes": {
+          "en": "Captain",
+          "it": "Capitano"
+        }
+      },
+      {
+        "name": "Giacalone",
+        "teamId": "pescara",
+        "number": 11,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Bellini",
+        "teamId": "pescara",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Marrone",
+        "teamId": "pescara",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Muzi",
+        "teamId": "pescara",
+        "number": 14,
+        "starter": false
+      },
+      {
+        "name": "D'Aversa",
+        "teamId": "pescara",
+        "number": 15,
+        "starter": false
+      },
+      {
+        "name": "Leonardi",
+        "teamId": "pescara",
+        "number": 16,
+        "starter": false
+      },
+      {
+        "name": "Di Leonardo",
+        "teamId": "pescara",
+        "number": 17,
+        "starter": false
+      },
+      {
+        "name": "Tarantelli",
+        "teamId": "pescara",
+        "number": 18,
+        "starter": false
+      },
+      {
+        "name": "Mantini",
+        "teamId": "pescara",
+        "number": 19,
+        "starter": false
+      },
+      {
+        "name": "Turcu",
+        "teamId": "pescara",
+        "number": 20,
+        "starter": false
+      },
+      {
+        "name": "Centi",
+        "teamId": "pescara",
+        "number": 21,
+        "starter": false
+      },
+      {
+        "name": "Graziano",
+        "teamId": "pescara",
+        "number": 22,
+        "starter": false
+      },
+      {
+        "name": "Ferrante",
+        "teamId": "pescara",
+        "number": 23,
+        "starter": false
+      }
+    ],
+    "notes": {
+      "en": "Starting XIs, benches, coaches and officials from the official distinta (5 Dec 2026). Kick-off 14:30 at Stadio G. Piccolo, Cercola. Both teams in a 4-2-3-1 (sheet numbering: 2 RB, 3 LB, 4 RDM, 5 RCB, 6 LCB, 8 LDM, 9 ST, 11 LW; Pescara 7 RW and 10 AM; Napoli 7 AM and 10 RW). Coaches: Antonio Nocerino (Napoli) and Marco Stella (Pescara). Referee: Marco Burattini (Roma 1); assistants Gianluca D'Aniello (Molfetta) and Leonardo Grimaldi (Bari). Score, goals, cards and substitutions will be added during the match.",
+      "it": "Titolari, panchine, allenatori e terna dalla distinta ufficiale (5 dic 2026). Calcio d’inizio alle 14:30 allo Stadio G. Piccolo di Cercola. Entrambe in 4-2-3-1 (numerazione della distinta: 2 terzino destro, 3 terzino sinistro, 4 mediano destro, 5 difensore centrale destro, 6 difensore centrale sinistro, 8 mediano sinistro, 9 attaccante, 11 ala sinistra; Pescara 7 ala destra e 10 trequartista; Napoli 7 trequartista e 10 ala destra). Allenatori: Antonio Nocerino (Napoli) e Marco Stella (Pescara). Arbitro: Marco Burattini (Roma 1); assistenti Gianluca D’Aniello (Molfetta) e Leonardo Grimaldi (Bari). Risultato, gol, cartellini e sostituzioni verranno aggiunti durante la gara."
+    }
+  }
 }
