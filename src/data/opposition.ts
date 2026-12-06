@@ -8265,5 +8265,70 @@ export function getNextOppositionTarget(today = todayIsoDate()): {
         ],
       },
     };
+    bruggeSet.gkStrikers = [
+      {
+        id: 'brugge-gk-koren',
+        name: 'Koren',
+        number: 85,
+        clips: [],
+        shots: [
+          {
+            id: 'brugge-koren-liv-05-11',
+            title: {
+              en: 'Liverpool 05:11 — direct free kick, central, just outside the D (~23 m), outside the box · right foot, inside · low to the taker’s bottom left · Saved (5-man wall, keeper dived to his right and parried)',
+              it: 'Liverpool 05:11 — punizione diretta, centrale, appena fuori la lunetta (circa 23 m), fuori area · piede destro, interno · bassa in basso a sinistra dal punto di vista del battitore · Parata (barriera da 5, il portiere si tuffa alla sua destra e respinge)',
+            },
+            videoFile: 'https://vimeo.com/1253105181/6df783903c',
+            type: 'free-kick',
+            pitchX: 50,
+            pitchY: 47,
+            goalX: 18,
+            goalY: 88,
+            outcome: 'saved',
+            foot: 'right',
+            footZone: 'inside',
+          },
+          {
+            id: 'brugge-koren-liv-54-02',
+            title: {
+              en: 'Liverpool 54:02 — direct free kick, left side, at the edge of the box, still outside · right foot, inside · near-post top corner · Saved (3-man wall, keeper dived high to his left and punched/parried)',
+              it: 'Liverpool 54:02 — punizione diretta, fascia sinistra, sul limite dell’area, ancora fuori area · piede destro, interno · angolo alto del primo palo · Parata (barriera da 3, il portiere si tuffa alto alla sua sinistra e respinge di pugno/para)',
+            },
+            videoFile: 'https://vimeo.com/1253105481/f5841ce5fc',
+            type: 'free-kick',
+            pitchX: 17,
+            pitchY: 58,
+            goalX: 10,
+            goalY: 8,
+            outcome: 'saved',
+            foot: 'right',
+            footZone: 'inside',
+          },
+        ],
+      },
+      {
+        id: 'brugge-gk-van-britsom',
+        name: 'Jakke Van Britsom',
+        number: 89,
+        clips: [],
+        shots: [
+          {
+            id: 'brugge-vanbritsom-liv-pen-34-56',
+            title: {
+              en: 'Liverpool 34:56–34:59 — penalty, from the penalty spot · right foot, inside · low to the taker’s left · Saved (keeper did not move early, dived to his right and parried)',
+              it: 'Liverpool 34:56–34:59 — calcio di rigore, dal dischetto · piede destro, interno · basso alla sinistra del battitore · Parata (il portiere non anticipa, si tuffa alla sua destra e respinge)',
+            },
+            type: 'penalty',
+            pitchX: 50,
+            pitchY: 78,
+            goalX: 18,
+            goalY: 90,
+            outcome: 'saved',
+            foot: 'right',
+            footZone: 'inside',
+          },
+        ],
+      },
+    ];
   }
 }
