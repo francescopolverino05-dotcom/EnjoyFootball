@@ -429,7 +429,61 @@
       ]
     }
   ],
-  "dynamics": [],
+  "dynamics": [
+    {
+      "name": {
+        "en": "Possession %",
+        "it": "Possesso Palla %"
+      },
+      "homeValue": 59.7,
+      "awayValue": 40.3,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Pass Accuracy %",
+        "it": "Precisione Passaggi %"
+      },
+      "homeValue": 83.2,
+      "awayValue": 76.1,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Shot Accuracy %",
+        "it": "Precisione Tiri %"
+      },
+      "homeValue": 27.8,
+      "awayValue": 40.0,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Ground Duels Won %",
+        "it": "Duelli a Terra Vinti %"
+      },
+      "homeValue": 50.0,
+      "awayValue": 50.0,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Aerial Duels Won %",
+        "it": "Duelli Aerei Vinti %"
+      },
+      "homeValue": 41.1,
+      "awayValue": 58.9,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "PPDA",
+        "it": "PPDA"
+      },
+      "homeValue": 7.95,
+      "awayValue": 14.68
+    }
+  ],
   "teamStats": [
     {
       "category": {
@@ -449,11 +503,275 @@
         "it": "Generale"
       },
       "name": {
+        "en": "Penalties",
+        "it": "Rigori"
+      },
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shots / on target",
+        "it": "Tiri / in porta"
+      },
+      "home": "18 / 5",
+      "away": "10 / 4"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shot accuracy",
+        "it": "Precisione tiri"
+      },
+      "home": "27.8%",
+      "away": "40.0%"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shots inside / outside box",
+        "it": "Tiri in / fuori area"
+      },
+      "home": "9 / 9",
+      "away": "2 / 8"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Expected Goals (xG)",
+        "it": "Expected Goals (xG)"
+      },
+      "home": "1.960",
+      "away": "0.690"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "xG per shot",
+        "it": "xG per tiro"
+      },
+      "home": "0.109",
+      "away": "0.069"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Big chances (xG ≥ 0.25)",
+        "it": "Grand occasioni (xG ≥ 0.25)"
+      },
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "category": {
+        "en": "Possession",
+        "it": "Possesso"
+      },
+      "name": {
+        "en": "Possession %",
+        "it": "Possesso %"
+      },
+      "home": "59.7%",
+      "away": "40.3%"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes (completed)",
+        "it": "Passaggi (completati)"
+      },
+      "home": "1047 (871), 83.2%",
+      "away": "602 (458), 76.1%"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Progressive passes (attempted / completed / %)",
+        "it": "Passaggi progressivi (tentati / completati / %)"
+      },
+      "home": "139 / 59 / 42.4%",
+      "away": "108 / 41 / 38.0%"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA (full match)",
+        "it": "PPDA (gara)"
+      },
+      "home": "7.95",
+      "away": "14.68"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA (opponent passes / defensive actions)",
+        "it": "PPDA (passaggi avversari / azioni difensive)"
+      },
+      "home": "453 / 57",
+      "away": "778 / 53"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Interceptions",
+        "it": "Intercetti"
+      },
+      "home": "81",
+      "away": "84"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Clearances",
+        "it": "Spazzate"
+      },
+      "home": "48",
+      "away": "69"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Recoveries",
+        "it": "Recuperi"
+      },
+      "home": "72",
+      "away": "63"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Ground duels won",
+        "it": "Duelli a terra vinti"
+      },
+      "home": "20 / 40 (50.0%)",
+      "away": "20 / 40 (50.0%)"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Aerial duels won",
+        "it": "Duelli aerei vinti"
+      },
+      "home": "23 / 56 (41.1%)",
+      "away": "33 / 56 (58.9%)"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
         "en": "Corners",
         "it": "Calci d’angolo"
       },
       "home": "3",
       "away": "5"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Free kicks",
+        "it": "Punizioni"
+      },
+      "home": "13",
+      "away": "13"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Throw-ins",
+        "it": "Rimesse laterali"
+      },
+      "home": "43",
+      "away": "40"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Fouls",
+        "it": "Falli"
+      },
+      "home": "6",
+      "away": "15"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "4",
+      "away": "0"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Red cards",
+        "it": "Cartellini rossi"
+      },
+      "home": "0",
+      "away": "0"
     },
     {
       "category": {
@@ -469,15 +787,15 @@
     },
     {
       "category": {
-        "en": "General",
-        "it": "Generale"
+        "en": "Goalkeeping",
+        "it": "Portieri"
       },
       "name": {
-        "en": "Yellow cards",
-        "it": "Cartellini gialli"
+        "en": "Saves",
+        "it": "Parate"
       },
       "home": "4",
-      "away": "0"
+      "away": "2"
     },
     {
       "category": {
@@ -906,8 +1224,8 @@
       }
     ],
     "notes": {
-      "en": "Starting XIs, benches, coaches and officials from the official distinta (5 Dec 2026). Kick-off 14:30 at Stadio G. Piccolo, Cercola. Both teams in a 4-2-3-1 (sheet numbering: 2 RB, 3 LB, 4 RDM, 5 RCB, 6 LCB, 8 LDM, 9 ST, 11 LW; Pescara 7 RW and 10 AM; Napoli 7 AM and 10 RW). Coaches: Antonio Nocerino (Napoli) and Marco Stella (Pescara). Referee: Marco Burattini (Roma 1); assistants Gianluca D'Aniello (Molfetta) and Leonardo Grimaldi (Bari). Final score Napoli 3–0 Pescara (HT 0–0). Goals: Favicchio 66′, Chiummariello 72′ (pen), Chiummariello 84′. Substitutions, corners, offsides, stoppage and cards confirmed after the match. Yellow cards: Candela 18′, Lieto 60′, Favicchio 66′ (shirt off after the goal), Zappalà 87′. Second-half stoppage was 3 minutes; first-half stoppage was not recorded.",
-      "it": "Titolari, panchine, allenatori e terna dalla distinta ufficiale (5 dic 2026). Calcio d’inizio alle 14:30 allo Stadio G. Piccolo di Cercola. Entrambe in 4-2-3-1 (numerazione della distinta: 2 terzino destro, 3 terzino sinistro, 4 mediano destro, 5 difensore centrale destro, 6 difensore centrale sinistro, 8 mediano sinistro, 9 attaccante, 11 ala sinistra; Pescara 7 ala destra e 10 trequartista; Napoli 7 trequartista e 10 ala destra). Allenatori: Antonio Nocerino (Napoli) e Marco Stella (Pescara). Arbitro: Marco Burattini (Roma 1); assistenti Gianluca D’Aniello (Molfetta) e Leonardo Grimaldi (Bari). Risultato finale Napoli 3–0 Pescara (intervallo 0–0). Gol: Favicchio 66′, Chiummariello 72′ (rig.), Chiummariello 84′. Sostituzioni, calci d’angolo, fuorigioco, recupero e cartellini confermati dopo la gara. Ammonizioni: Candela 18′, Lieto 60′, Favicchio 66′ (maglia tolta dopo il gol), Zappalà 87′. Recupero del 2º tempo: 3 minuti; recupero del 1º tempo non registrato."
+      "en": "Starting XIs, benches, coaches and officials from the official distinta (5 Dec 2026). Kick-off 14:30 at Stadio G. Piccolo, Cercola. Both teams in a 4-2-3-1 (sheet numbering: 2 RB, 3 LB, 4 RDM, 5 RCB, 6 LCB, 8 LDM, 9 ST, 11 LW; Pescara 7 RW and 10 AM; Napoli 7 AM and 10 RW). Coaches: Antonio Nocerino (Napoli) and Marco Stella (Pescara). Referee: Marco Burattini (Roma 1); assistants Gianluca D'Aniello (Molfetta) and Leonardo Grimaldi (Bari). Final score Napoli 3–0 Pescara (HT 0–0). Goals: Favicchio 66′, Chiummariello 72′ (pen), Chiummariello 84′. Substitutions, corners, offsides, stoppage and cards confirmed after the match. Yellow cards: Candela 18′, Lieto 60′, Favicchio 66′ (shirt off after the goal), Zappalà 87′. Second-half stoppage was 3 minutes; first-half stoppage was not recorded. Full-match team stats from the StatMan tagged footage (live-ball passes recounted on every clip; second-half recording gap 23:34–24:19). Corners and offsides remain Francesco’s figures (3–5 and 2–3).",
+      "it": "Titolari, panchine, allenatori e terna dalla distinta ufficiale (5 dic 2026). Calcio d’inizio alle 14:30 allo Stadio G. Piccolo di Cercola. Entrambe in 4-2-3-1 (numerazione della distinta: 2 terzino destro, 3 terzino sinistro, 4 mediano destro, 5 difensore centrale destro, 6 difensore centrale sinistro, 8 mediano sinistro, 9 attaccante, 11 ala sinistra; Pescara 7 ala destra e 10 trequartista; Napoli 7 trequartista e 10 ala destra). Allenatori: Antonio Nocerino (Napoli) e Marco Stella (Pescara). Arbitro: Marco Burattini (Roma 1); assistenti Gianluca D’Aniello (Molfetta) e Leonardo Grimaldi (Bari). Risultato finale Napoli 3–0 Pescara (intervallo 0–0). Gol: Favicchio 66′, Chiummariello 72′ (rig.), Chiummariello 84′. Sostituzioni, calci d’angolo, fuorigioco, recupero e cartellini confermati dopo la gara. Ammonizioni: Candela 18′, Lieto 60′, Favicchio 66′ (maglia tolta dopo il gol), Zappalà 87′. Recupero del 2º tempo: 3 minuti; recupero del 1º tempo non registrato. Statistiche di squadra sull’intera gara dal footage taggato in StatMan (passaggi in gioco ricontati su ogni clip; interruzione di registrazione nel 2º tempo 23:34–24:19). Calci d’angolo e fuorigioco restano i dati di Francesco (3–5 e 2–3)."
     }
   }
 }
