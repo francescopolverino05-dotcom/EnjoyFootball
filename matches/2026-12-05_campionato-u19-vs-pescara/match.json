@@ -119,6 +119,16 @@
       "positionPercent": 61
     },
     {
+      "minute": 60,
+      "label": {
+        "en": "Lieto yellow",
+        "it": "Lieto ammonito"
+      },
+      "type": "card",
+      "teamId": "u19",
+      "positionPercent": 65
+    },
+    {
       "minute": 66,
       "label": {
         "en": "1–0 Favicchio",
@@ -131,12 +141,22 @@
     {
       "minute": 66,
       "label": {
+        "en": "Favicchio yellow (shirt off after the goal)",
+        "it": "Favicchio ammonito (maglia tolta dopo il gol)"
+      },
+      "type": "card",
+      "teamId": "u19",
+      "positionPercent": 71
+    },
+    {
+      "minute": 66,
+      "label": {
         "en": "Centi and Di Leonardo on / Bacalini and Morazzini off",
         "it": "Centi e Di Leonardo entrano / Bacalini e Morazzini escono"
       },
       "type": "substitution",
       "teamId": "pescara",
-      "positionPercent": 71
+      "positionPercent": 72
     },
     {
       "minute": 71,
@@ -177,6 +197,16 @@
       "type": "goal",
       "teamId": "u19",
       "positionPercent": 90
+    },
+    {
+      "minute": 87,
+      "label": {
+        "en": "Zappalà yellow",
+        "it": "Zappalà ammonito"
+      },
+      "type": "card",
+      "teamId": "u19",
+      "positionPercent": 94
     },
     {
       "minute": 90,
@@ -446,7 +476,7 @@
         "en": "Yellow cards",
         "it": "Cartellini gialli"
       },
-      "home": "3",
+      "home": "4",
       "away": "0"
     },
     {
@@ -475,6 +505,18 @@
     },
     {
       "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "category": {
         "en": "2nd Half",
         "it": "2° Tempo"
       },
@@ -496,6 +538,18 @@
       },
       "home": "2",
       "away": "1"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "3",
+      "away": "0"
     }
   ],
   "goalkeepers": [],
@@ -517,12 +571,8 @@
         "starter": true,
         "onMinute": 0,
         "yellowCards": [
-          null
-        ],
-        "notes": {
-          "en": "Yellow card (minute unknown)",
-          "it": "Ammonito (minuto sconosciuto)"
-        }
+          87
+        ]
       },
       {
         "name": "Candela",
@@ -549,12 +599,8 @@
         "starter": true,
         "onMinute": 0,
         "yellowCards": [
-          null
-        ],
-        "notes": {
-          "en": "Yellow card (minute unknown)",
-          "it": "Ammonito (minuto sconosciuto)"
-        }
+          60
+        ]
       },
       {
         "name": "Marotta",
@@ -615,7 +661,14 @@
         "goals": [
           66
         ],
-        "offMinute": 71
+        "offMinute": 71,
+        "yellowCards": [
+          66
+        ],
+        "notes": {
+          "en": "Yellow card 66′ for taking his shirt off after the goal.",
+          "it": "Ammonito al 66′ per essersi tolto la maglia dopo il gol."
+        }
       },
       {
         "name": "Capasso",
@@ -853,8 +906,8 @@
       }
     ],
     "notes": {
-      "en": "Starting XIs, benches, coaches and officials from the official distinta (5 Dec 2026). Kick-off 14:30 at Stadio G. Piccolo, Cercola. Both teams in a 4-2-3-1 (sheet numbering: 2 RB, 3 LB, 4 RDM, 5 RCB, 6 LCB, 8 LDM, 9 ST, 11 LW; Pescara 7 RW and 10 AM; Napoli 7 AM and 10 RW). Coaches: Antonio Nocerino (Napoli) and Marco Stella (Pescara). Referee: Marco Burattini (Roma 1); assistants Gianluca D'Aniello (Molfetta) and Leonardo Grimaldi (Bari). Final score Napoli 3–0 Pescara (HT 0–0). Goals: Favicchio 66′, Chiummariello 72′ (pen), Chiummariello 84′. Substitutions, corners, offsides, stoppage and cards confirmed after the match. Yellow cards for Lieto and Zappalà have no published minute. Second-half stoppage was 3 minutes; first-half stoppage was not recorded.",
-      "it": "Titolari, panchine, allenatori e terna dalla distinta ufficiale (5 dic 2026). Calcio d’inizio alle 14:30 allo Stadio G. Piccolo di Cercola. Entrambe in 4-2-3-1 (numerazione della distinta: 2 terzino destro, 3 terzino sinistro, 4 mediano destro, 5 difensore centrale destro, 6 difensore centrale sinistro, 8 mediano sinistro, 9 attaccante, 11 ala sinistra; Pescara 7 ala destra e 10 trequartista; Napoli 7 trequartista e 10 ala destra). Allenatori: Antonio Nocerino (Napoli) e Marco Stella (Pescara). Arbitro: Marco Burattini (Roma 1); assistenti Gianluca D’Aniello (Molfetta) e Leonardo Grimaldi (Bari). Risultato finale Napoli 3–0 Pescara (intervallo 0–0). Gol: Favicchio 66′, Chiummariello 72′ (rig.), Chiummariello 84′. Sostituzioni, calci d’angolo, fuorigioco, recupero e cartellini confermati dopo la gara. Le ammonizioni di Lieto e Zappalà sono senza minuto pubblicato. Recupero del 2º tempo: 3 minuti; recupero del 1º tempo non registrato."
+      "en": "Starting XIs, benches, coaches and officials from the official distinta (5 Dec 2026). Kick-off 14:30 at Stadio G. Piccolo, Cercola. Both teams in a 4-2-3-1 (sheet numbering: 2 RB, 3 LB, 4 RDM, 5 RCB, 6 LCB, 8 LDM, 9 ST, 11 LW; Pescara 7 RW and 10 AM; Napoli 7 AM and 10 RW). Coaches: Antonio Nocerino (Napoli) and Marco Stella (Pescara). Referee: Marco Burattini (Roma 1); assistants Gianluca D'Aniello (Molfetta) and Leonardo Grimaldi (Bari). Final score Napoli 3–0 Pescara (HT 0–0). Goals: Favicchio 66′, Chiummariello 72′ (pen), Chiummariello 84′. Substitutions, corners, offsides, stoppage and cards confirmed after the match. Yellow cards: Candela 18′, Lieto 60′, Favicchio 66′ (shirt off after the goal), Zappalà 87′. Second-half stoppage was 3 minutes; first-half stoppage was not recorded.",
+      "it": "Titolari, panchine, allenatori e terna dalla distinta ufficiale (5 dic 2026). Calcio d’inizio alle 14:30 allo Stadio G. Piccolo di Cercola. Entrambe in 4-2-3-1 (numerazione della distinta: 2 terzino destro, 3 terzino sinistro, 4 mediano destro, 5 difensore centrale destro, 6 difensore centrale sinistro, 8 mediano sinistro, 9 attaccante, 11 ala sinistra; Pescara 7 ala destra e 10 trequartista; Napoli 7 trequartista e 10 ala destra). Allenatori: Antonio Nocerino (Napoli) e Marco Stella (Pescara). Arbitro: Marco Burattini (Roma 1); assistenti Gianluca D’Aniello (Molfetta) e Leonardo Grimaldi (Bari). Risultato finale Napoli 3–0 Pescara (intervallo 0–0). Gol: Favicchio 66′, Chiummariello 72′ (rig.), Chiummariello 84′. Sostituzioni, calci d’angolo, fuorigioco, recupero e cartellini confermati dopo la gara. Ammonizioni: Candela 18′, Lieto 60′, Favicchio 66′ (maglia tolta dopo il gol), Zappalà 87′. Recupero del 2º tempo: 3 minuti; recupero del 1º tempo non registrato."
     }
   }
 }
