@@ -8082,3 +8082,188 @@ export function getNextOppositionTarget(today = todayIsoDate()): {
     };
   }
 }
+
+{
+  const bruggeSet = OPPONENTS.find((o) => o.id === 'club-brugge');
+  if (bruggeSet) {
+    bruggeSet.setPieces = {
+      source: {
+        en: 'Four UEFA Youth League matches (vs Liverpool 25 November 2026, vs PSV, vs Inter and vs RC Lens). 20 corner takes from 19 clips (the 49:24 clip has two) and 15 free kicks. Times are the scoreboard clock when it was readable; some clips only have the tag time.',
+        it: 'Quattro partite di UEFA Youth League (contro il Liverpool il 25 novembre 2026, contro il PSV, contro l’Inter e contro il RC Lens). 20 calci d’angolo da 19 clip (la clip 49:24 ne contiene due) e 15 punizioni. I minuti indicati sono quelli del tabellone quando erano leggibili; alcune clip hanno solo il tempo del tag.',
+      },
+      keyNotesTitle: {
+        en: 'Key notes — Club Brugge attacking: 36 set pieces (20 corner takes, 15 free kicks, 1 penalty)',
+        it: 'Note chiave — Club Brugge in attacco: 36 palle inattive (20 calci d’angolo, 15 punizioni, 1 calcio di rigore)',
+      },
+      keyNotes: [
+        {
+          en: 'The main delivery is a right-footed taker: outswingers from the right and inswingers from the left. The ball most often goes to the penalty spot, the central six-yard box, or the near post.',
+          it: 'La battuta principale è di un calciatore destro: traiettorie uscenti da destra e rientranti da sinistra. La palla va più spesso sul dischetto del rigore, al centro dei 6 metri o sul primo palo.',
+        },
+        {
+          en: '#85 Koren (right foot) is confirmed only on the direct free kicks vs Liverpool at 05:11 (saved, low to the taker’s bottom left) and 54:02 (saved, near-post top corner), and on the long ball vs PSV at 40:27. Other shirt readings such as #8 or #10 were misreads of two-digit shirts and are not published. A left-footed corner taker appears vs Inter and PSV. A second right-footed corner taker, with curly/afro hair, takes late corners vs Lens and Liverpool. The direct shots vs Lens (21:26) and Inter (89:48) look like the same profile as Koren, but the shirt was not confirmed, so they are listed by foot only.',
+          it: 'Il #85 Koren (piede destro) è confermato solo sulle punizioni dirette contro il Liverpool al 05:11 (parata, bassa in basso a sinistra dal punto di vista del battitore) e al 54:02 (parata, angolo alto del primo palo), e sul lancio lungo contro il PSV al 40:27. Altre letture di maglia come #8 o #10 erano errori su numeri a due cifre e non vengono pubblicate. Un battitore mancino di calcio d’angolo compare contro l’Inter e il PSV. Un secondo battitore destro, con capelli ricci/afro, batte i calci d’angolo finali contro il Lens e il Liverpool. I tiri diretti contro il Lens (21:26) e l’Inter (89:48) hanno lo stesso profilo di Koren, ma la maglia non è stata confermata: sono indicati solo per piede.',
+        },
+        {
+          en: 'Corners: 10 from the left, 10 from the right (20 takes). Targets: penalty spot 5 · central six-yard box 5 · near post 6 · far post 2 · edge of the box 1 · short 1 (takes that sit on the line between two zones are counted in the main target). The main pattern is right-foot outswingers from the right and right-foot inswingers from the left; there are also left-foot inswingers from the right, one left-foot outswinger from the left, and one short corner.',
+          it: 'Calci d’angolo: 10 da sinistra, 10 da destra (20 battute). Destinazioni: dischetto del rigore 5 · centro dei 6 metri 5 · primo palo 6 · secondo palo 2 · limite dell’area 1 · corto 1 (le battute sul confine tra due zone sono contate nella destinazione principale). Il modulo principale è uscente di destro da destra e rientrante di destro da sinistra; ci sono anche rientranti di sinistro da destra, una uscente di sinistro da sinistra e un calcio d’angolo corto.',
+        },
+        {
+          en: 'Free kicks: 15 (7 from the left, 1 from the right, 7 central). Wide or deeper free kicks are almost all right-footed crosses or long balls into the central box. Four were hit as direct shots: #85 Koren vs Liverpool at 05:11 (saved, 5-man wall) and 54:02 (saved, 3-man wall); an unidentified right foot vs Lens at 21:26 (woodwork, 4-man wall); and an unidentified right foot vs Inter at 89:48 (high and wide).',
+          it: 'Punizioni: 15 (7 da sinistra, 1 da destra, 7 centrali). Quelle laterali o più lontane sono quasi tutte cross o lanci lunghi di destro verso il centro dell’area. Quattro sono state calciate in porta: il #85 Koren contro il Liverpool al 05:11 (parata, barriera da 5) e al 54:02 (parata, barriera da 3); un piede destro non identificato contro il Lens al 21:26 (palo/traversa, barriera da 4); e un piede destro non identificato contro l’Inter al 89:48 (alta e a lato).',
+        },
+        {
+          en: 'Opposition goalkeepers almost always stay on their line at corners. The one clear exception is Inter at 49:03: the goalkeeper came off his line and punched a left-sided inswinger aimed at the central six-yard box. Other shot-stopping moments: PSV 44:29, diving save from a header; Liverpool 05:11 and 54:02, saves from #85 Koren’s direct free kicks; Liverpool 34:56–34:59, penalty save (low to the taker’s left; the keeper dived to his right, with no early movement); Lens 21:26, beaten, the ball hit the woodwork; Lens 76:30, collected a bouncing ball after a contested header.',
+          it: 'I portieri avversari restano quasi sempre sulla linea di porta sui calci d’angolo. L’unica eccezione chiara è l’Inter al 49:03: il portiere esce e respinge di pugno una rientrante da sinistra diretta al centro dei 6 metri. Altri interventi: parata in tuffo del PSV al 44:29 su un colpo di testa; parate del Liverpool al 05:11 e al 54:02 sulle punizioni dirette del #85 Koren; parata del Liverpool sul calcio di rigore al 34:56–34:59 (basso alla sinistra del battitore; il portiere si tuffa alla sua destra, senza anticipare); il Lens al 21:26 viene battuto e la palla colpisce la struttura della porta; il Lens al 76:30 afferra la palla in rimbalzo dopo un contrasto di testa.',
+        },
+        {
+          en: 'There is no penalty panel on this tab. The one penalty, vs Liverpool at 34:56–34:59 (right foot, low to the taker’s left, saved; the taker’s number was not readable), is in the Goalkeeper area. Clock notes: clip 48:27 is the Liverpool corner at 46:02, not a 48th-minute event; clip 46:04 is vs PSV, not Liverpool; clip 71:57 is the Lens free kick at 67:34 (3-2); clip 62:52 is the Lens corner at 58:17 (3-1).',
+          it: 'In questa scheda non c’è un riquadro per i calci di rigore. L’unico calcio di rigore, contro il Liverpool al 34:56–34:59 (piede destro, basso alla sinistra del battitore, parato; il numero del tiratore non era leggibile), è nell’Area portieri. Note sui minuti: la clip 48:27 è il calcio d’angolo del Liverpool al 46:02, non un’azione del 48°; la clip 46:04 è contro il PSV, non contro il Liverpool; la clip 71:57 è la punizione del Lens al 67:34 (3-2); la clip 62:52 è il calcio d’angolo del Lens al 58:17 (3-1).',
+        },
+      ],
+      corners: {
+        left: {
+          arrows: [
+            { x1: 12, y1: 8, x2: 134, y2: 18, n: 1, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 12, y1: 8, x2: 196, y2: 16, n: 2, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 12, y1: 8, x2: 160, y2: 18, n: 3, nAt: 'end', swing: 'in', outcome: 'offTarget' },
+            { x1: 12, y1: 8, x2: 154, y2: 22, n: 4, nAt: 'end', swing: 'in', outcome: 'save' },
+            { x1: 12, y1: 8, x2: 140, y2: 26, n: 5, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 12, y1: 8, x2: 160, y2: 54, n: 6, nAt: 'end', swing: 'out', outcome: 'cleared' },
+            { x1: 12, y1: 8, x2: 148, y2: 20, n: 7, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 12, y1: 8, x2: 128, y2: 16, n: 8, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 12, y1: 8, x2: 40, y2: 30, n: 9, nAt: 'end', swing: 'short' },
+            { x1: 12, y1: 8, x2: 200, y2: 20, n: 10, nAt: 'end', swing: 'in', outcome: 'cleared' },
+          ],
+          note: {
+            en: 'Right foot ×9 (taker not identified; one with curly/afro hair, 75:46 vs Liverpool). Left foot ×1 (64:05 vs Inter).',
+            it: 'Piede destro ×9 (battitore non identificato; uno con capelli ricci/afro, 75:46 contro il Liverpool). Piede sinistro ×1 (64:05 contro l’Inter).',
+          },
+          noteTitle: { en: 'Takers (left):', it: 'Battitori (sinistra):' },
+          orderedNotesTitle: { en: 'In order (yellow numbers on the pitch):', it: 'In ordine (numeri gialli sul campo):' },
+          orderedNotes: [
+            { en: 'Angolo 2 (clip 28:49, match clock 28:37) — vs Liverpool — right foot, inswinger to the near post, defender headed clear', it: 'Angolo 2 (clip 28:49, minuto 28:37) — contro il Liverpool — piede destro, traiettoria rientrante sul primo palo, il difensore respinge di testa' },
+            { en: 'Angolo 4 (clip 41:23, match clock about 41:10) — vs Liverpool — right foot, inswinger to the far post, attacker headed across goal, then cleared', it: 'Angolo 4 (clip 41:23, minuto circa 41:10) — contro il Liverpool — piede destro, traiettoria rientrante sul secondo palo, l’attaccante devia di testa a traversare la porta, poi palla respinta' },
+            { en: 'Angolo 6 (clip 46:04) — vs PSV — right foot, inswinger to the central six-yard box, attacker headed wide', it: 'Angolo 6 (clip 46:04) — contro il PSV — piede destro, traiettoria rientrante al centro dei 6 metri, colpo di testa dell’attaccante a lato' },
+            { en: 'Angolo 8A (clip 49:24, match clock 49:03) — vs Inter (1-0) — right foot, inswinger to the central six-yard box, goalkeeper came off his line and punched clear', it: 'Angolo 8A (clip 49:24, minuto 49:03) — contro l’Inter (1-0) — piede destro, traiettoria rientrante al centro dei 6 metri, il portiere esce e respinge di pugno' },
+            { en: 'Angolo 8B (clip 49:24, match clock 49:30) — vs Inter — right foot, inswinger to the near post / edge of the six-yard box, defender headed clear', it: 'Angolo 8B (clip 49:24, minuto 49:30) — contro l’Inter — piede destro, traiettoria rientrante sul primo palo / limite dei 6 metri, il difensore respinge di testa' },
+            { en: 'Angolo 11 (clip 64:51, match clock 64:05) — vs Inter — left foot, outswinger to the penalty spot, defender headed clear', it: 'Angolo 11 (clip 64:51, minuto 64:05) — contro l’Inter — piede sinistro, traiettoria uscente sul dischetto del rigore, il difensore respinge di testa' },
+            { en: 'Angolo 14 (clip 78:14, match clock 75:46) — vs Liverpool (4-2) — right foot (curly/afro hair), inswinger to the near post / central six-yard box, defender flicked on, then cleared', it: 'Angolo 14 (clip 78:14, minuto 75:46) — contro il Liverpool (4-2) — piede destro (capelli ricci/afro), traiettoria rientrante sul primo palo / centro dei 6 metri, il difensore anticipa di testa, poi palla respinta' },
+            { en: 'Angolo 17 (clip 86:32, match clock 81:57) — vs Lens (4-2) — right foot, inswinger to the near post, defender headed clear', it: 'Angolo 17 (clip 86:32, minuto 81:57) — contro il Lens (4-2) — piede destro, traiettoria rientrante sul primo palo, il difensore respinge di testa' },
+            { en: 'Angolo 18 (clip 88:08, match clock 86:48) — vs PSV (2-2) — right foot, short corner, teammate received and dribbled in (dashed arrow)', it: 'Angolo 18 (clip 88:08, minuto 86:48) — contro il PSV (2-2) — piede destro, calcio d’angolo corto, il compagno riceve e guida palla verso l’area (freccia tratteggiata)' },
+            { en: 'Angolo 19 (clip 89:02) — vs Inter — right foot, driven inswinger to the far post, defender headed clear', it: 'Angolo 19 (clip 89:02) — contro l’Inter — piede destro, traiettoria rientrante tesa sul secondo palo, il difensore respinge di testa' },
+          ],
+        },
+        right: {
+          arrows: [
+            { x1: 308, y1: 8, x2: 160, y2: 54, n: 1, nAt: 'end', swing: 'out', outcome: 'offTarget' },
+            { x1: 308, y1: 8, x2: 186, y2: 16, n: 2, nAt: 'end', swing: 'out', outcome: 'cleared' },
+            { x1: 308, y1: 8, x2: 160, y2: 18, n: 3, nAt: 'end', swing: 'in', outcome: 'save' },
+            { x1: 308, y1: 8, x2: 168, y2: 50, n: 4, nAt: 'end', swing: 'out', outcome: 'cleared' },
+            { x1: 308, y1: 8, x2: 152, y2: 58, n: 5, nAt: 'end', swing: 'out', outcome: 'offTarget' },
+            { x1: 308, y1: 8, x2: 196, y2: 14, n: 6, nAt: 'end', swing: 'out', outcome: 'cleared' },
+            { x1: 308, y1: 8, x2: 166, y2: 22, n: 7, nAt: 'end', swing: 'out', outcome: 'cleared' },
+            { x1: 308, y1: 8, x2: 154, y2: 20, n: 8, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 308, y1: 8, x2: 192, y2: 76, n: 9, nAt: 'end', outcome: 'cleared' },
+            { x1: 308, y1: 8, x2: 160, y2: 46, n: 10, nAt: 'end', swing: 'out', outcome: 'offTarget' },
+          ],
+          note: {
+            en: 'Right foot ×8 (taker not identified; two with curly/afro hair, 62:36 vs Lens and tag 78:57 vs Liverpool). Left foot ×2 (44:29 vs PSV and 70:50 vs Inter).',
+            it: 'Piede destro ×8 (battitore non identificato; due con capelli ricci/afro, 62:36 contro il Lens e tempo sul tag 78:57 contro il Liverpool). Piede sinistro ×2 (44:29 contro il PSV e 70:50 contro l’Inter).',
+          },
+          noteTitle: { en: 'Takers (right):', it: 'Battitori (destra):' },
+          orderedNotesTitle: { en: 'In order (yellow numbers on the pitch):', it: 'In ordine (numeri gialli sul campo):' },
+          orderedNotes: [
+            { en: 'Angolo 1 (clip 6:02, match clock 05:52) — vs Liverpool, 25 November 2026 — right foot, outswinger to the penalty spot, attacker headed over', it: 'Angolo 1 (clip 6:02, minuto 05:52) — contro il Liverpool, 25 novembre 2026 — piede destro, traiettoria uscente sul dischetto del rigore, colpo di testa dell’attaccante alto sopra la traversa' },
+            { en: 'Angolo 3 (clip 40:47, match clock 40:34) — vs Liverpool — right foot, outswinger to the near post, defender headed clear', it: 'Angolo 3 (clip 40:47, minuto 40:34) — contro il Liverpool — piede destro, traiettoria uscente sul primo palo, il difensore respinge di testa' },
+            { en: 'Angolo 5 (clip 44:29) — vs PSV — left foot, inswinger to the central six-yard box, attacker header on target, goalkeeper diving save', it: 'Angolo 5 (clip 44:29) — contro il PSV — piede sinistro, traiettoria rientrante al centro dei 6 metri, colpo di testa dell’attaccante in porta, parata in tuffo del portiere' },
+            { en: 'Angolo 7 (clip 48:27, match clock 46:02) — vs Liverpool (2-2) — right foot, outswinger to the penalty spot, defender headed clear', it: 'Angolo 7 (clip 48:27, minuto 46:02) — contro il Liverpool (2-2) — piede destro, traiettoria uscente sul dischetto del rigore, il difensore respinge di testa' },
+            { en: 'Angolo 9 (clip 58:59) — vs PSV — right foot, outswinger to the penalty spot, attacker headed over the bar', it: 'Angolo 9 (clip 58:59) — contro il PSV — piede destro, traiettoria uscente sul dischetto del rigore, colpo di testa dell’attaccante sopra la traversa' },
+            { en: 'Angolo 10 (clip 62:52, match clock 58:17) — vs Lens (3-1) — right foot, outswinger to the near post, defender headed clear', it: 'Angolo 10 (clip 62:52, minuto 58:17) — contro il Lens (3-1) — piede destro, traiettoria uscente sul primo palo, il difensore respinge di testa' },
+            { en: 'Angolo 12 (clip 67:11, match clock 62:36) — vs Lens (3-1) — right foot (curly/afro hair), driven outswinger to the central six-yard box, defender headed clear', it: 'Angolo 12 (clip 67:11, minuto 62:36) — contro il Lens (3-1) — piede destro (capelli ricci/afro), traiettoria uscente tesa al centro dei 6 metri, il difensore respinge di testa' },
+            { en: 'Angolo 13 (clip 70:50) — vs Inter — left foot, inswinger to the central six-yard box, defender headed clear', it: 'Angolo 13 (clip 70:50) — contro l’Inter — piede sinistro, traiettoria rientrante al centro dei 6 metri, il difensore respinge di testa' },
+            { en: 'Angolo 15 (clip 78:57) — vs Liverpool — right foot (curly/afro hair), low and flat to the edge of the box, first-time shot blocked', it: 'Angolo 15 (clip 78:57) — contro il Liverpool — piede destro (capelli ricci/afro), bassa e tesa verso il limite dell’area, tiro di prima bloccato' },
+            { en: 'Angolo 16 (clip 82:36, match clock 81:49) — vs Inter (1-0) — right foot, outswinger to the centre / penalty spot, attacker headed over', it: 'Angolo 16 (clip 82:36, minuto 81:49) — contro l’Inter (1-0) — piede destro, traiettoria uscente al centro / dischetto del rigore, colpo di testa dell’attaccante alto sopra la traversa' },
+          ],
+        },
+        takers: [
+          { player: { en: 'Not identified', it: 'Non identificato' }, foot: { en: 'Right', it: 'Destro' }, total: 14, fromLeft: 8, fromRight: 6 },
+          { player: { en: 'Left-footed taker (vs Inter and PSV)', it: 'Battitore mancino (contro Inter e PSV)' }, foot: { en: 'Left', it: 'Sinistro' }, total: 3, fromLeft: 1, fromRight: 2 },
+          { player: { en: 'Right foot, curly/afro hair (vs Lens and late vs Liverpool)', it: 'Piede destro, capelli ricci/afro (contro il Lens e a fine gara contro il Liverpool)' }, foot: { en: 'Right', it: 'Destro' }, total: 3, fromLeft: 1, fromRight: 2 },
+        ],
+      },
+      freeKicks: {
+        left: {
+          arrows: [
+            { x1: 50, y1: 160, x2: 134, y2: 26, n: 1, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 44, y1: 166, x2: 160, y2: 50, n: 2, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 50, y1: 172, x2: 196, y2: 30, n: 3, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 48, y1: 155, x2: 168, y2: 54, n: 4, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 70, y1: 80, x2: 130, y2: 8, n: 5, nAt: 'end', outcome: 'save' },
+            { x1: 40, y1: 180, x2: 160, y2: 76, n: 6, nAt: 'end', outcome: 'cleared' },
+            { x1: 46, y1: 176, x2: 154, y2: 48, n: 7, nAt: 'end', swing: 'in', outcome: 'cleared' },
+          ],
+          note: {
+            en: '#85 Koren (right foot) ×1 (54:02 vs Liverpool, direct shot). Right foot ×6 (taker not identified).',
+            it: '#85 Koren (piede destro) ×1 (54:02 contro il Liverpool, tiro diretto). Piede destro ×6 (battitore non identificato).',
+          },
+          noteTitle: { en: 'Takers (left):', it: 'Battitori (sinistra):' },
+          orderedNotesTitle: { en: 'Left side, in order (yellow numbers on the pitch):', it: 'Lato sinistro, in ordine (numeri gialli sul campo):' },
+          orderedNotes: [
+            { en: 'Punizione 2 (clip 8:39, match clock 08:34) — vs Inter (1-0) — left flank, attacking third, about 32–37 m out, right foot, cross to the near post / edge of the six-yard box, defender headed clear (2-man wall)', it: 'Punizione 2 (clip 8:39, minuto 08:34) — contro l’Inter (1-0) — fascia sinistra, terzo offensivo, da circa 32–37 m, piede destro, cross sul primo palo / limite dei 6 metri, il difensore respinge di testa (barriera da 2)' },
+            { en: 'Punizione 3 (clip 21:18) — vs Inter — left flank, attacking third, about 32–37 m out, right foot, cross to the central box / penalty spot, defender headed clear (1-man wall)', it: 'Punizione 3 (clip 21:18) — contro l’Inter — fascia sinistra, terzo offensivo, da circa 32–37 m, piede destro, cross al centro dell’area / dischetto del rigore, il difensore respinge di testa (barriera da 1)' },
+            { en: 'Punizione 5 (clip 22:40) — vs Inter — left flank, attacking third, about 32–37 m out, right foot, cross to the far post, just outside the six-yard box, defender headed clear (2-man wall)', it: 'Punizione 5 (clip 22:40) — contro l’Inter — fascia sinistra, terzo offensivo, da circa 32–37 m, piede destro, cross sul secondo palo, appena fuori i 6 metri, il difensore respinge di testa (barriera da 2)' },
+            { en: 'Punizione 8 (clip 54:42) — vs Lens — left flank, attacking third, right foot, cross to the central box / penalty spot, defender headed clear (1-man wall, goalkeeper on his line)', it: 'Punizione 8 (clip 54:42) — contro il Lens — fascia sinistra, terzo offensivo, piede destro, cross al centro dell’area / dischetto del rigore, il difensore respinge di testa (barriera da 1, portiere sulla linea di porta)' },
+            { en: 'Punizione 9 (clip 56:05, match clock 54:02) — vs Liverpool (2-2) — #85 Koren, right foot, left flank on the edge of the box, direct shot to the near-post top corner, goalkeeper (3-man wall) dived high to his left and punched/parried', it: 'Punizione 9 (clip 56:05, minuto 54:02) — contro il Liverpool (2-2) — #85 Koren, piede destro, fascia sinistra sul limite dell’area, tiro diretto all’angolo alto del primo palo, il portiere (barriera da 3) si tuffa alto alla sua sinistra e respinge di pugno/para' },
+            { en: 'Punizione 11 (clip 68:48, match clock 68:03) — vs Inter — left flank, middle third, about 41–46 m out, right foot, long ball to the central edge of the box, defender headed clear', it: 'Punizione 11 (clip 68:48, minuto 68:03) — contro l’Inter — fascia sinistra, terzo mediano, da circa 41–46 m, piede destro, lancio lungo al limite centrale dell’area, il difensore respinge di testa' },
+            { en: 'Punizione 14 (clip 85:05, match clock 84:32) — vs Inter — left flank, about 37 m out, right foot, long cross to the central box / penalty spot, defender headed clear', it: 'Punizione 14 (clip 85:05, minuto 84:32) — contro l’Inter — fascia sinistra, da circa 37 m, piede destro, cross lungo al centro dell’area / dischetto del rigore, il difensore respinge di testa' },
+          ],
+        },
+        right: {
+          arrows: [
+            { x1: 270, y1: 160, x2: 160, y2: 54, n: 1, nAt: 'end', swing: 'in', outcome: 'cleared' },
+          ],
+          note: {
+            en: 'Right foot ×1 (taker not identified).',
+            it: 'Piede destro ×1 (battitore non identificato).',
+          },
+          noteTitle: { en: 'Taker (right):', it: 'Battitore (destra):' },
+          orderedNotesTitle: { en: 'Right side, in order (yellow number on the pitch):', it: 'Lato destro, in ordine (numero giallo sul campo):' },
+          orderedNotes: [
+            { en: 'Punizione 10 (clip 67:25) — vs PSV — right flank, attacking third, right foot, cross to the central box / penalty spot, defender headed clear (2-man wall)', it: 'Punizione 10 (clip 67:25) — contro il PSV — fascia destra, terzo offensivo, piede destro, cross al centro dell’area / dischetto del rigore, il difensore respinge di testa (barriera da 2)' },
+          ],
+        },
+        centre: {
+          arrows: [
+            { x1: 160, y1: 120, x2: 148, y2: 10, n: 1, nAt: 'end', outcome: 'save' },
+            { x1: 164, y1: 124, x2: 176, y2: 8, n: 2, nAt: 'end', outcome: 'woodwork' },
+            { x1: 160, y1: 184, x2: 160, y2: 76, n: 3, nAt: 'end', outcome: 'cleared' },
+            { x1: 140, y1: 176, x2: 160, y2: 70, n: 4, nAt: 'end', outcome: 'cleared' },
+            { x1: 140, y1: 140, x2: 160, y2: 54, n: 5, nAt: 'end', swing: 'in', outcome: 'cleared' },
+            { x1: 180, y1: 160, x2: 160, y2: 30, n: 6, nAt: 'end', swing: 'in', outcome: 'save' },
+            { x1: 180, y1: 120, x2: 190, y2: 2, n: 7, nAt: 'end', outcome: 'offTarget' },
+          ],
+          note: {
+            en: '#85 Koren (right foot) ×2 (05:11 vs Liverpool, direct shot; 40:27 vs PSV, long ball). Right foot ×5 (taker not identified).',
+            it: '#85 Koren (piede destro) ×2 (05:11 contro il Liverpool, tiro diretto; 40:27 contro il PSV, lancio lungo). Piede destro ×5 (battitore non identificato).',
+          },
+          noteTitle: { en: 'Takers (central):', it: 'Battitori (centrali):' },
+          orderedNotesTitle: { en: 'Central, in order (yellow numbers on the pitch):', it: 'Centrali, in ordine (numeri gialli sul campo):' },
+          orderedNotes: [
+            { en: 'Punizione 1 (clip 5:21, match clock 05:11) — vs Liverpool (0-0) — #85 Koren, right foot, central, about 23 m out, just outside the D, direct shot low to the taker’s bottom left, goalkeeper (5-man wall) dived to his right and parried; rebound cleared', it: 'Punizione 1 (clip 5:21, minuto 05:11) — contro il Liverpool (0-0) — #85 Koren, piede destro, centrale, da circa 23 m, appena fuori la lunetta, tiro diretto basso in basso a sinistra dal punto di vista del battitore, il portiere (barriera da 5) si tuffa alla sua destra e respinge; la ribattuta viene allontanata' },
+            { en: 'Punizione 4 (clip 21:28, match clock 21:26) — vs Lens (0-1) — right foot, central, about 23 m out, just outside the D, direct shot high to the taker’s top right, hit the bar/post junction; goal kick. Goalkeeper (4-man wall) dived left and was beaten', it: 'Punizione 4 (clip 21:28, minuto 21:26) — contro il Lens (0-1) — piede destro, centrale, da circa 23 m, appena fuori la lunetta, tiro diretto alto in alto a destra dal punto di vista del battitore, colpisce l’incrocio dei pali; rinvio dal fondo. Il portiere (barriera da 4) si tuffa a sinistra e viene battuto' },
+            { en: 'Punizione 6 (clip 31:15) — vs Lens — right foot, central, deep (just past halfway), long ball to the central edge of the box, defender headed away (no wall)', it: 'Punizione 6 (clip 31:15) — contro il Lens — piede destro, centrale, profonda (appena oltre la metà campo), lancio lungo al limite centrale dell’area, il difensore allontana di testa (senza barriera)' },
+            { en: 'Punizione 7 (clip 40:27) — vs PSV — #85 Koren, right foot, central-left, about 37 m out, long ball to the central box / edge of the area, defender headed clear (1-man wall)', it: 'Punizione 7 (clip 40:27) — contro il PSV — #85 Koren, piede destro, centro-sinistra, da circa 37 m, lancio lungo al centro dell’area / limite dell’area, il difensore respinge di testa (barriera da 1)' },
+            { en: 'Punizione 12 (clip 71:57, match clock 67:34) — vs Lens (3-2) — right foot, central-left, about 27 m out, cross to the penalty spot, defender headed clear', it: 'Punizione 12 (clip 71:57, minuto 67:34) — contro il Lens (3-2) — piede destro, centro-sinistra, da circa 27 m, cross sul dischetto del rigore, il difensore respinge di testa' },
+            { en: 'Punizione 13 (clip 80:56, match clock 76:30) — vs Lens — right foot, central-right, about 32 m out, cross to the penalty spot / edge of the six-yard box, contested header, ball bounced, goalkeeper collected', it: 'Punizione 13 (clip 80:56, minuto 76:30) — contro il Lens — piede destro, centro-destra, da circa 32 m, cross sul dischetto del rigore / limite dei 6 metri, contrasto di testa, palla in rimbalzo, il portiere afferra' },
+            { en: 'Punizione 15 (clip 90:34, match clock 89:48) — vs Inter (1-1) — right foot, central-right, just outside the D, about 23 m out, direct shot high to the taker’s top right, high and wide; goal kick', it: 'Punizione 15 (clip 90:34, minuto 89:48) — contro l’Inter (1-1) — piede destro, centro-destra, appena fuori la lunetta, da circa 23 m, tiro diretto alto in alto a destra dal punto di vista del battitore, alta e a lato; rinvio dal fondo' },
+          ],
+        },
+        takers: [
+          { player: '#85 Koren', foot: { en: 'Right', it: 'Destro' }, total: 3, fromLeft: 1, fromRight: 0, fromCentre: 2 },
+          { player: { en: 'Not identified', it: 'Non identificato' }, foot: { en: 'Right', it: 'Destro' }, total: 12, fromLeft: 6, fromRight: 1, fromCentre: 5 },
+        ],
+      },
+    };
+  }
+}
