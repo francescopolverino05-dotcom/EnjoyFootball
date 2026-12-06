@@ -5779,6 +5779,20 @@ attachReferencePack('club-brugge', '2026-12-08_uyl-u19-vs-club-brugge', [
     date: '2026-11-04',
     videoFile: 'https://vimeo.com/1252651481/bc41677e36',
   },
+], [
+  {
+    id: 'brugge-studio-report',
+    title: {
+      en: 'Studio Club Brugge',
+      it: 'Studio Club Brugge',
+    },
+    description: {
+      en: 'Opposition studio report (Avversari → Studio Report).',
+      it: 'Studio report avversario (Avversari → Studio Report).',
+    },
+    videoFile: 'https://vimeo.com/1253100198/e1f1fa846c',
+    tags: ['vimeo', 'opposition', 'studio-report'],
+  },
 ]);
 
 attachReferencePack(

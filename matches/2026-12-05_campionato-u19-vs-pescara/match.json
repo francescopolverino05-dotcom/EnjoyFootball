@@ -454,7 +454,7 @@
         "it": "Precisione Tiri %"
       },
       "homeValue": 27.8,
-      "awayValue": 40.0,
+      "awayValue": 40,
       "unit": "%"
     },
     {
@@ -462,8 +462,8 @@
         "en": "Ground Duels Won %",
         "it": "Duelli a Terra Vinti %"
       },
-      "homeValue": 50.0,
-      "awayValue": 50.0,
+      "homeValue": 50,
+      "awayValue": 50,
       "unit": "%"
     },
     {
@@ -1231,7 +1231,7 @@
   "vimeo": {
     "folderId": "31559807",
     "folderUrl": "https://vimeo.com/user/170593333/folder/31559807",
-    "lastSyncedAt": "2026-12-06T14:42:05.967Z"
+    "lastSyncedAt": "2026-12-06T19:19:24.368Z"
   },
   "video": {
     "fullMatch": "https://vimeo.com/1252986478/2809b22970",
