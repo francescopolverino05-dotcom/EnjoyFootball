@@ -3296,7 +3296,7 @@ if (brugge) {
     { number: 78, name: "Al-Hassan Kamara", position: 'RW', birthYear: 2009, heightCm: 180, preferredFoot: 'Destro' },
     { number: 87, name: "Clever Ossohou", position: 'RW', birthYear: 2010, preferredFoot: 'Destro' },
     { number: 49, name: "Mohamed Knouzi", position: 'RW', birthYear: 2011 },
-    { number: 89, name: "Jakke Van Britsom", position: 'ST', birthYear: 2007, heightCm: 185 },
+    { number: 89, name: "Jakke Van Britsom", position: 'ST', birthYear: 2007, heightCm: 185, preferredFoot: 'Destro' },
     { number: 84, name: "Matteo Soria", position: 'ST', birthYear: 2010, heightCm: 185 },
     { number: 99, name: "Kevin Angulo", position: 'ST', birthYear: 2008, heightCm: 187 },
     { number: 59, name: "Jeoffrey Mbambi", position: 'ST', birthYear: 2011, heightCm: 186, preferredFoot: 'Destro' },
