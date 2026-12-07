@@ -87,6 +87,7 @@ export function isPrimavera24312System(system?: string | null): boolean {
 /**
  * Per-opponent overrides of the default P2 4-3-3 map (team id → map).
  * Pescara (confirmed by Francesco): CDM 8, RCM 4, RW 7, LW 10, LCM 11; everything else as default.
+ * Palermo (confirmed by Francesco, 7 Dec 2026): RCM 7, LCM 8, LW 10, RW 11; everything else as default.
  */
 export const PRIMAVERA2_TEAM_POSITION_SHIRT: Record<string, Record<string, number>> = {
   pescara: {
@@ -96,6 +97,13 @@ export const PRIMAVERA2_TEAM_POSITION_SHIRT: Record<string, Record<string, numbe
     RW: 7,
     LW: 10,
     LCM: 11,
+  },
+  palermo: {
+    ...PRIMAVERA2_POSITION_SHIRT,
+    RCM: 7,
+    LCM: 8,
+    LW: 10,
+    RW: 11,
   },
 };
 

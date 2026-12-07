@@ -1556,6 +1556,179 @@ if (pescara) {
   ];
 }
 
+/**
+ * Palermo U19 — Primavera 2 girone B, next league opponent (Napoli v Palermo, 12 Dec 2026).
+ * 4-3-3 mapped from the distinte numbers; Francesco's Palermo numbering: 1 GK, 2 RB, 3 LB, 4 CDM, 5 RCB, 6 LCB,
+ * 7 RCM, 8 LCM, 9 ST, 10 LW, 11 RW. Palermo-only pitch numbers (override of the default P2 map): RCM 7, LCM 8, LW 10, RW 11.
+ * Palermo's real shape rotates (3-5-2 / 4-4-2 / 4-3-2-1); all six sheets are read onto the 4-3-3 slots.
+ * Depth = all six distinte (Salernitana 24/10 – Ascoli 5/12), starters only; subs are in mostSubAppearances.
+ */
+const palermo = OPPONENTS.find((o) => o.id === 'palermo');
+if (palermo) {
+  palermo.formationSystem = '1-4-3-3';
+  const palermo433 = (p: Record<'GK' | 'RB' | 'RCB' | 'LCB' | 'LB' | 'CDM' | 'RCM' | 'LCM' | 'RW' | 'ST' | 'LW', string>): PitchPlayer[] => {
+    const teamId = 'palermo';
+    return [
+      { number: 1, name: p.GK, role: 'GK', teamId, isGk: true, top: '10%', left: '50%' },
+      { number: 2, name: p.RB, role: 'RB', teamId, top: '24%', left: '18%' },
+      { number: 5, name: p.RCB, role: 'RCB', teamId, top: '22%', left: '38%' },
+      { number: 6, name: p.LCB, role: 'LCB', teamId, top: '22%', left: '62%' },
+      { number: 3, name: p.LB, role: 'LB', teamId, top: '24%', left: '82%' },
+      { number: 4, name: p.CDM, role: 'CDM', teamId, top: '40%', left: '50%' },
+      { number: 7, name: p.RCM, role: 'RCM', teamId, top: '52%', left: '32%' },
+      { number: 8, name: p.LCM, role: 'LCM', teamId, top: '52%', left: '68%' },
+      { number: 11, name: p.RW, role: 'RW', teamId, top: '70%', left: '18%' },
+      { number: 9, name: p.ST, role: 'ST', teamId, top: '78%', left: '50%' },
+      { number: 10, name: p.LW, role: 'LW', teamId, top: '70%', left: '82%' },
+    ];
+  };
+  // Usual / most likely XI (most starts per slot over the six distinte; Schirliu left in at ST, Sciortino at LB and Bertolino at LW although all three may be unavailable).
+  palermo.starters = palermo433({ GK: "Balaguss", RB: "Lentini", RCB: "Bennardo", LCB: "Bessa Ribeiro", LB: "Sciortino", CDM: "Balsamo", RCM: "Gargiulo", LCM: "Di Gregorio", RW: "Di Rienzo", ST: "Schirliu", LW: "Bertolino" });
+  palermo.scoutedFormations = [
+    {
+      id: 'palermo-vs-ascoli',
+      label: { en: "vs Ascoli (0–1)", it: "vs Ascoli (0–1)" },
+      system: '4-3-3',
+      players: palermo433({ GK: "Balaguss", RB: "Lentini", RCB: "Bennardo", LCB: "Bessa Ribeiro", LB: "Sciortino", CDM: "Balsamo", RCM: "Ribaudo", LCM: "Di Gregorio", RW: "Di Rienzo", ST: "Schirliu", LW: "Sabella" }),
+      notes: {
+        en: "Primavera 2 MD11, 5 Dec 2026, home, Palermo 0–1 Ascoli (HT 0–0), 12:00 at Centro sportivo A. Cardinale, Capaci (distinta + Transfermarkt). Goal: none for Palermo (Cicchitti 1′ for Ascoli). 4-3-3 (Palermo map): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Ribaudo 7, Di Gregorio 8 (C); Di Rienzo 11, Schirliu 9, Sabella 10. Subs: Gargiulo for Ribaudo half-time, Amato for Di Rienzo half-time, Anghileri for Schirliu 53′, Squillacioti for Balsamo 61′, Scaccianoce for Lentini 68′.",
+        it: "Primavera 2 gior. 11, 5 dic 2026, casa, Palermo 0–1 Ascoli (intervallo 0–0), ore 12:00 al Centro sportivo A. Cardinale di Capaci (distinta + Transfermarkt). Gol: nessuno per il Palermo (Cicchitti 1′ per l'Ascoli). 4-3-3 (mappa Palermo): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Ribaudo 7, Di Gregorio 8 (C); Di Rienzo 11, Schirliu 9, Sabella 10. Sub: Gargiulo per Ribaudo intervallo, Amato per Di Rienzo intervallo, Anghileri per Schirliu 53′, Squillacioti per Balsamo 61′, Scaccianoce per Lentini 68′.",
+      },
+    },
+    {
+      id: 'palermo-vs-latina',
+      label: { en: "vs Latina (1–0)", it: "vs Latina (1–0)" },
+      system: '4-3-3',
+      players: palermo433({ GK: "Balaguss", RB: "Lentini", RCB: "Bennardo", LCB: "Bessa Ribeiro", LB: "Sciortino", CDM: "Balsamo", RCM: "Gargiulo", LCM: "Di Gregorio", RW: "Sabella", ST: "Anghileri", LW: "Amato" }),
+      notes: {
+        en: "Primavera 2 MD10, 28 Nov 2026, home, Palermo 1–0 Latina (HT 1–0), 11:00 at Centro sportivo A. Cardinale, Capaci (distinta). Goal: Anghileri 14′ pt. 4-3-3 (Palermo map): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Gargiulo 7, Di Gregorio 8 (C); Sabella 11, Anghileri 9 (VC), Amato 10. Subs: Di Rienzo for Amato 61′, Schirliu for Anghileri 61′, Ribaudo for Gargiulo 67′, Puccio for Sabella 80′, Di Tusa for Balsamo 80′.",
+        it: "Primavera 2 gior. 10, 28 nov 2026, casa, Palermo 1–0 Latina (intervallo 1–0), ore 11:00 al Centro sportivo A. Cardinale di Capaci (distinta). Gol: Anghileri 14′ pt. 4-3-3 (mappa Palermo): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Gargiulo 7, Di Gregorio 8 (C); Sabella 11, Anghileri 9 (VC), Amato 10. Sub: Di Rienzo per Amato 61′, Schirliu per Anghileri 61′, Ribaudo per Gargiulo 67′, Puccio per Sabella 80′, Di Tusa per Balsamo 80′.",
+      },
+    },
+    {
+      id: 'palermo-vs-pisa',
+      label: { en: "vs Pisa (2–2)", it: "vs Pisa (2–2)" },
+      system: '4-3-3',
+      players: palermo433({ GK: "Balaguss", RB: "Lentini", RCB: "Bennardo", LCB: "Bessa Ribeiro", LB: "Sciortino", CDM: "Balsamo", RCM: "Gargiulo", LCM: "Di Gregorio", RW: "Di Rienzo", ST: "Schirliu", LW: "Sabella" }),
+      notes: {
+        en: "Primavera 2 MD9, 21 Nov 2026, away, Pisa 2–2 Palermo, 14:30 at Stadio A. Pagni, Peccioli (distinta). Goals: Anghileri 63′, Schirliu 76′. 4-3-3 (Palermo map): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Gargiulo 7, Di Gregorio 8 (C); Di Rienzo 11, Schirliu 9, Sabella 10. Subs: Puccio for Bennardo half-time, Amato for Di Rienzo half-time, Squillacioti for Lentini 62′, Anghileri for Balsamo 62′, Musto for Balaguss 71′.",
+        it: "Primavera 2 gior. 9, 21 nov 2026, trasferta, Pisa 2–2 Palermo, ore 14:30 allo Stadio A. Pagni di Peccioli (distinta). Gol: Anghileri 63′, Schirliu 76′. 4-3-3 (mappa Palermo): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Gargiulo 7, Di Gregorio 8 (C); Di Rienzo 11, Schirliu 9, Sabella 10. Sub: Puccio per Bennardo intervallo, Amato per Di Rienzo intervallo, Squillacioti per Lentini 62′, Anghileri per Balsamo 62′, Musto per Balaguss 71′.",
+      },
+    },
+    {
+      id: 'palermo-vs-avellino',
+      label: { en: "vs Avellino (0–0)", it: "vs Avellino (0–0)" },
+      system: '4-3-3',
+      players: palermo433({ GK: "Balaguss", RB: "Lentini", RCB: "Bennardo", LCB: "Bessa Ribeiro", LB: "Sciortino", CDM: "Balsamo", RCM: "Gargiulo", LCM: "Di Gregorio", RW: "Di Rienzo", ST: "Schirliu", LW: "Bertolino" }),
+      notes: {
+        en: "Primavera 2 MD8, 7 Nov 2026, away, Avellino 0–0 Palermo, 14:30 at Stadio M. Cianciulli, Volturara Irpina (distinta). No goals. 4-3-3 (Palermo map): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Gargiulo 7, Di Gregorio 8 (C); Di Rienzo 11, Schirliu 9, Bertolino 10 (sheet prints \"Salvatore Bertolino\"). Subs: Squillacioti for Lentini 57′, Puccio for Bennardo (minute not shown), Amato for Gargiulo 66′, Anghileri for Di Rienzo (minute not shown), Sabella for Schirliu 80′.",
+        it: "Primavera 2 gior. 8, 7 nov 2026, trasferta, Avellino 0–0 Palermo, ore 14:30 allo Stadio M. Cianciulli di Volturara Irpina (distinta). Nessun gol. 4-3-3 (mappa Palermo): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Gargiulo 7, Di Gregorio 8 (C); Di Rienzo 11, Schirliu 9, Bertolino 10 (sheet prints \"Salvatore Bertolino\"). Sub: Squillacioti per Lentini 57′, Puccio per Bennardo (min. non indicato), Amato per Gargiulo 66′, Anghileri per Di Rienzo (min. non indicato), Sabella per Schirliu 80′.",
+      },
+    },
+    {
+      id: 'palermo-vs-catanzaro',
+      label: { en: "vs Catanzaro (2–2)", it: "vs Catanzaro (2–2)" },
+      system: '4-3-3',
+      players: palermo433({ GK: "Balaguss", RB: "Lentini", RCB: "Bennardo", LCB: "Bessa Ribeiro", LB: "Puccio", CDM: "Di Tusa", RCM: "Gargiulo", LCM: "Di Gregorio", RW: "Sabella", ST: "Schirliu", LW: "Bertolino" }),
+      notes: {
+        en: "Primavera 2 MD7, 31 Oct 2026, home, Palermo 2–2 Catanzaro (HT 0–0), 14:30 at Centro sportivo A. Cardinale, Capaci (distinta). Goals: Amato 26′ st, Ribaudo 46′ st. 4-3-3 (Palermo map): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Puccio 3; Di Tusa 4; Gargiulo 7, Di Gregorio 8 (C); Sabella 11, Schirliu 9 (VC), Bertolino 10 (sheet prints \"Francesco Bertolino\"). Subs: Squillacioti for Lentini 58′, Di Rienzo for Di Tusa 58′, Lombardo for Puccio 58′, Ribaudo for Gargiulo 68′, Amato for Sabella 68′.",
+        it: "Primavera 2 gior. 7, 31 ott 2026, casa, Palermo 2–2 Catanzaro (intervallo 0–0), ore 14:30 al Centro sportivo A. Cardinale di Capaci (distinta). Gol: Amato 26′ st, Ribaudo 46′ st. 4-3-3 (mappa Palermo): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Puccio 3; Di Tusa 4; Gargiulo 7, Di Gregorio 8 (C); Sabella 11, Schirliu 9 (VC), Bertolino 10 (sheet prints \"Francesco Bertolino\"). Sub: Squillacioti per Lentini 58′, Di Rienzo per Di Tusa 58′, Lombardo per Puccio 58′, Ribaudo per Gargiulo 68′, Amato per Sabella 68′.",
+      },
+    },
+    {
+      id: 'palermo-vs-salernitana',
+      label: { en: "vs Salernitana (2–1)", it: "vs Salernitana (2–1)" },
+      system: '4-3-3',
+      players: palermo433({ GK: "Balaguss", RB: "Lentini", RCB: "Bennardo", LCB: "Bessa Ribeiro", LB: "Sciortino", CDM: "Balsamo", RCM: "Gargiulo", LCM: "Di Gregorio", RW: "Di Rienzo", ST: "Schirliu", LW: "Bertolino" }),
+      notes: {
+        en: "Primavera 2 MD6, 24 Oct 2026, away, Salernitana 1–2 Palermo, 14:00 at Stadio G. Troisi, Giffoni Valle Piana (distinta). Goals: Anghileri 91′, Bertolino 94′. Sciortino (70′) and Anghileri (91′) sent off. 4-3-3 (Palermo map): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Gargiulo 7, Di Gregorio 8 (C); Di Rienzo 11, Schirliu 9 (VC), Bertolino 10. Subs: Di Tusa for Di Gregorio 46′, Amato for Di Rienzo 58′, Puccio for Lentini 83′, Squillacioti for Gargiulo 83′, Anghileri for Bennardo 85′.",
+        it: "Primavera 2 gior. 6, 24 ott 2026, trasferta, Salernitana 1–2 Palermo, ore 14:00 allo Stadio G. Troisi di Giffoni Valle Piana (distinta). Gol: Anghileri 91′, Bertolino 94′. Sciortino (70′) e Anghileri (91′) espulsi. 4-3-3 (mappa Palermo): Balaguss 1; Lentini 2, Bennardo 5, Bessa Ribeiro 6, Sciortino 3; Balsamo 4; Gargiulo 7, Di Gregorio 8 (C); Di Rienzo 11, Schirliu 9 (VC), Bertolino 10. Sub: Di Tusa per Di Gregorio 46′, Amato per Di Rienzo 58′, Puccio per Lentini 83′, Squillacioti per Gargiulo 83′, Anghileri per Bennardo 85′.",
+      },
+    },
+  ];
+  palermo.squadDepth = {
+    system: '1-4-3-3',
+    note: {
+      en: 'Last 6 matches (Salernitana 24/10, Catanzaro 31/10, Avellino 7/11, Pisa 21/11, Latina 28/11, Ascoli 5/12) from the distinte, read onto a 4-3-3 with Palermo numbering (7 RCM, 8 LCM, 10 LW, 11 RW). Order = most starts in that slot.',
+      it: 'Ultime 6 partite (Salernitana 24/10, Catanzaro 31/10, Avellino 7/11, Pisa 21/11, Latina 28/11, Ascoli 5/12) dalle distinte, lette su un 4-3-3 con la numerazione del Palermo (7 mezzala destra, 8 mezzala sinistra, 10 ala sinistra, 11 ala destra). Ordine = più presenze da titolare nello slot.',
+    },
+    slots: [
+      { role: 'GK', top: '10%', left: '50%', shirt: 1, players: [{ name: "Balaguss", starts: 6 }] },
+      { role: 'RB', top: '24%', left: '18%', shirt: 2, players: [{ name: "Lentini", starts: 6 }] },
+      { role: 'RCB', top: '22%', left: '38%', shirt: 5, players: [{ name: "Bennardo", starts: 6 }] },
+      { role: 'LCB', top: '22%', left: '62%', shirt: 6, players: [{ name: "Bessa Ribeiro", starts: 6 }] },
+      { role: 'LB', top: '24%', left: '82%', shirt: 3, players: [{ name: "Sciortino", starts: 5 }, { name: "Puccio", starts: 1 }] },
+      { role: 'CDM', top: '40%', left: '50%', shirt: 4, players: [{ name: "Balsamo", starts: 5 }, { name: "Di Tusa", starts: 1 }] },
+      { role: 'RCM', top: '52%', left: '32%', shirt: 7, players: [{ name: "Gargiulo", starts: 5 }, { name: "Ribaudo", starts: 1 }] },
+      { role: 'LCM', top: '52%', left: '68%', shirt: 8, players: [{ name: "Di Gregorio", starts: 6 }] },
+      { role: 'RW', top: '70%', left: '18%', shirt: 11, players: [{ name: "Di Rienzo", starts: 4 }, { name: "Sabella", starts: 2 }] },
+      { role: 'ST', top: '78%', left: '50%', shirt: 9, players: [{ name: "Schirliu", starts: 5 }, { name: "Anghileri", starts: 1 }] },
+      { role: 'LW', top: '70%', left: '82%', shirt: 10, players: [{ name: "Bertolino", starts: 3 }, { name: "Sabella", starts: 2 }, { name: "Amato", starts: 1 }] },
+    ],
+  };
+  /** Came-on appearances from the six distinte (Avellino: two sub minutes not written on the sheet). */
+  palermo.mostSubAppearances = [
+    { name: 'Amato', count: 5, role: 'ST' },
+    { name: 'Squillacioti', count: 5, role: 'RM' },
+    { name: 'Anghileri', count: 4, role: 'ST' },
+    { name: 'Puccio', count: 4, role: 'LB' },
+    { name: 'Di Rienzo', count: 2, role: 'RW' },
+    { name: 'Di Tusa', count: 2, role: 'CDM' },
+    { name: 'Ribaudo', count: 2, role: 'CM' },
+    { name: 'Gargiulo', count: 1, role: 'RCM' },
+    { name: 'Lombardo', count: 1, role: 'DF' },
+    { name: 'Musto', count: 1, role: 'GK' },
+    { name: 'Sabella', count: 1, role: 'ST' },
+    { name: 'Scaccianoce', count: 1, role: 'CM' },
+    { name: 'Schirliu', count: 1, role: 'ST' },
+  ];
+  palermo.substitutes = [
+    { name: 'Amato' },
+    { name: 'Squillacioti' },
+    { name: 'Anghileri' },
+    { name: 'Puccio' },
+    { name: 'Di Rienzo' },
+    { name: 'Di Tusa' },
+    { name: 'Ribaudo' },
+    { name: 'Gargiulo' },
+    { name: 'Lombardo' },
+    { name: 'Musto' },
+    { name: 'Sabella' },
+    { name: 'Scaccianoce' },
+    { name: 'Schirliu' },
+  ];
+  /** Squad from the distinte, Transfermarkt and palermofc.com (birth dates: club site, else TM/worldfootball). Height/foot only where a source lists them (Transfermarkt profiles). No shirt numbers. */
+  palermo.squad = [
+    { name: "Nils Balaguss", position: 'GK', isGk: true, birthYear: 2008, dateOfBirth: '2008-03-14', heightCm: 198, preferredFoot: 'Destro' },
+    { name: "Riccardo Musto", position: 'GK', isGk: true, birthYear: 2009, dateOfBirth: '2009-08-02', preferredFoot: 'Sinistro' },
+    { name: "Vittorio Renier", position: 'GK', isGk: true, birthYear: 2009, dateOfBirth: '2009-05-14' },
+    { name: "Samuele Lentini", position: 'RB', birthYear: 2009, dateOfBirth: '2009-12-21', preferredFoot: 'Destro' },
+    { name: "Valentino Selvaggio", position: 'RB', birthYear: 2010, dateOfBirth: '2010-09-11' },
+    { name: "Alessio Bennardo", position: 'RCB', birthYear: 2009, dateOfBirth: '2009-02-20' },
+    { name: "Matheus Bessa Ribeiro", position: 'LCB', birthYear: 2008, dateOfBirth: '2008-01-31', preferredFoot: 'Sinistro' },
+    { name: "Riccardo Sciortino", position: 'CB / LB', birthYear: 2009, dateOfBirth: '2009-03-05', preferredFoot: 'Sinistro' },
+    { name: "Arjan Singh Plaha", position: 'CB', birthYear: 2008, dateOfBirth: '2008-11-09', heightCm: 189, preferredFoot: 'Destro' },
+    { name: "Matteo Puccio", position: 'LB', birthYear: 2009, dateOfBirth: '2009-03-11', preferredFoot: 'Sinistro' },
+    { name: "Rosario Lombardo", position: 'DF', birthYear: 2009, dateOfBirth: '2009-09-14' },
+    { name: "Federico Tarantino", position: 'DF', birthYear: 2009, dateOfBirth: '2009-06-14' },
+    { name: "Riccardo Di Tusa", position: 'CDM', birthYear: 2009, dateOfBirth: '2009-03-01', preferredFoot: 'Destro' },
+    { name: "Francesco Balsamo", position: 'CDM', birthYear: 2009, dateOfBirth: '2009-10-06', preferredFoot: 'Destro' },
+    { name: "Angelo Di Gregorio", position: 'LCM', birthYear: 2008, dateOfBirth: '2008-12-10' },
+    { name: "Francesco Gargiulo", position: 'RCM', birthYear: 2009, dateOfBirth: '2009-04-15', preferredFoot: 'Destro' },
+    { name: "Alessandro Ribaudo", position: 'CM', birthYear: 2008, dateOfBirth: '2008-11-01', heightCm: 180, preferredFoot: 'Destro' },
+    { name: "Alessio Gianluca Scaccianoce", position: 'CM', birthYear: 2010, dateOfBirth: '2010-01-20' },
+    { name: "Salvatore Squillacioti", position: 'RM', birthYear: 2008, dateOfBirth: '2008-07-11', heightCm: 184, preferredFoot: 'Destro' },
+    { name: "Salvatore Lucio Di Rienzo", position: 'RW', birthYear: 2009, dateOfBirth: '2009-10-14', preferredFoot: 'Sinistro' },
+    { name: "Pietro Salvatore Bertolino", position: 'LW', birthYear: 2009, dateOfBirth: '2009-03-12', preferredFoot: 'Destro' },
+    { name: "Alberto Sabella", position: 'ST', birthYear: 2009, dateOfBirth: '2009-02-05', preferredFoot: 'Destro' },
+    { name: "Giulio Anghileri", position: 'ST', birthYear: 2008, dateOfBirth: '2008-01-07', heightCm: 195, preferredFoot: 'Destro' },
+    { name: "Maxim Schirliu", position: 'ST', birthYear: 2008, dateOfBirth: '2008-03-29', heightCm: 185, preferredFoot: 'Destro' },
+    { name: "Salvatore Amato", position: 'ST', birthYear: 2008, dateOfBirth: '2008-01-25' },
+    { name: "Andrea Profeta", position: 'ST', birthYear: 2008, dateOfBirth: '2008-05-28' },
+    { name: "Illa Tomiuk", birthYear: 2010 },
+  ];
+}
+
 /** Ascoli scouted XI — 4-3-3 with holding mid (sheet 15 Sep 2026). */
 const ascoli = OPPONENTS.find((o) => o.id === 'ascoli');
 if (ascoli) {
