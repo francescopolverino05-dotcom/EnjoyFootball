@@ -99,6 +99,34 @@ button {
   flex-shrink: 0;
 }
 
+.app-external-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--text-gray);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: var(--transition-standard);
+}
+
+.app-external-link:hover {
+  color: var(--napoli-blue-dark);
+  border-color: var(--napoli-blue);
+}
+
+.app-external-link:focus-visible {
+  outline: 2px solid var(--napoli-blue);
+  outline-offset: 2px;
+}
+
 .app-search-btn {
   display: inline-flex;
   align-items: center;
@@ -5219,7 +5247,8 @@ a.gacon-ind-row:hover {
   }
 
   .lang-btn,
-  .app-nav-link {
+  .app-nav-link,
+  .app-external-link {
     min-height: 44px;
   }
 }
