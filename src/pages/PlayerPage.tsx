@@ -16,7 +16,7 @@ import { useLanguage } from '../i18n/LanguageContext';
 export default function PlayerPage() {
   const { slug } = useParams<{ slug: string }>();
   const player = slug ? getPlayerBySlug(slug) : undefined;
-  const { t } = useLanguage();
+  const { t, L } = useLanguage();
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -139,6 +139,9 @@ export default function PlayerPage() {
               </span>
               <span className={`squad-badge ${squadClass}`}>{squadLabel}</span>
             </div>
+            {player.notes ? (
+              <p className="player-profile-notes">{L(player.notes)}</p>
+            ) : null}
 
             <dl className="player-stats-grid">
               <div className="player-stat">

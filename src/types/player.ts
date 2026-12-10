@@ -1,3 +1,5 @@
+import type { Localized } from '../i18n/translations';
+
 export type PlayerSquad = 'Primavera' | 'Prima Squadra' | 'U18' | 'Trialist';
 
 export type PlayerFoot = 'Left' | 'Right' | 'Both';
@@ -16,6 +18,8 @@ export interface Player {
   bmi: number | null;
   squad: PlayerSquad | string | null;
   photoPath: string | null;
+  /** Optional freeform note (e.g. positional versatility), same Localized pattern as match/opposition. */
+  notes?: Localized;
 }
 
 export interface PlayersRoster {
