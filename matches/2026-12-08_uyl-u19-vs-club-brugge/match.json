@@ -36,13 +36,39 @@
     "colorClass": "opponent",
     "logo": "logos/club-brugge.png"
   },
-  "score": null,
-  "goals": [],
+  "score": {
+    "home": 0,
+    "away": 2
+  },
+  "goals": [
+    {
+      "minute": 51,
+      "scorer": "Van Britsom",
+      "teamId": "club-brugge"
+    },
+    {
+      "minute": 77,
+      "scorer": "Da Silva",
+      "teamId": "club-brugge"
+    }
+  ],
   "timeline": [],
   "formations": [],
   "dynamics": [],
   "teamStats": [],
   "goalkeepers": [],
   "clips": [],
-  "analysisVideos": []
+  "analysisVideos": [],
+  "vimeo": {
+    "folderId": "31647724",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31647724",
+    "lastSyncedAt": "2026-12-10T13:35:42.871Z"
+  },
+  "video": {
+    "fullMatch": "https://vimeo.com/1254200976/17e1c20553",
+    "notes": {
+      "en": "Full match hosted on Vimeo.",
+      "it": "Partita intera su Vimeo."
+    }
+  }
 }
