@@ -17,6 +17,8 @@ export const OPPOSITION_CLIP_SECTION_IDS = [
   'attacking-throw-ins',
   'defending-throw-ins',
   'kickoffs',
+  /** Generic catch-all (e.g. penalties) when a finer set-piece section isn't known. */
+  'set-piece',
 ] as const;
 
 export type OppositionClipSectionId =
@@ -46,6 +48,7 @@ export const OPPOSITION_CLIP_GROUPS: Record<
     'attacking-throw-ins',
     'defending-throw-ins',
     'kickoffs',
+    'set-piece',
   ],
 };
 
@@ -103,6 +106,7 @@ export const OPPOSITION_CLIP_SECTION_LABELS: Record<
     it: 'Rimesse laterali difensive',
   },
   kickoffs: { en: 'Kickoffs', it: 'Calci d’inizio' },
+  'set-piece': { en: 'Set pieces', it: 'Palle inattive' },
 };
 
 export const OPPOSITION_CLIP_GROUP_LABEL_KEYS: Record<
