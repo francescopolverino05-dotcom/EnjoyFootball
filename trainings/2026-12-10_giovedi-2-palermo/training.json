@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-10_giovedi-2-palermo",
+  "slug": "2026-12-10_giovedi-2-palermo",
+  "date": "2026-12-10",
+  "title": {
+    "en": "Giovedì (-2 Palermo)",
+    "it": "Giovedì (-2 Palermo)"
+  },
+  "focus": {
+    "en": "Line attack movement + attack vs defence + possession vs Palermo",
+    "it": "Linea movimento attacco + attacco vs difesa + possesso vs Palermo"
+  },
+  "sessionType": "activation",
+  "startTime": "09:00",
+  "endTime": "11:00",
+  "status": "published",
+  "notes": {
+    "en": "Videos hosted on Vimeo — run npm run sync-vimeo -- --training 2026-12-10_giovedi-2-palermo",
+    "it": "Video su Vimeo — esegui npm run sync-vimeo -- --training 2026-12-10_giovedi-2-palermo"
+  },
+  "video": {
+    "parts": [
+      {
+        "id": "vimeo-1254334783",
+        "title": {
+          "en": "Linea Movimento Attacco",
+          "it": "Linea Movimento Attacco"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1254334783/59bc821e4c",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1254334782",
+        "title": {
+          "en": "Linea Movimento Attacco 2",
+          "it": "Linea Movimento Attacco 2"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1254334782/4e0ba7e3d2",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1254334784",
+        "title": {
+          "en": "Attacco V Difesa",
+          "it": "Attacco V Difesa"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1254334784/af99fbddb4",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1254334786",
+        "title": {
+          "en": "Partitella",
+          "it": "Partitella"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1254334786/f27ff2d04a",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1254334770",
+        "title": {
+          "en": "Possesso 10v10 +1",
+          "it": "Possesso 10v10 +1"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1254334770/2b53095863",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      }
+    ],
+    "fullSession": "https://vimeo.com/1254334770/2b53095863",
+    "notes": {
+      "en": "Session recordings on Vimeo (5 videos).",
+      "it": "Registrazioni sessione su Vimeo (5 video)."
+    }
+  },
+  "clips": [],
+  "analysisVideos": [],
+  "goalkeepers": {
+    "clips": [],
+    "analysisVideos": [],
+    "video": {
+      "parts": []
+    }
+  },
+  "trainingDesign": [],
+  "vimeo": {
+    "folderId": "31651650",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31651650",
+    "lastSyncedAt": "2026-12-10T21:02:43.436Z"
+  }
+}
