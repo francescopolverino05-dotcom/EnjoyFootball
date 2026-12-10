@@ -25,12 +25,21 @@ export default function App() {
         <AppNav />
         <div className="app-topbar-actions">
           <a
-            className="app-external-link"
+            className="app-external-link app-external-link--logo"
             href="https://fpan-desk-production.up.railway.app/"
             target="_blank"
             rel="noreferrer"
+            aria-label="Prinsep Scout"
+            title="Prinsep Scout"
           >
-            Go to Prinsep Scout
+            <img
+              className="app-external-link-logo"
+              src={`${import.meta.env.BASE_URL}prinsep-scout-logo.png`}
+              alt=""
+              width={24}
+              height={24}
+              decoding="async"
+            />
           </a>
           <GlobalSearch />
           <LanguageToggle />
