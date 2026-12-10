@@ -24,6 +24,14 @@ export default function App() {
       <div className="app-topbar">
         <AppNav />
         <div className="app-topbar-actions">
+          <a
+            className="app-external-link"
+            href="https://fpan-desk-production.up.railway.app/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Go to Prinsep Scout
+          </a>
           <GlobalSearch />
           <LanguageToggle />
         </div>
