@@ -5376,18 +5376,50 @@ const palermoReferenceMatches = [
     date: '2026-11-28',
     videoFile: 'https://vimeo.com/1251666437/10f439c468',
   },
+  {
+    id: 'palermo-ref-ascoli',
+    title: {
+      en: 'Palermo vs Ascoli 0–1',
+      it: 'Palermo vs Ascoli 0–1',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 11',
+      it: 'Primavera 2 · Giornata 11',
+    },
+    score: '0–1',
+    date: '2026-12-05',
+    videoFile: 'https://vimeo.com/1253111074/95076c3f87',
+  },
+];
+
+const palermoStudioReports = [
+  {
+    id: 'palermo-studio-report',
+    title: {
+      en: 'Studio Palermo',
+      it: 'Studio Palermo',
+    },
+    description: {
+      en: 'Opposition studio report (Avversari → Studio Report).',
+      it: 'Studio report avversario (Avversari → Studio Report).',
+    },
+    videoFile: 'https://vimeo.com/1254083361/4ef89c39fd',
+    tags: ['vimeo', 'opposition', 'studio-report'],
+  },
 ];
 
 attachReferencePack(
   'palermo',
   '2026-12-12_campionato-u19-vs-palermo',
-  [...palermoReferenceMatches]
+  [...palermoReferenceMatches],
+  [...palermoStudioReports]
 );
 
 attachReferencePack(
   'palermo',
   '2027-02-13_campionato-palermo-vs-u19',
-  [...palermoReferenceMatches]
+  [...palermoReferenceMatches],
+  [...palermoStudioReports]
 );
 
 const bariReferenceMatches = [
@@ -7005,6 +7037,12 @@ export function getNextOppositionTarget(today = todayIsoDate()): {
       {"id": "brugge-sp-kickoffs-1253103061", "title": {"en": "Defending kickoff 4", "it": "Calcio d'inizio subito 4"}, "comments": {"en": "Club Brugge set pieces · Vimeo Difensivi · 45:34", "it": "Palle inattive Club Brugge · Vimeo Difensivi · 45:34"}, "videoFile": "https://vimeo.com/1253103061/c1833df3c4", "section": "kickoffs", "tags": ["vimeo", "opposition", "set-piece"]},
       {"id": "brugge-sp-kickoffs-1253103103", "title": {"en": "Defending kickoff 5", "it": "Calcio d'inizio subito 5"}, "comments": {"en": "Club Brugge set pieces · Vimeo Difensivi · 48:00", "it": "Palle inattive Club Brugge · Vimeo Difensivi · 48:00"}, "videoFile": "https://vimeo.com/1253103103/80177f991a", "section": "kickoffs", "tags": ["vimeo", "opposition", "set-piece"]},
       {"id": "brugge-sp-kickoffs-1253103247", "title": {"en": "Defending kickoff 6", "it": "Calcio d'inizio subito 6"}, "comments": {"en": "Club Brugge set pieces · Vimeo Difensivi · 49:32", "it": "Palle inattive Club Brugge · Vimeo Difensivi · 49:32"}, "videoFile": "https://vimeo.com/1253103247/27acbb556f", "section": "kickoffs", "tags": ["vimeo", "opposition", "set-piece"]},
+      {"id": "brugge-sp-set-piece-1253105820", "title": {"en": "Penalty for", "it": "Rigore a favore"}, "comments": {"en": "Club Brugge set pieces · Vimeo Offensivi · 34:50", "it": "Palle inattive Club Brugge · Vimeo Offensivi · 34:50"}, "videoFile": "https://vimeo.com/1253105820/6e022e3bf4", "section": "set-piece", "tags": ["vimeo", "opposition", "set-piece"]},
+      {"id": "brugge-sp-set-piece-1253101388", "title": {"en": "Penalty against", "it": "Rigore contro"}, "comments": {"en": "Club Brugge set pieces · Vimeo Difensivi · 96:39", "it": "Palle inattive Club Brugge · Vimeo Difensivi · 96:39"}, "videoFile": "https://vimeo.com/1253101388/b9b04d28bd", "section": "set-piece", "tags": ["vimeo", "opposition", "set-piece"]},
+      {"id": "brugge-sp-defendingfreekicks-1253103736", "title": {"en": "Defending free kick · favorite", "it": "Punizione subita · preferita"}, "comments": {"en": "Club Brugge set pieces · Vimeo Difensivi · 50:01", "it": "Palle inattive Club Brugge · Vimeo Difensivi · 50:01"}, "videoFile": "https://vimeo.com/1253103736/5016bb4304", "section": "defending-free-kicks", "tags": ["vimeo", "opposition", "set-piece"]},
+      {"id": "brugge-sp-defendingfreekicks-1253103382", "title": {"en": "Defending free kick · favorite", "it": "Punizione subita · preferita"}, "comments": {"en": "Club Brugge set pieces · Vimeo Difensivi · 19:04", "it": "Palle inattive Club Brugge · Vimeo Difensivi · 19:04"}, "videoFile": "https://vimeo.com/1253103382/024d72910b", "section": "defending-free-kicks", "tags": ["vimeo", "opposition", "set-piece"]},
+      {"id": "brugge-sp-kickoffs-1253103143", "title": {"en": "Defending kickoff · favorite", "it": "Calcio d'inizio subito · preferito"}, "comments": {"en": "Club Brugge set pieces · Vimeo Difensivi · 48:00", "it": "Palle inattive Club Brugge · Vimeo Difensivi · 48:00"}, "videoFile": "https://vimeo.com/1253103143/93f111f47d", "section": "kickoffs", "tags": ["vimeo", "opposition", "set-piece"]},
+      {"id": "brugge-sp-defendingcorners-1253101935", "title": {"en": "Defending corner · favorite", "it": "Angolo subito · preferito"}, "comments": {"en": "Club Brugge set pieces · Vimeo Difensivi · 19:42", "it": "Palle inattive Club Brugge · Vimeo Difensivi · 19:42"}, "videoFile": "https://vimeo.com/1253101935/e86fd0e34c", "section": "defending-corners", "tags": ["vimeo", "opposition", "set-piece"]},
     ];
   }
 }
