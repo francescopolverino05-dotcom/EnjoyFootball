@@ -57,8 +57,9 @@ export interface LeagueStandings {
   name: { en: string; it: string };
   kind: 'league';
   matchday: number;
-  nextMatchday: number;
-  nextMatchdayDate: string;
+  /** Null when the phase is finished (no next matchday). */
+  nextMatchday: number | null;
+  nextMatchdayDate: string | null;
   rows: StandingRow[];
   matchdays: StandingMatchday[];
 }
