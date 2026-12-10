@@ -3721,11 +3721,22 @@ button {
   margin-bottom: 20px;
 }
 
+.player-profile-meta:has(+ .player-profile-notes) {
+  margin-bottom: 8px;
+}
+
 .player-profile-position {
   font-size: 14px;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
+  color: var(--text-gray);
+}
+
+.player-profile-notes {
+  margin: 0 0 20px;
+  font-size: 14px;
+  line-height: 1.45;
   color: var(--text-gray);
 }
 

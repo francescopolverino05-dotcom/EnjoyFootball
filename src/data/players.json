@@ -76,7 +76,11 @@
       "weightKg": 75.8,
       "bmi": 23.7,
       "squad": "Primavera",
-      "photoPath": "/players/candela-ivan-giovanni.png"
+      "photoPath": "/players/candela-ivan-giovanni.png",
+      "notes": {
+        "en": "Can also play CB or LWB.",
+        "it": "Può giocare anche CB o LWB."
+      }
     },
     {
       "slug": "capasso-antonio",
@@ -271,7 +275,11 @@
       "weightKg": 68.7,
       "bmi": 21,
       "squad": "Primavera",
-      "photoPath": "/players/melnyk-mykyta.png"
+      "photoPath": "/players/melnyk-mykyta.png",
+      "notes": {
+        "en": "Can also play LWB and CB.",
+        "it": "Può giocare anche LWB e CB."
+      }
     },
     {
       "slug": "merone-alessandro-emanuele",
@@ -453,7 +461,11 @@
       "weightKg": 75,
       "bmi": 23.9,
       "squad": "Primavera",
-      "photoPath": "/players/zappala-andrea.png"
+      "photoPath": "/players/zappala-andrea.png",
+      "notes": {
+        "en": "Can play anywhere in defence.",
+        "it": "Può giocare in ogni ruolo della difesa."
+      }
     }
   ]
 }
