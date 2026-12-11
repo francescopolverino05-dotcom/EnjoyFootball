@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-11_venerdi-1-palermo",
+  "slug": "2026-12-11_venerdi-1-palermo",
+  "date": "2026-12-11",
+  "title": {
+    "en": "Venerdì (-1 Palermo)",
+    "it": "Venerdì (-1 Palermo)"
+  },
+  "focus": {
+    "en": "Match practice: offensive phase, defence shadow play, set pieces vs Palermo",
+    "it": "Match practice: fase offensiva, defence shadow play, piazzati vs Palermo"
+  },
+  "sessionType": "match-practice",
+  "startTime": "09:00",
+  "endTime": "11:00",
+  "status": "published",
+  "notes": {
+    "en": "Videos hosted on Vimeo — run npm run sync-vimeo -- --training 2026-12-11_venerdi-1-palermo",
+    "it": "Video su Vimeo — esegui npm run sync-vimeo -- --training 2026-12-11_venerdi-1-palermo"
+  },
+  "video": {
+    "parts": [
+      {
+        "id": "vimeo-1254594494",
+        "title": {
+          "en": "partitella ( 1 Palermo)",
+          "it": "partitella ( 1 Palermo)"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1254594494/da9165a84d",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1254581470",
+        "title": {
+          "en": "Defence Shadow Play",
+          "it": "Defence Shadow Play"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1254581470/b44c03aab4",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1254581469",
+        "title": {
+          "en": "Offensive Phase",
+          "it": "Offensive Phase"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1254581469/e837e3a281",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      }
+    ],
+    "fullSession": "https://vimeo.com/1254581469/e837e3a281",
+    "notes": {
+      "en": "Session recordings on Vimeo (3 videos).",
+      "it": "Registrazioni sessione su Vimeo (3 video)."
+    }
+  },
+  "clips": [],
+  "analysisVideos": [],
+  "goalkeepers": {
+    "clips": [],
+    "analysisVideos": [],
+    "video": {
+      "parts": []
+    }
+  },
+  "trainingDesign": [],
+  "vimeo": {
+    "folderId": "31664713",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31664713",
+    "lastSyncedAt": "2026-12-11T15:48:11.618Z"
+  },
+  "setPieces": {
+    "parts": [
+      {
+        "id": "vimeo-1254594027",
+        "title": {
+          "en": "Piazzati Offensivi ( 1 Palermo)",
+          "it": "Piazzati Offensivi ( 1 Palermo)"
+        },
+        "videoFile": "https://vimeo.com/1254594027/33d916f565",
+        "tags": [
+          "vimeo",
+          "training",
+          "set-pieces"
+        ]
+      }
+    ]
+  }
+}
