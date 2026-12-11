@@ -116,8 +116,8 @@
     {
       "minute": 47,
       "label": {
-        "en": "Bellali on / Pierangelini off",
-        "it": "Bellali entra / Pierangelini esce"
+        "en": "Bellali on / Pierangolini off",
+        "it": "Bellali entra / Pierangolini esce"
       },
       "type": "substitution",
       "teamId": "perugia",
@@ -449,7 +449,7 @@
         },
         {
           "number": 11,
-          "name": "Ciani",
+          "name": "Chiani",
           "role": "RW",
           "top": "68%",
           "left": "18%",
@@ -465,7 +465,7 @@
         },
         {
           "number": 7,
-          "name": "Pierangelini",
+          "name": "Pierangolini",
           "role": "LW",
           "top": "68%",
           "left": "82%",
@@ -1169,7 +1169,7 @@
         "offMinute": null
       },
       {
-        "name": "Pierangelini",
+        "name": "Pierangolini",
         "teamId": "perugia",
         "number": 7,
         "starter": true,
@@ -1185,7 +1185,11 @@
         "offMinute": null,
         "goals": [
           55
-        ]
+        ],
+        "notes": {
+          "en": "Vice-captain",
+          "it": "Vice capitano"
+        }
       },
       {
         "name": "Vanni",
@@ -1207,7 +1211,7 @@
         "offMinute": 54
       },
       {
-        "name": "Ciani",
+        "name": "Chiani",
         "teamId": "perugia",
         "number": 11,
         "starter": true,
@@ -1264,7 +1268,7 @@
         ]
       },
       {
-        "name": "Ximenez",
+        "name": "Ximenez Fasanella",
         "teamId": "perugia",
         "number": 19,
         "starter": false
@@ -1282,7 +1286,11 @@
         "number": 21,
         "starter": false
       }
-    ]
+    ],
+    "notes": {
+      "en": "Perugia starting XI and bench from staff for Primavera 2 MD9, Napoli vs Perugia, Sat 21 Nov 2026. Formation 4-3-3. Peruzzi captain, Perugini vice-captain. RB listed as Giambarveri (canonical squad spelling; dictated Gianbarberi). LW Pierangolini and RW Chiani keep dictated spellings.",
+      "it": "Titolari e panchina Perugia dallo staff per Primavera 2 gior. 9, Napoli vs Perugia, sab 21 nov 2026. Modulo 4-3-3. Peruzzi capitano, Perugini vice. RB come Giambarveri (grafia canonica in rosa; dettato Gianbarberi). LW Pierangolini e RW Chiani con grafie dettate."
+    }
   },
   "vimeo": {
     "folderId": "31360211",

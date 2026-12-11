@@ -2154,9 +2154,35 @@ if (pisa) {
   ];
 }
 
-/** Perugia pack — Primavera 2 MD5–MD8 4-3-3 (Palermo, Frosinone, Benevento, Pescara). */
+/** Perugia pack — Primavera 2 MD5–MD9 4-3-3 (Palermo, Frosinone, Benevento, Pescara, Napoli). */
 const perugia = OPPONENTS.find((o) => o.id === 'perugia');
 if (perugia) {
+  /** Napoli MD9 XI — roles/numbers from staff (21 Nov 2026). RB keeps canonical Giambarveri; LW/RW use dictated Pierangolini / Chiani. */
+  const vsNapoli = perugia433({
+    gk: 'Strappini',
+    rb: 'Giambarveri',
+    rcb: 'Cesarini',
+    lcb: 'Peruzzi',
+    lb: 'Di Salvatore',
+    cdm: 'Malfatti',
+    lcm: 'Perugini',
+    rcm: 'Merico',
+    rw: 'Chiani',
+    st: 'Vanni',
+    lw: 'Pierangolini',
+  }, {
+    gk: 1,
+    rb: 2,
+    rcb: 6,
+    lcb: 5,
+    lb: 3,
+    cdm: 4,
+    lcm: 8,
+    rcm: 10,
+    rw: 11,
+    st: 9,
+    lw: 7,
+  });
   const vsPescara = perugia433({
     gk: 'Strappini',
     rb: 'Giambarveri',
@@ -2258,8 +2284,18 @@ if (perugia) {
     lw: 7,
   });
   perugia.formationSystem = '1-4-3-3';
-  perugia.starters = vsPescara;
+  perugia.starters = vsNapoli;
   perugia.scoutedFormations = [
+    {
+      id: 'perugia-vs-napoli',
+      label: { en: 'vs Napoli (MD9)', it: 'vs Napoli (gior. 9)' },
+      system: '4-3-3',
+      players: vsNapoli,
+      notes: {
+        en: "Primavera 2 MD9, 21 Nov 2026, away at Napoli (staff XI). 4-3-3: Strappini 1; Giambarveri 2, Cesarini 6, Peruzzi 5 (c), Di Salvatore 3; Malfatti 4; Chiani 11, Merico 10, Pierangolini 7; Vanni 9, Perugini 8 (vc). Bench: Piccini, Ragni, Bellali, Iachini, Bevanati, Olimpieri, Raffaelli, Ximenez Fasanella, Agnissan, Ciarapica.",
+        it: "Primavera 2 gior. 9, 21 nov 2026, trasferta a Napoli (XI staff). 4-3-3: Strappini 1; Giambarveri 2, Cesarini 6, Peruzzi 5 (c), Di Salvatore 3; Malfatti 4; Chiani 11, Merico 10, Pierangolini 7; Vanni 9, Perugini 8 (vc). Panchina: Piccini, Ragni, Bellali, Iachini, Bevanati, Olimpieri, Raffaelli, Ximenez Fasanella, Agnissan, Ciarapica.",
+      },
+    },
     {
       id: 'perugia-vs-pescara',
       label: { en: 'vs Pescara (3–2)', it: 'vs Pescara (3–2)' },
@@ -2304,34 +2340,35 @@ if (perugia) {
   perugia.squadDepth = {
     system: '1-4-3-3',
     note: {
-      en: 'Primavera 2 MD5–MD8 (Palermo, Frosinone, Benevento, Pescara) mapped onto 4-3-3 (1 GK, 2 RB, 6 RCB, 5 LCB, 3 LB, 4 CDM, 8 LCM, 10 RCM, 11 RW, 9 ST, 7 LW).',
-      it: 'Primavera 2 gior. 5–8 (Palermo, Frosinone, Benevento, Pescara) mappate sul 4-3-3 (1 GK, 2 RB, 6 RCB, 5 LCB, 3 LB, 4 CDM, 8 LCM, 10 RCM, 11 RW, 9 ST, 7 LW).',
+      en: 'Primavera 2 MD5–MD9 (Palermo, Frosinone, Benevento, Pescara, Napoli) mapped onto 4-3-3 (1 GK, 2 RB, 6 RCB, 5 LCB, 3 LB, 4 CDM, 8 LCM, 10 RCM, 11 RW, 9 ST, 7 LW). MD9 roles from staff XI (Peruzzi LCB/c, Cesarini RCB, Perugini LCM/vc, Merico RCM, Pierangolini LW, Chiani RW, Vanni ST).',
+      it: 'Primavera 2 gior. 5–9 (Palermo, Frosinone, Benevento, Pescara, Napoli) mappate sul 4-3-3 (1 GK, 2 RB, 6 RCB, 5 LCB, 3 LB, 4 CDM, 8 LCM, 10 RCM, 11 RW, 9 ST, 7 LW). Ruoli gior. 9 da XI staff (Peruzzi LCB/c, Cesarini RCB, Perugini LCM/vc, Merico RCM, Pierangolini LW, Chiani RW, Vanni ST).',
     },
     slots: [
-      { role: 'GK', top: '10%', left: '50%', players: [{ name: 'Strappini', starts: 3 }, { name: 'Piccini', starts: 1 }] },
-      { role: 'RB', top: '28%', left: '14%', players: [{ name: 'Giambarveri', starts: 2 }, { name: 'Bisonni', starts: 2 }] },
-      { role: 'RCB', top: '28%', left: '38%', shirt: 6, players: [{ name: 'Cesarini', starts: 4 }] },
-      { role: 'LCB', top: '28%', left: '62%', shirt: 5, players: [{ name: 'Peruzzi', starts: 4 }] },
-      { role: 'LB', top: '28%', left: '86%', players: [{ name: 'Di Salvatore', starts: 3 }, { name: 'Ragni', starts: 1 }] },
-      { role: 'CDM', top: '46%', left: '50%', players: [{ name: 'Malfatti', starts: 4 }] },
-      { role: 'RCM', top: '58%', left: '32%', players: [{ name: 'Vanni', starts: 2 }, { name: 'Bellali', starts: 1 }, { name: 'Dottori', starts: 1 }] },
-      { role: 'LCM', top: '58%', left: '68%', players: [{ name: 'Perugini', starts: 4 }] },
-      { role: 'RW', top: '74%', left: '16%', players: [{ name: 'Ciani', starts: 3 }, { name: 'Olimpieri', starts: 1 }] },
-      { role: 'LW', top: '74%', left: '84%', players: [{ name: 'Merico', starts: 3 }, { name: 'Raffaelli', starts: 1 }] },
-      { role: 'ST', top: '84%', left: '50%', players: [{ name: 'Agnissan', starts: 2 }, { name: 'Iachini', starts: 2 }] },
+      { role: 'GK', top: '10%', left: '50%', players: [{ name: 'Strappini', starts: 4 }, { name: 'Piccini', starts: 1 }] },
+      { role: 'RB', top: '28%', left: '14%', players: [{ name: 'Giambarveri', starts: 3 }, { name: 'Bisonni', starts: 2 }] },
+      { role: 'RCB', top: '28%', left: '38%', shirt: 6, players: [{ name: 'Cesarini', starts: 5 }] },
+      { role: 'LCB', top: '28%', left: '62%', shirt: 5, players: [{ name: 'Peruzzi', starts: 5 }] },
+      { role: 'LB', top: '28%', left: '86%', players: [{ name: 'Di Salvatore', starts: 4 }, { name: 'Ragni', starts: 1 }] },
+      { role: 'CDM', top: '46%', left: '50%', players: [{ name: 'Malfatti', starts: 5 }] },
+      { role: 'RCM', top: '58%', left: '32%', players: [{ name: 'Vanni', starts: 2 }, { name: 'Merico', starts: 1 }, { name: 'Bellali', starts: 1 }, { name: 'Dottori', starts: 1 }] },
+      { role: 'LCM', top: '58%', left: '68%', players: [{ name: 'Perugini', starts: 5 }] },
+      { role: 'RW', top: '74%', left: '16%', players: [{ name: 'Ciani', starts: 3 }, { name: 'Chiani', starts: 1 }, { name: 'Olimpieri', starts: 1 }] },
+      { role: 'LW', top: '74%', left: '84%', players: [{ name: 'Merico', starts: 3 }, { name: 'Pierangolini', starts: 1 }, { name: 'Raffaelli', starts: 1 }] },
+      { role: 'ST', top: '84%', left: '50%', players: [{ name: 'Agnissan', starts: 2 }, { name: 'Iachini', starts: 2 }, { name: 'Vanni', starts: 1 }] },
     ],
   };
-  /** Most sub appearances across last-4 XIs (Pescara, Benevento, Frosinone, Palermo). */
+  /** Bench named for Napoli MD9 (staff / team sheet). */
   perugia.substitutes = [
-    { name: 'Raffaelli' },
-    { name: 'Agnissan' },
-    { name: 'Bellali' },
-    { name: 'Di Salvatore' },
-    { name: 'Vanni' },
-    { name: 'Ximenez' },
-    { name: 'Giambarveri' },
-    { name: 'Calvà' },
-    { name: 'Pierangelini' },
+    { number: 12, name: 'Piccini', position: 'GK', isGk: true },
+    { number: 13, name: 'Ragni', position: 'LB' },
+    { name: 'Bellali', position: 'RCM' },
+    { number: 16, name: 'Iachini', position: 'ST' },
+    { name: 'Bevanati', position: 'LB' },
+    { number: 14, name: 'Olimpieri', position: 'RW' },
+    { number: 19, name: 'Raffaelli', position: 'LW' },
+    { number: 18, name: 'Ximenez Fasanella', position: 'LCM' },
+    { name: 'Agnissan', position: 'ST' },
+    { number: 23, name: 'Ciarapica' },
   ];
   perugia.squad = [
     { number: 1, name: 'Sebastian Strappini', position: 'GK', isGk: true, birthYear: 2008, preferredFoot: 'Destro', dateOfBirth: '2008-04-21' },
