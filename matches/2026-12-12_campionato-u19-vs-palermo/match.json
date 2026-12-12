@@ -36,13 +36,49 @@
     "colorClass": "opponent",
     "logo": "logos/palermo.png"
   },
-  "score": null,
-  "goals": [],
+  "score": {
+    "home": 4,
+    "away": 0
+  },
+  "goals": [
+    {
+      "minute": 41,
+      "scorer": "Pereyra Álvarez",
+      "teamId": "u19"
+    },
+    {
+      "minute": 59,
+      "scorer": "Pereyra Álvarez",
+      "teamId": "u19"
+    },
+    {
+      "minute": 66,
+      "scorer": "Chiummariello",
+      "teamId": "u19"
+    },
+    {
+      "minute": 91,
+      "scorer": "Anic",
+      "teamId": "u19"
+    }
+  ],
   "timeline": [],
   "formations": [],
   "dynamics": [],
   "teamStats": [],
   "goalkeepers": [],
   "clips": [],
-  "analysisVideos": []
+  "analysisVideos": [],
+  "vimeo": {
+    "folderId": "31674596",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31674596",
+    "lastSyncedAt": "2026-12-12T19:15:34.505Z"
+  },
+  "video": {
+    "fullMatch": "https://vimeo.com/1254833658/c61b155c96",
+    "notes": {
+      "en": "Full match hosted on Vimeo.",
+      "it": "Partita intera su Vimeo."
+    }
+  }
 }
