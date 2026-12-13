@@ -1729,6 +1729,184 @@ if (palermo) {
   ];
 }
 
+/**
+ * Latina U19 — Primavera 2 girone B, next league opponent (Latina v Napoli, 19 Dec 2026).
+ * 1-5-3-2 read by shirt number from the last four distinte (MD9 Monopoli 21/11, MD10 Palermo 28/11, MD11 Pisa 5/12, MD12 Pescara 12/12 — newest).
+ * Latina numbering (Francesco): 1 GK, 2 LWB, 3 RCB, 4 CDM, 5 LCB, 6 CCB, 7 RWB, 8 LCM, 9 LST, 10 RCM, 11 RST.
+ * Latina-only pitch numbers (PRIMAVERA2_TEAM_POSITION_SHIRT.latina); the default P2 map and every other opponent are unchanged.
+ * Depth = the four distinte, starters only; sub appearances are in mostSubAppearances.
+ */
+const latina = OPPONENTS.find((o) => o.id === 'latina');
+if (latina) {
+  latina.formationSystem = '1-5-3-2';
+  const latina532 = (p: Record<'GK' | 'LWB' | 'RCB' | 'CDM' | 'LCB' | 'CCB' | 'RWB' | 'LCM' | 'LST' | 'RCM' | 'RST', string>): PitchPlayer[] => {
+    const teamId = 'latina';
+    return [
+      { number: 1, name: p.GK, role: 'GK', teamId, isGk: true, top: '10%', left: '50%' },
+      { number: 7, name: p.RWB, role: 'RWB', teamId, top: '34%', left: '10%' },
+      { number: 3, name: p.RCB, role: 'RCB', teamId, top: '24%', left: '30%' },
+      { number: 6, name: p.CCB, role: 'CCB', teamId, top: '22%', left: '50%' },
+      { number: 5, name: p.LCB, role: 'LCB', teamId, top: '24%', left: '70%' },
+      { number: 2, name: p.LWB, role: 'LWB', teamId, top: '34%', left: '90%' },
+      { number: 10, name: p.RCM, role: 'RCM', teamId, top: '56%', left: '30%' },
+      { number: 4, name: p.CDM, role: 'CDM', teamId, top: '44%', left: '50%' },
+      { number: 8, name: p.LCM, role: 'LCM', teamId, top: '56%', left: '70%' },
+      { number: 11, name: p.RST, role: 'RST', teamId, top: '78%', left: '40%' },
+      { number: 9, name: p.LST, role: 'LST', teamId, top: '78%', left: '60%' },
+    ];
+  };
+  // Usual / most likely XI (most starts per slot over the four distinte; ties go to the most recent start).
+  latina.starters = latina532({ GK: "Sbaccanti", LWB: "Marroni", RCB: "Bacilieri", CDM: "De Fraia", LCB: "Papa", CCB: "Chittaro", RWB: "Palomba", LCM: "Saurini", LST: "Traunini", RCM: "Troiano", RST: "Lo Bianco" });
+  latina.scoutedFormations = [
+    {
+      id: 'latina-pescara',
+      label: { en: "vs Pescara (2–0)", it: "vs Pescara (2–0)" },
+      system: '5-3-2',
+      players: latina532({ GK: "Sbaccanti", LWB: "Cacciotti", RCB: "Pantalone", CDM: "Ienco", LCB: "Grilanc", CCB: "Chittaro", RWB: "Lissoni", LCM: "Saurini", LST: "Traunini", RCM: "Callarà", RST: "Troiano" }),
+      notes: {
+        en: "Primavera 2 MD12, 12 Dec 2026, away, Pescara 0–2 Latina, 14:30 at Stadio Comunale L. Petruzzi, Città Sant'Angelo (official distinta). Coach Andrea Esposito. Goals: Lo Bianco 39′ and 48′ (2nd half, minute within the half as printed; scorer's name from Gazzetta Regionale). Yellow cards: Grilanc 11′ 2nd half, Ciaffei 37′ 2nd half. Corners: Pescara 7, Latina 4. Latina suspended: De Fraia, Palomba, Bacilieri, Marroni. 5-3-2 (Latina numbering): Sbaccanti 1; Cacciotti 2, Pantalone 3, Grilanc 5, Chittaro 6, Lissoni 7; Ienco 4, Saurini 8 (C), Callarà 10; Traunini 9 (VC), Troiano 11. Subs (2nd half): Lo Bianco for Callarà 15′, Ciaffei for Cacciotti 21′, Modugno for Ienco 32′, Baldacci for Traunini 32′.",
+        it: "Primavera 2 gior. 12, 12 dic 2026, trasferta, Pescara 0–2 Latina, ore 14:30 allo Stadio Comunale L. Petruzzi di Città Sant'Angelo (distinta ufficiale). Allenatore Andrea Esposito. Gol: Lo Bianco 39′ e 48′ (secondo tempo, minuto del tempo come da distinta; nome del marcatore da Gazzetta Regionale). Ammoniti: Grilanc 11′ st, Ciaffei 37′ st. Calci d'angolo: Pescara 7, Latina 4. Squalificati Latina: De Fraia, Palomba, Bacilieri, Marroni. 5-3-2 (numerazione Latina): Sbaccanti 1; Cacciotti 2, Pantalone 3, Grilanc 5, Chittaro 6, Lissoni 7; Ienco 4, Saurini 8 (C), Callarà 10; Traunini 9 (VC), Troiano 11. Sub (secondo tempo): Lo Bianco per Callarà 15′, Ciaffei per Cacciotti 21′, Modugno per Ienco 32′, Baldacci per Traunini 32′.",
+      },
+    },
+    {
+      id: 'latina-pisa',
+      label: { en: "vs Pisa (0–0)", it: "vs Pisa (0–0)" },
+      system: '5-3-2',
+      players: latina532({ GK: "Sbaccanti", LWB: "Marroni", RCB: "Bacilieri", CDM: "De Fraia", LCB: "Chittaro", CCB: "Pantalone", RWB: "Palomba", LCM: "Saurini", LST: "Modugno", RCM: "Troiano", RST: "Lo Bianco" }),
+      notes: {
+        en: "Primavera 2 MD11, 5 Dec 2026, home, Latina 0–0 Pisa (distinta; red card from Transfermarkt). Coach Esposito. De Fraia (C) sent off 90′. 5-3-2 (Latina numbering): Sbaccanti 1; Marroni 2, Bacilieri 3 (VC), Chittaro 5, Pantalone 6, Palomba 7; De Fraia 4, Saurini 8, Troiano 10; Modugno 9, Lo Bianco 11. Subs: Traunini for Modugno 49′, Baldacci for Saurini 63′, Lissoni for Traunini 87′, Saccheri for Marroni 87′.",
+        it: "Primavera 2 gior. 11, 5 dic 2026, casa, Latina 0–0 Pisa (distinta; espulsione da Transfermarkt). Allenatore Esposito. De Fraia (C) espulso al 90′. 5-3-2 (numerazione Latina): Sbaccanti 1; Marroni 2, Bacilieri 3 (VC), Chittaro 5, Pantalone 6, Palomba 7; De Fraia 4, Saurini 8, Troiano 10; Modugno 9, Lo Bianco 11. Sub: Traunini per Modugno 49′, Baldacci per Saurini 63′, Lissoni per Traunini 87′, Saccheri per Marroni 87′.",
+      },
+    },
+    {
+      id: 'latina-palermo',
+      label: { en: "vs Palermo (0–1)", it: "vs Palermo (0–1)" },
+      system: '5-3-2',
+      players: latina532({ GK: "Sbaccanti", LWB: "Marroni", RCB: "Bacilieri", CDM: "De Fraia", LCB: "Papa", CCB: "Grilanc", RWB: "Baldacci", LCM: "Mutarelli", LST: "Traunini", RCM: "Modugno", RST: "Lo Bianco" }),
+      notes: {
+        en: "Primavera 2 MD10, 28 Nov 2026, away, Palermo 1–0 Latina (distinta). Coach Esposito. Goal: Anghileri 14′ (Palermo, Transfermarkt). 5-3-2 (Latina numbering): Sbaccanti 1; Marroni 2, Bacilieri 3 (VC), Papa 5, Grilanc 6, Baldacci 7; De Fraia 4 (C), Mutarelli 8, Modugno 10; Traunini 9, Lo Bianco 11. Subs (minute within the half as printed): Pantalone for Papa 23′ 1st half, Palomba for Mutarelli half-time, Rossi for Modugno 25′ 2nd half, Troiano for De Fraia 35′ 2nd half, De Caro for Lo Bianco 35′ 2nd half.",
+        it: "Primavera 2 gior. 10, 28 nov 2026, trasferta, Palermo 1–0 Latina (distinta). Allenatore Esposito. Gol: Anghileri 14′ (Palermo, Transfermarkt). 5-3-2 (numerazione Latina): Sbaccanti 1; Marroni 2, Bacilieri 3 (VC), Papa 5, Grilanc 6, Baldacci 7; De Fraia 4 (C), Mutarelli 8, Modugno 10; Traunini 9, Lo Bianco 11. Sub (minuto del tempo come da distinta): Pantalone per Papa 23′ pt, Palomba per Mutarelli intervallo, Rossi per Modugno 25′ st, Troiano per De Fraia 35′ st, De Caro per Lo Bianco 35′ st.",
+      },
+    },
+    {
+      id: 'latina-monopoli',
+      label: { en: "vs Monopoli (1–2)", it: "vs Monopoli (1–2)" },
+      system: '5-3-2',
+      players: latina532({ GK: "Sbaccanti", LWB: "Marroni", RCB: "Bacilieri", CDM: "De Fraia", LCB: "Papa", CCB: "Chittaro", RWB: "Palomba", LCM: "Mutarelli", LST: "Traunini", RCM: "Troiano", RST: "Lo Bianco" }),
+      notes: {
+        en: "Primavera 2 MD9, 21 Nov 2026, home, Latina 1–2 Monopoli (distinta; score and goals Mondo Primavera + Transfermarkt). The sheet lists Francesco Pacini as coach. Goal for Latina: Troiano 65′. 5-3-2 (Latina numbering): Sbaccanti 1; Marroni 2, Bacilieri 3 (VC), Papa 5, Chittaro 6, Palomba 7; De Fraia 4 (C), Mutarelli 8, Troiano 10; Traunini 9, Lo Bianco 11. Subs: no substitution details on the distinta; Transfermarkt lists Grilanc, Modugno, Baldacci, Callarà and Saccheri as coming on (pairings and minutes not reported).",
+        it: "Primavera 2 gior. 9, 21 nov 2026, casa, Latina 1–2 Monopoli (distinta; risultato e gol da Mondo Primavera + Transfermarkt). La distinta riporta Francesco Pacini come allenatore. Gol del Latina: Troiano 65′. 5-3-2 (numerazione Latina): Sbaccanti 1; Marroni 2, Bacilieri 3 (VC), Papa 5, Chittaro 6, Palomba 7; De Fraia 4 (C), Mutarelli 8, Troiano 10; Traunini 9, Lo Bianco 11. Sub: nessun dettaglio dei cambi sulla distinta; Transfermarkt riporta come subentrati Grilanc, Modugno, Baldacci, Callarà e Saccheri (abbinamenti e minuti non indicati).",
+      },
+    },
+    {
+      id: 'latina-benevento',
+      label: { en: "vs Benevento (0–1)", it: "vs Benevento (0–1)" },
+      system: '5-3-2',
+      players: latina532({ GK: "Sbaccanti", LWB: "Marroni", RCB: "Bacilieri", CDM: "De Fraia", LCB: "Papa", CCB: "Chittaro", RWB: "Palomba", LCM: "Mutarelli", LST: "Traunini", RCM: "Troiano", RST: "Modugno" }),
+      notes: {
+        en: "Primavera 2 MD8, 7 Nov 2026, home, Latina 0–1 Benevento (distinta). Coach Esposito. 5-3-2 (Latina numbering): Sbaccanti 1; Marroni 2, Bacilieri 3, Papa 5, Chittaro 6, Palomba 7; De Fraia 4, Mutarelli 8, Troiano 10; Traunini 9, Modugno 11. Subs: no substitution details on the distinta; Transfermarkt lists Giora, Lo Bianco, Baldacci, Saccheri and Lissoni as coming on (pairings and minutes not reported).",
+        it: "Primavera 2 gior. 8, 7 nov 2026, casa, Latina 0–1 Benevento (distinta). Allenatore Esposito. 5-3-2 (numerazione Latina): Sbaccanti 1; Marroni 2, Bacilieri 3, Papa 5, Chittaro 6, Palomba 7; De Fraia 4, Mutarelli 8, Troiano 10; Traunini 9, Modugno 11. Sub: nessun dettaglio dei cambi sulla distinta; Transfermarkt riporta come subentrati Giora, Lo Bianco, Baldacci, Saccheri e Lissoni (abbinamenti e minuti non indicati).",
+      },
+    },
+  ];
+  latina.squadDepth = {
+    system: '1-5-3-2',
+    note: {
+      en: 'Last 4 matches (Monopoli 21/11, Palermo 28/11, Pisa 5/12, Pescara 12/12) from the distinte, read onto a 5-3-2 by shirt number with Latina numbering (2 LWB, 3 RCB, 5 LCB, 6 CCB, 7 RWB, 4 CDM, 8 LCM, 10 RCM, 9 LST, 11 RST). Order = most starts in that slot (ties: most recent start first).',
+      it: 'Ultime 4 partite (Monopoli 21/11, Palermo 28/11, Pisa 5/12, Pescara 12/12) dalle distinte, lette su un 5-3-2 per numero di maglia con la numerazione del Latina (2 esterno sinistro, 3 difensore centrale destro, 5 difensore centrale sinistro, 6 difensore centrale, 7 esterno destro, 4 mediano, 8 mezzala sinistra, 10 mezzala destra, 9 attaccante sinistro, 11 attaccante destro). Ordine = più presenze da titolare nello slot (a pari merito: prima l\'ultima presenza).',
+    },
+    slots: [
+      { role: 'GK', top: '10%', left: '50%', shirt: 1, players: [{ name: "Sbaccanti", starts: 4 }] },
+      { role: 'RWB', top: '34%', left: '10%', shirt: 7, players: [{ name: "Palomba", starts: 2 }, { name: "Lissoni", starts: 1 }, { name: "Baldacci", starts: 1 }] },
+      { role: 'RCB', top: '24%', left: '30%', shirt: 3, players: [{ name: "Bacilieri", starts: 3 }, { name: "Pantalone", starts: 1 }] },
+      { role: 'CCB', top: '22%', left: '50%', shirt: 6, players: [{ name: "Chittaro", starts: 2 }, { name: "Pantalone", starts: 1 }, { name: "Grilanc", starts: 1 }] },
+      { role: 'LCB', top: '24%', left: '70%', shirt: 5, players: [{ name: "Papa", starts: 2 }, { name: "Grilanc", starts: 1 }, { name: "Chittaro", starts: 1 }] },
+      { role: 'LWB', top: '34%', left: '90%', shirt: 2, players: [{ name: "Marroni", starts: 3 }, { name: "Cacciotti", starts: 1 }] },
+      { role: 'RCM', top: '56%', left: '30%', shirt: 10, players: [{ name: "Troiano", starts: 2 }, { name: "Callarà", starts: 1 }, { name: "Modugno", starts: 1 }] },
+      { role: 'CDM', top: '44%', left: '50%', shirt: 4, players: [{ name: "De Fraia", starts: 3 }, { name: "Ienco", starts: 1 }] },
+      { role: 'LCM', top: '56%', left: '70%', shirt: 8, players: [{ name: "Saurini", starts: 2 }, { name: "Mutarelli", starts: 2 }] },
+      { role: 'RST', top: '78%', left: '40%', shirt: 11, players: [{ name: "Lo Bianco", starts: 3 }, { name: "Troiano", starts: 1 }] },
+      { role: 'LST', top: '78%', left: '60%', shirt: 9, players: [{ name: "Traunini", starts: 3 }, { name: "Modugno", starts: 1 }] },
+    ],
+  };
+  /** Came-on appearances over the four games (who came on: distinte MD10/MD11/MD12 + Transfermarkt MD9). Role = the position the player came on in where a distinta shows it (MD10, MD11, MD12; most recent one if several); for players who only came on in MD9 (no sub pairings on the sheet provided) it is their usual squad position. */
+  latina.mostSubAppearances = [
+    { name: "Baldacci", count: 3, role: 'LST' },
+    { name: "Modugno", count: 2, role: 'CDM' },
+    { name: "Saccheri", count: 2, role: 'LWB' },
+    { name: "Callarà", count: 1, role: 'RW' },
+    { name: "Ciaffei", count: 1, role: 'LWB' },
+    { name: "De Caro", count: 1, role: 'RST' },
+    { name: "Grilanc", count: 1, role: 'CCB' },
+    { name: "Lissoni", count: 1, role: 'LST' },
+    { name: "Lo Bianco", count: 1, role: 'RCM' },
+    { name: "Palomba", count: 1, role: 'LCM' },
+    { name: "Pantalone", count: 1, role: 'LCB' },
+    { name: "Rossi", count: 1, role: 'RCM' },
+    { name: "Traunini", count: 1, role: 'LST' },
+    { name: "Troiano", count: 1, role: 'CDM' },
+  ];
+  latina.substitutes = [
+    { name: "Simone Baldacci" },
+    { name: "Emanuele Modugno" },
+    { name: "Alessandro Saccheri" },
+    { name: "Nicholas Callarà" },
+    { name: "Nicolò Ciaffei", position: 'LWB' },
+    { name: "Lorenzo De Caro", position: 'RST' },
+    { name: "Gioele Grilanc" },
+    { name: "Mattia Lissoni" },
+    { name: "Andrea Lo Bianco" },
+    { name: "Mattia Palomba", position: 'LCM' },
+    { name: "Lorenzo Sabatino Pantalone", position: 'LCB' },
+    { name: "Matteo Rossi", position: 'RCM' },
+    { name: "Diego Traunini", position: 'LST' },
+    { name: "Federico Troiano", position: 'CDM' },
+  ];
+  /** Squad from the distinte and Transfermarkt (full names as printed there; birth dates from Transfermarkt, left out where TM shows only 01/01). Height/foot only where a source lists them (Transfermarkt; Tuttosport for Sbaccanti's foot). No shirt numbers. */
+  latina.squad = [
+    { name: "Christian Sbaccanti", position: "GK", isGk: true, birthYear: 2008, dateOfBirth: "2008-05-14", preferredFoot: "Sinistro" },
+    { name: "Federico Giora", position: "GK", isGk: true, birthYear: 2008, dateOfBirth: "2008-09-11", preferredFoot: "Destro" },
+    { name: "Andrea Orecchioni", position: "GK", isGk: true, birthYear: 2008, dateOfBirth: "2008-02-24", heightCm: 190, preferredFoot: "Destro" },
+    { name: "Luigi Capasso", position: "GK", isGk: true, birthYear: 2010, dateOfBirth: "2010-05-11" },
+    { name: "Nicolò Marroni", position: "LWB / CB", birthYear: 2009, dateOfBirth: "2009-10-01" },
+    { name: "Giacomo Bacilieri", position: "RCB", birthYear: 2008, dateOfBirth: "2008-02-27", heightCm: 193, preferredFoot: "Destro" },
+    { name: "Manuel Papa", position: "LCB", birthYear: 2009, dateOfBirth: "2009-02-18" },
+    { name: "Daniele Chittaro", position: "CCB", birthYear: 2008, dateOfBirth: "2008-01-02", heightCm: 182, preferredFoot: "Sinistro" },
+    { name: "Gioele Grilanc", position: "CCB", birthYear: 2009, dateOfBirth: "2009-03-01" },
+    { name: "Lorenzo Sabatino Pantalone", position: "CCB", birthYear: 2009, dateOfBirth: "2009-07-28" },
+    { name: "Alessandro Saccheri", position: "LWB", birthYear: 2008, dateOfBirth: "2008-02-06" },
+    { name: "Davide De Marchi", position: "CB", birthYear: 2007, dateOfBirth: "2007-04-24", heightCm: 190 },
+    { name: "Gabriele Lupi", position: "CB", birthYear: 2007, dateOfBirth: "2007-12-20" },
+    { name: "Leonardo Cacciotti", position: "LB", birthYear: 2009, preferredFoot: "Sinistro" },
+    { name: "Nicolò Ciaffei", birthYear: 2009, dateOfBirth: "2009-04-22" },
+    { name: "Mattia Palomba", position: "RWB", birthYear: 2009 },
+    { name: "Simone Baldacci", position: "RWB / LCM", birthYear: 2009, dateOfBirth: "2009-07-09" },
+    { name: "Davide De Fraia", position: "CDM", birthYear: 2008, dateOfBirth: "2008-01-30", preferredFoot: "Destro" },
+    { name: "Matteo Mutarelli", position: "LCM", birthYear: 2008, dateOfBirth: "2008-07-05" },
+    { name: "Pierluigi Saurini", position: "LCM", birthYear: 2007, dateOfBirth: "2007-02-10", heightCm: 190, preferredFoot: "Destro" },
+    { name: "Federico Troiano", position: "RCM", birthYear: 2008, dateOfBirth: "2008-07-24" },
+    { name: "Diego Catasus", position: "CM", birthYear: 2005, dateOfBirth: "2005-04-03", heightCm: 172, preferredFoot: "Destro" },
+    { name: "Vincenzo De Bernardo", birthYear: 2009, dateOfBirth: "2009-12-04" },
+    { name: "Davide Perandini", birthYear: 2010, dateOfBirth: "2010-08-26" },
+    { name: "Gabriele Ienco", position: "CAM", birthYear: 2008, dateOfBirth: "2008-04-23" },
+    { name: "Nicholas Callarà", position: "RW", birthYear: 2008, dateOfBirth: "2008-10-25", preferredFoot: "Sinistro" },
+    { name: "Diego Traunini", position: "LST", birthYear: 2008 },
+    { name: "Emanuele Modugno", position: "CF", birthYear: 2008, dateOfBirth: "2008-01-19", preferredFoot: "Destro" },
+    { name: "Andrea Lo Bianco", position: "RST", birthYear: 2008, dateOfBirth: "2008-07-20" },
+    { name: "Mattia Lissoni", position: "LST", birthYear: 2009, dateOfBirth: "2009-02-25", heightCm: 180, preferredFoot: "Destro" },
+    { name: "Lorenzo De Caro", position: "CF", birthYear: 2007, dateOfBirth: "2007-01-28" },
+    { name: "Matteo Rossi", position: "ST", birthYear: 2009 },
+    { name: "Girolamo Ionta", position: "ST", birthYear: 2009, dateOfBirth: "2009-05-19" },
+    { name: "Andrea Vermicelli", position: "ST", birthYear: 2009, dateOfBirth: "2009-06-09" },
+    { name: "Nicolò Cucchi", position: "ST", birthYear: 2009, dateOfBirth: "2009-03-22" },
+    { name: "Christian Iazzetta", position: "ST", birthYear: 2009, dateOfBirth: "2009-09-03" },
+    // On the Pescara–Latina distinta (12/12) only: surname and birth year as printed; first name from Tuttocampo player pages; no date of birth, position, height or foot.
+    { name: "Fabio Dorelfi", birthYear: 2009 },
+    { name: "Alex Belli", birthYear: 2010 },
+    { name: "Flavio Meo", birthYear: 2010 },
+  ];
+}
+
 /** Ascoli scouted XI — 4-3-3 with holding mid (sheet 15 Sep 2026). */
 const ascoli = OPPONENTS.find((o) => o.id === 'ascoli');
 if (ascoli) {

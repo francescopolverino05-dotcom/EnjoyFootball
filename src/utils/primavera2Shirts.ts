@@ -23,6 +23,7 @@ const POSITION_CODE = new Set([
   ...Object.keys(PRIMAVERA2_POSITION_SHIRT),
   'CAM',
   'CB',
+  'CCB',
   'CM',
   'RWB',
   'LWB',
@@ -88,6 +89,7 @@ export function isPrimavera24312System(system?: string | null): boolean {
  * Per-opponent overrides of the default P2 4-3-3 map (team id → map).
  * Pescara (confirmed by Francesco): CDM 8, RCM 4, RW 7, LW 10, LCM 11; everything else as default.
  * Palermo (confirmed by Francesco, 7 Dec 2026): RCM 7, LCM 8, LW 10, RW 11; everything else as default.
+ * Latina (1-5-3-2, per Francesco): 1 GK, 2 LWB, 3 RCB, 4 CDM, 5 LCB, 6 CCB, 7 RWB, 8 LCM, 9 LST, 10 RCM, 11 RST (own map, not the 4-3-3 default).
  */
 export const PRIMAVERA2_TEAM_POSITION_SHIRT: Record<string, Record<string, number>> = {
   pescara: {
@@ -104,6 +106,19 @@ export const PRIMAVERA2_TEAM_POSITION_SHIRT: Record<string, Record<string, numbe
     LCM: 8,
     LW: 10,
     RW: 11,
+  },
+  latina: {
+    GK: 1,
+    LWB: 2,
+    RCB: 3,
+    CDM: 4,
+    LCB: 5,
+    CCB: 6,
+    RWB: 7,
+    LCM: 8,
+    LST: 9,
+    RCM: 10,
+    RST: 11,
   },
 };
 

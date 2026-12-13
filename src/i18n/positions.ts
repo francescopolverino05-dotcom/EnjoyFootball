@@ -4,6 +4,7 @@ import type { Locale } from './translations';
 const POSITION_CANONICAL: Record<string, string> = {
   RCB: 'CB',
   LCB: 'CB',
+  CCB: 'CB',
   RCM: 'CM',
   LCM: 'CM',
   RST: 'ST',
@@ -150,6 +151,7 @@ const PDF_CODE_ALIASES: Record<string, string> = {
   DCS: 'CB',
   LCB: 'CB',
   RCB: 'CB',
+  CCB: 'CB',
   TD: 'RB',
   TS: 'LB',
   EDD: 'RWB',
