@@ -1,5 +1,6 @@
 import { Link, useSearchParams } from 'react-router-dom';
 import ReportHeader from '../components/ReportHeader';
+import SicsTeamRankings from '../components/SicsTeamRankings';
 import { MATCH_COMPETITION_TAB_KEYS } from '../data/matchCompetitions';
 import {
   getStatsRankings,
@@ -15,7 +16,11 @@ import {
 import { useLanguage } from '../i18n/LanguageContext';
 import type { UiKey } from '../i18n/translations';
 
-const CATEGORY_TAB_KEYS: Record<LeaderboardCategory, UiKey> = {
+/** Primavera 2 only: SICS Atlas Girone B team rankings tab (default for Primavera 2). */
+type StatsTab = LeaderboardCategory | 'sics';
+
+const CATEGORY_TAB_KEYS: Record<StatsTab, UiKey> = {
+  sics: 'statsTabSicsAtlas',
   general: 'statsTabGeneral',
   attacking: 'statsTabAttacking',
   defensive: 'statsTabDefensive',
@@ -23,9 +28,17 @@ const CATEGORY_TAB_KEYS: Record<LeaderboardCategory, UiKey> = {
   setPieces: 'statsTabSetPieces',
 };
 
-function categoryFromSearch(value: string | null): LeaderboardCategory {
-  if (value && (LEADERBOARD_CATEGORIES as string[]).includes(value)) return value as LeaderboardCategory;
-  return 'general';
+function tabsFor(competitionId: StatsCompetitionId): StatsTab[] {
+  return competitionId === 'primavera2' ? ['sics', ...LEADERBOARD_CATEGORIES] : LEADERBOARD_CATEGORIES;
+}
+
+function defaultTab(competitionId: StatsCompetitionId): StatsTab {
+  return competitionId === 'primavera2' ? 'sics' : 'general';
+}
+
+function categoryFromSearch(value: string | null, competitionId: StatsCompetitionId): StatsTab {
+  if (value && (tabsFor(competitionId) as string[]).includes(value)) return value as StatsTab;
+  return defaultTab(competitionId);
 }
 
 function competitionFromSearch(value: string | null): StatsCompetitionId {
@@ -38,20 +51,21 @@ export default function StatsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const dataset = getStatsRankings();
   const competitionId = competitionFromSearch(searchParams.get('c'));
-  const categoryId = categoryFromSearch(searchParams.get('tab'));
-  const boards = getLeaderboards(competitionId)[categoryId];
+  const categoryId = categoryFromSearch(searchParams.get('tab'), competitionId);
+  const boards = categoryId === 'sics' ? [] : getLeaderboards(competitionId)[categoryId];
 
   const setCompetitionId = (id: StatsCompetitionId) => {
     const next: Record<string, string> = {};
     if (id !== 'primavera2') next.c = id;
-    if (categoryId !== 'general') next.tab = categoryId;
+    const tab = (tabsFor(id) as string[]).includes(categoryId) ? categoryId : defaultTab(id);
+    if (tab !== defaultTab(id)) next.tab = tab;
     setSearchParams(next, { replace: true });
   };
 
-  const setCategoryId = (id: LeaderboardCategory) => {
+  const setCategoryId = (id: StatsTab) => {
     const next: Record<string, string> = {};
     if (competitionId !== 'primavera2') next.c = competitionId;
-    if (id !== 'general') next.tab = id;
+    if (id !== defaultTab(competitionId)) next.tab = id;
     setSearchParams(next, { replace: true });
   };
 
@@ -103,7 +117,7 @@ export default function StatsPage() {
             role="tablist"
             aria-label={t('statsCategoryAria')}
           >
-            {LEADERBOARD_CATEGORIES.map((id) => {
+            {tabsFor(competitionId).map((id) => {
               const active = id === categoryId;
               return (
                 <button
@@ -120,7 +134,9 @@ export default function StatsPage() {
             })}
           </div>
 
-          {boards.length === 0 ? (
+          {categoryId === 'sics' ? (
+            <SicsTeamRankings />
+          ) : boards.length === 0 ? (
             <p className="home-empty">{t('statsEmptyCompetition')}</p>
           ) : (
             <div className="leaderboard-grid">
