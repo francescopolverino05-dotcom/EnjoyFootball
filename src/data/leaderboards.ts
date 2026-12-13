@@ -1,4 +1,5 @@
 import tmScorersP2 from './tmScorersPrimavera2.json';
+import seasonP2 from './season/primavera2-girone-b-season.json';
 /**
  * Stats leaderboards computed from data recorded on the site:
  * tagged match sheets (src/data/leagueMatchStats/*.json) + our match reports
@@ -125,6 +126,48 @@ const METRICS: MetricDef[] = [
   { id: 'offsides', cat: 'setPieces', label: { en: 'Offsides per game', it: 'Fuorigioco a partita' }, names: /^Offsides/ },
 ];
 
+/**
+ * Primavera 2 team rankings re-sourced from the season team data (Girone B season team table,
+ * exported 2026-12-13). Per game = season total / matches played; PPDA is the season value;
+ * cards are season totals. Metrics not listed here keep the site's own tagged data.
+ */
+type SeasonTeam = (typeof seasonP2.teams)[number];
+type SeasonField = Exclude<keyof SeasonTeam, 'teamId' | 'team' | 'sourceName'>;
+const SEASON_P2: Record<string, { field: SeasonField; mode: 'perGame' | 'value' | 'total' }> = {
+  shots: { field: 'shots', mode: 'perGame' },
+  sot: { field: 'shotsOnTarget', mode: 'perGame' },
+  inbox: { field: 'shotsInsideBox', mode: 'perGame' },
+  keypasses: { field: 'keyPasses', mode: 'perGame' },
+  intobox: { field: 'passesToOpponentBox', mode: 'perGame' },
+  interceptions: { field: 'interceptions', mode: 'perGame' },
+  clearances: { field: 'clearances', mode: 'perGame' },
+  recoveries: { field: 'ballRecoveries', mode: 'perGame' },
+  aerial: { field: 'aerialDuelsWon', mode: 'perGame' },
+  ppda: { field: 'ppda', mode: 'value' },
+  saves: { field: 'saves', mode: 'perGame' },
+  fouls: { field: 'fouls', mode: 'perGame' },
+  yellow: { field: 'yellowCards', mode: 'total' },
+  red: { field: 'redCards', mode: 'total' },
+};
+
+/** Matches each Primavera 2 team has registered this season ("Matches Played"). */
+const P2_REGISTERED_MATCHES = 12;
+
+function seasonRows(id: string, lowerIsBetter = false): LeaderRow[] | null {
+  const def = SEASON_P2[id];
+  if (!def) return null;
+  const rows: LeaderRow[] = [];
+  for (const t of seasonP2.teams) {
+    const total = t[def.field];
+    const played = t.matchesPlayed;
+    if (total == null || played == null || played <= 0) continue;
+    const value =
+      def.mode === 'perGame' ? Math.round((total / played) * 100) / 100 : total;
+    rows.push({ key: t.teamId, teamId: t.teamId, name: t.team, played, isUs: t.teamId === US, value });
+  }
+  return rows.sort((a, b) => (lowerIsBetter ? a.value - b.value : b.value - a.value) || a.name.localeCompare(b.name));
+}
+
 function num(raw: string | undefined, pick: 'first' | 'last' = 'first'): number | null {
   if (raw == null) return null;
   const all = raw.match(/-?\d+(?:\.\d+)?/g);
@@ -178,6 +221,7 @@ export function getLeaderboards(competitionId: StatsCompetitionId): Record<Leade
     return rows.sort((a, b) => (lower ? a.value - b.value : b.value - a.value) || a.name.localeCompare(b.name));
   };
 
+  const p2 = competitionId === 'primavera2';
   const general: Leaderboard[] = [
     competitionId === 'primavera2'
       ? {
@@ -192,15 +236,26 @@ export function getLeaderboards(competitionId: StatsCompetitionId): Record<Leade
     { id: 'goalsfor', label: { en: 'Goals scored', it: 'Gol segnati' }, unit: 'total', rows: teamTotals((t) => t.gf) },
     { id: 'cleansheets', label: { en: 'Clean sheets', it: 'Porta inviolata' }, unit: 'total', rows: teamTotals((t) => (t.ga === 0 ? 1 : 0)) },
     { id: 'conceded', label: { en: 'Goals conceded', it: 'Gol subiti' }, unit: 'total', rows: teamTotals((t) => t.ga) },
-    { id: 'yellow', label: { en: 'Yellow cards', it: 'Cartellini gialli' }, unit: 'total', rows: teamTotals((t) => num(statFor(t.stats, /^Yellow cards/))) },
-    { id: 'red', label: { en: 'Red cards', it: 'Cartellini rossi' }, unit: 'total', rows: teamTotals((t) => num(statFor(t.stats, /^Red cards/))) },
+    { id: 'yellow', label: { en: 'Yellow cards', it: 'Cartellini gialli' }, unit: 'total', rows: (p2 && seasonRows('yellow')) || teamTotals((t) => num(statFor(t.stats, /^Yellow cards/))) },
+    { id: 'red', label: { en: 'Red cards', it: 'Cartellini rossi' }, unit: 'total', rows: (p2 && seasonRows('red')) || teamTotals((t) => num(statFor(t.stats, /^Red cards/))) },
   ];
   out.general = general.filter((b) => b.rows.length > 0);
 
+  // Attacking tables removed from the Primavera 2 tab only (kept for Coppa Italia / UEFA Youth League).
+  const P2_REMOVED_ATTACKING = new Set(['xg', 'shotacc', 'foulswon']);
   for (const d of METRICS) {
-    const rows = teamTotals((t) => num(statFor(t.stats, d.names)), d.lowerIsBetter, true);
+    if (p2 && P2_REMOVED_ATTACKING.has(d.id)) continue;
+    const rows = (p2 && seasonRows(d.id, d.lowerIsBetter)) || teamTotals((t) => num(statFor(t.stats, d.names)), d.lowerIsBetter, true);
     if (rows.length === 0) continue;
     out[d.cat].push({ id: d.id, label: d.label, unit: d.avg && d.id !== 'ppda' ? '%' : 'perGame', rows });
+  }
+  if (p2) {
+    // Primavera 2: keep only tables where every listed team covers all 12 registered matches.
+    for (const cat of LEADERBOARD_CATEGORIES) {
+      out[cat] = out[cat].filter(
+        (b) => b.rows.length > 0 && b.rows.every((r) => r.played === P2_REGISTERED_MATCHES)
+      );
+    }
   }
   return out;
 }

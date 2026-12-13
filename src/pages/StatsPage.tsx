@@ -38,8 +38,16 @@ export default function StatsPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const dataset = getStatsRankings();
   const competitionId = competitionFromSearch(searchParams.get('c'));
-  const categoryId = categoryFromSearch(searchParams.get('tab'));
-  const boards = getLeaderboards(competitionId)[categoryId];
+  const requestedCategoryId = categoryFromSearch(searchParams.get('tab'));
+  const allBoards = getLeaderboards(competitionId);
+  // Primavera 2: hide category tabs that have no table left.
+  const visibleCategories = LEADERBOARD_CATEGORIES.filter(
+    (id) => competitionId !== 'primavera2' || allBoards[id].length > 0
+  );
+  const categoryId = visibleCategories.includes(requestedCategoryId)
+    ? requestedCategoryId
+    : (visibleCategories[0] ?? 'general');
+  const boards = allBoards[categoryId];
 
   const setCompetitionId = (id: StatsCompetitionId) => {
     const next: Record<string, string> = {};
@@ -103,7 +111,7 @@ export default function StatsPage() {
             role="tablist"
             aria-label={t('statsCategoryAria')}
           >
-            {LEADERBOARD_CATEGORIES.map((id) => {
+            {visibleCategories.map((id) => {
               const active = id === categoryId;
               return (
                 <button

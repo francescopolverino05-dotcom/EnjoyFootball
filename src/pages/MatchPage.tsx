@@ -9,6 +9,7 @@ import {
   mapLeagueTeamStats,
 } from '../data/leagueMatchStatsMap';
 import { getMicrocycleDay } from '../data/microcycleDays';
+import { applyMainStats } from '../data/mainMatchStats';
 import ReportHeader from '../components/ReportHeader';
 import Scoreboard from '../components/Scoreboard';
 import Timeline from '../components/Timeline';
@@ -50,7 +51,7 @@ export default function MatchPage() {
     match.teamStats.length === 0 &&
     !match.appearances &&
     !leagueSheet;
-  const statsMatch =
+  const baseStatsMatch =
     leagueSheet && match.teamStats.length === 0
       ? {
           ...match,
@@ -65,6 +66,8 @@ export default function MatchPage() {
               : mapLeagueGoalkeepers(leagueSheet.pack),
         }
       : match;
+  // Match-page Main Stats (when the match has them) on top of the tagged stats.
+  const statsMatch = applyMainStats(baseStatsMatch);
 
   return (
     <div className="app-shell">

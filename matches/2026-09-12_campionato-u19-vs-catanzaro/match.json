@@ -906,6 +906,35 @@
       "away": "19.6"
     }
   ],
+  "mainStats": {
+    "panel": "Main Stats",
+    "matchday": 2,
+    "exportedAt": "2026-12-13",
+    "home": {
+      "xP": 2.16,
+      "xG": 2.74,
+      "xGoT": 4.01,
+      "shots": 21.0,
+      "possessionPct": 71.0,
+      "fieldTiltPct": 85.0,
+      "touchesInOppBox": 35.0,
+      "passAccuracyPct": 86.0,
+      "ppda": 4.0,
+      "medianTimeToReleaseSec": 3.62
+    },
+    "away": {
+      "xP": 0.67,
+      "xG": 1.36,
+      "xGoT": 1.83,
+      "shots": 13.0,
+      "possessionPct": 29.0,
+      "fieldTiltPct": 15.0,
+      "touchesInOppBox": 8.0,
+      "passAccuracyPct": 66.0,
+      "ppda": 11.68,
+      "medianTimeToReleaseSec": 4.36
+    }
+  },
   "goalkeepers": [],
   "clips": [],
   "analysisVideos": [

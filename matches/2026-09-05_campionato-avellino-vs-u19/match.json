@@ -662,6 +662,35 @@
       "away": "12 (4 / 33.33%)"
     }
   ],
+  "mainStats": {
+    "panel": "Main Stats",
+    "matchday": 1,
+    "exportedAt": "2026-12-13",
+    "home": {
+      "xP": 1.11,
+      "xG": 1.76,
+      "xGoT": 2.83,
+      "shots": 17.0,
+      "possessionPct": 39.0,
+      "fieldTiltPct": 39.0,
+      "touchesInOppBox": 13.0,
+      "passAccuracyPct": 77.0,
+      "ppda": 9.39,
+      "medianTimeToReleaseSec": 3.68
+    },
+    "away": {
+      "xP": 1.69,
+      "xG": 2.28,
+      "xGoT": 2.58,
+      "shots": 14.0,
+      "possessionPct": 61.0,
+      "fieldTiltPct": 61.0,
+      "touchesInOppBox": 27.0,
+      "passAccuracyPct": 86.0,
+      "ppda": 4.26,
+      "medianTimeToReleaseSec": 3.25
+    }
+  },
   "goalkeepers": [
     {
       "name": "Spinelli",

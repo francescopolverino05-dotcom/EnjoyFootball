@@ -855,6 +855,35 @@
       "away": "4 (Strappini)"
     }
   ],
+  "mainStats": {
+    "panel": "Main Stats",
+    "matchday": 9,
+    "exportedAt": "2026-12-13",
+    "home": {
+      "xP": 1.79,
+      "xG": 1.26,
+      "xGoT": 2.27,
+      "shots": 11.0,
+      "possessionPct": 39.0,
+      "fieldTiltPct": 36.0,
+      "touchesInOppBox": 23.0,
+      "passAccuracyPct": 78.0,
+      "ppda": 7.02,
+      "medianTimeToReleaseSec": 3.71
+    },
+    "away": {
+      "xP": 0.92,
+      "xG": 0.7,
+      "xGoT": 1.27,
+      "shots": 12.0,
+      "possessionPct": 61.0,
+      "fieldTiltPct": 64.0,
+      "touchesInOppBox": 25.0,
+      "passAccuracyPct": 84.0,
+      "ppda": 6.27,
+      "medianTimeToReleaseSec": 3.62
+    }
+  },
   "goalkeepers": [
     {
       "name": "Merone",

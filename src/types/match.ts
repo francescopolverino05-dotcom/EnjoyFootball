@@ -203,6 +203,29 @@ export type MatchCompetitionId =
   | 'uefaYouthLeague'
   | 'coppaItalia';
 
+/** One team's numbers from a match "Main Stats" panel (null = not available). */
+export interface TeamMainStats {
+  xP: number | null;
+  xG: number | null;
+  xGoT: number | null;
+  shots: number | null;
+  possessionPct: number | null;
+  fieldTiltPct: number | null;
+  touchesInOppBox: number | null;
+  passAccuracyPct: number | null;
+  ppda: number | null;
+  medianTimeToReleaseSec: number | null;
+}
+
+/** Match-page "Main Stats" for a match (kept separate from StatMan-tagged teamStats). */
+export interface MatchMainStats {
+  panel: 'Main Stats';
+  matchday: number;
+  exportedAt: string;
+  home: TeamMainStats;
+  away: TeamMainStats;
+}
+
 export interface MatchData {
   id: string;
   slug: string;
@@ -237,6 +260,8 @@ export interface MatchData {
   formations: Formation[];
   dynamics: DynamicMetric[];
   teamStats: TeamStat[];
+  /** Match-page Main Stats (Primavera 2). */
+  mainStats?: MatchMainStats;
   /** Optional K-SPORT GPS reports by half (fitness coach). */
   gpsStats?: GpsHalfReport[];
   goalkeepers: GoalkeeperLog[];

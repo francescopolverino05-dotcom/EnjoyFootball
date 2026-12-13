@@ -692,6 +692,35 @@
       "away": "5 (Capanna)"
     }
   ],
+  "mainStats": {
+    "panel": "Main Stats",
+    "matchday": 8,
+    "exportedAt": "2026-12-13",
+    "home": {
+      "xP": 1.98,
+      "xG": 2.09,
+      "xGoT": 1.49,
+      "shots": 19.0,
+      "possessionPct": 55.0,
+      "fieldTiltPct": 65.0,
+      "touchesInOppBox": 27.0,
+      "passAccuracyPct": 83.0,
+      "ppda": 6.91,
+      "medianTimeToReleaseSec": 3.61
+    },
+    "away": {
+      "xP": 0.81,
+      "xG": 1.14,
+      "xGoT": 0.21,
+      "shots": 10.0,
+      "possessionPct": 45.0,
+      "fieldTiltPct": 35.0,
+      "touchesInOppBox": 12.0,
+      "passAccuracyPct": 77.0,
+      "ppda": 8.0,
+      "medianTimeToReleaseSec": 3.32
+    }
+  },
   "goalkeepers": [
     {
       "name": "Spinelli",
