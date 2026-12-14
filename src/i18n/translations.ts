@@ -461,6 +461,7 @@ const dictionaries = {
     gpsColDec: 'Dec <−3',
     gpsColMaxSpeed: 'Smax',
     gpsColRecovery: 'Recovery',
+    gpsTeamAverage: 'Team average',
     tabGk: 'Goalkeeper Analysis',
     gkAnalysisVideos: 'GK analysis videos',
     gkAnalysisVideosHint:
@@ -1064,6 +1065,7 @@ const dictionaries = {
     gpsColDec: 'Dec <−3',
     gpsColMaxSpeed: 'Smax',
     gpsColRecovery: 'Recovery',
+    gpsTeamAverage: 'Media squadra',
     tabGk: 'Analisi Portieri',
     gkAnalysisVideos: 'Video analisi portieri',
     gkAnalysisVideosHint:

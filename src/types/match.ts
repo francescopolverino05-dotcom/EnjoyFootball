@@ -104,6 +104,10 @@ export interface GpsPlayerRow {
 export interface GpsHalfReport {
   half: Localized;
   players: GpsPlayerRow[];
+  /** Team averages as printed on the K-SPORT report (shown as a footer row). */
+  teamAverage?: Omit<GpsPlayerRow, 'player'>;
+  /** Show 20–24 and >24 km/h distances with the 2 decimals of the source report. */
+  exactValues?: boolean;
   summary?: Localized;
 }
 

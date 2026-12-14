@@ -1276,6 +1276,21 @@ button {
   background: #fafafa;
 }
 
+.gps-table tfoot th[scope='row'],
+.gps-table tfoot td {
+  background: #eef4fb;
+  font-weight: 800;
+  color: var(--napoli-blue-dark);
+  border-top: 2px solid var(--napoli-blue-dark);
+}
+
+.gps-table tfoot th[scope='row'] {
+  text-align: left;
+  position: sticky;
+  left: 0;
+  z-index: 1;
+}
+
 .gps-stats-summary {
   margin: 0;
   padding: 12px 15px 16px;

@@ -1170,5 +1170,158 @@
       "en": "Full match hosted on Vimeo.",
       "it": "Partita intera su Vimeo."
     }
-  }
+  },
+  "gpsStats": [
+    {
+      "half": {
+        "en": "GPS — Full Match",
+        "it": "GPS — Partita intera"
+      },
+      "exactValues": true,
+      "teamAverage": {
+        "totalDistanceM": 10559,
+        "distancePerMin": 109.5,
+        "distanceOver16KmhM": 1735.8,
+        "distance20to24KmhM": 463.84,
+        "distanceOver24KmhM": 262.75,
+        "metabolicPowerWkg": 9.99,
+        "accelerationsOver3": 34.3,
+        "decelerationsUnder3": 42.8,
+        "maxSpeedKmh": 30.51,
+        "recoveryPct": 68.21
+      },
+      "players": [
+        {
+          "player": "Melnyk",
+          "totalDistanceM": 13015,
+          "distancePerMin": 115,
+          "distanceOver16KmhM": 2542,
+          "distance20to24KmhM": 681.66,
+          "distanceOver24KmhM": 447.48,
+          "metabolicPowerWkg": 10.6,
+          "accelerationsOver3": 44,
+          "decelerationsUnder3": 76,
+          "maxSpeedKmh": 30.67,
+          "recoveryPct": 65.44
+        },
+        {
+          "player": "Baridó",
+          "totalDistanceM": 12218,
+          "distancePerMin": 106,
+          "distanceOver16KmhM": 1425,
+          "distance20to24KmhM": 346.77,
+          "distanceOver24KmhM": 128.11,
+          "metabolicPowerWkg": 9.2,
+          "accelerationsOver3": 25,
+          "decelerationsUnder3": 38,
+          "maxSpeedKmh": 27.49,
+          "recoveryPct": 68.51
+        },
+        {
+          "player": "Zappalà",
+          "totalDistanceM": 11829,
+          "distancePerMin": 104,
+          "distanceOver16KmhM": 1597,
+          "distance20to24KmhM": 453.85,
+          "distanceOver24KmhM": 211.08,
+          "metabolicPowerWkg": 9.7,
+          "accelerationsOver3": 35,
+          "decelerationsUnder3": 42,
+          "maxSpeedKmh": 32.45,
+          "recoveryPct": 67.63
+        },
+        {
+          "player": "Chiummariello",
+          "totalDistanceM": 11204,
+          "distancePerMin": 129,
+          "distanceOver16KmhM": 2475,
+          "distance20to24KmhM": 661.01,
+          "distanceOver24KmhM": 226.9,
+          "metabolicPowerWkg": 11.7,
+          "accelerationsOver3": 28,
+          "decelerationsUnder3": 47,
+          "maxSpeedKmh": 29.6,
+          "recoveryPct": 59.27
+        },
+        {
+          "player": "Marotta",
+          "totalDistanceM": 11152,
+          "distancePerMin": 104,
+          "distanceOver16KmhM": 1221,
+          "distance20to24KmhM": 387.88,
+          "distanceOver24KmhM": 109.91,
+          "metabolicPowerWkg": 9.2,
+          "accelerationsOver3": 18,
+          "decelerationsUnder3": 26,
+          "maxSpeedKmh": 29.5,
+          "recoveryPct": 68.03
+        },
+        {
+          "player": "Lieto",
+          "totalDistanceM": 10609,
+          "distancePerMin": 101,
+          "distanceOver16KmhM": 1152,
+          "distance20to24KmhM": 270.35,
+          "distanceOver24KmhM": 113.96,
+          "metabolicPowerWkg": 9.2,
+          "accelerationsOver3": 33,
+          "decelerationsUnder3": 23,
+          "maxSpeedKmh": 31.54,
+          "recoveryPct": 69.75
+        },
+        {
+          "player": "Esposito",
+          "totalDistanceM": 10251,
+          "distancePerMin": 105,
+          "distanceOver16KmhM": 2170,
+          "distance20to24KmhM": 576.43,
+          "distanceOver24KmhM": 451.2,
+          "metabolicPowerWkg": 9.6,
+          "accelerationsOver3": 39,
+          "decelerationsUnder3": 37,
+          "maxSpeedKmh": 30.4,
+          "recoveryPct": 73.9
+        },
+        {
+          "player": "De Stefano",
+          "totalDistanceM": 9934,
+          "distancePerMin": 126,
+          "distanceOver16KmhM": 2034,
+          "distance20to24KmhM": 506.59,
+          "distanceOver24KmhM": 306.26,
+          "metabolicPowerWkg": 11.6,
+          "accelerationsOver3": 35,
+          "decelerationsUnder3": 38,
+          "maxSpeedKmh": 30.09,
+          "recoveryPct": 60.77
+        },
+        {
+          "player": "Pereyra",
+          "totalDistanceM": 8612,
+          "distancePerMin": 111,
+          "distanceOver16KmhM": 1604,
+          "distance20to24KmhM": 423.72,
+          "distanceOver24KmhM": 362.66,
+          "metabolicPowerWkg": 10.4,
+          "accelerationsOver3": 64,
+          "decelerationsUnder3": 48,
+          "maxSpeedKmh": 31.33,
+          "recoveryPct": 72.44
+        },
+        {
+          "player": "Favicchio",
+          "totalDistanceM": 6761,
+          "distancePerMin": 94,
+          "distanceOver16KmhM": 1138,
+          "distance20to24KmhM": 330.17,
+          "distanceOver24KmhM": 269.93,
+          "metabolicPowerWkg": 8.7,
+          "accelerationsOver3": 22,
+          "decelerationsUnder3": 32,
+          "maxSpeedKmh": 31.99,
+          "recoveryPct": 76.35
+        }
+      ]
+    }
+  ]
 }

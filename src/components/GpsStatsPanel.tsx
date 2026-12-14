@@ -7,6 +7,11 @@ function formatGpsNum(value: number, decimals = 0): string {
   return value.toFixed(decimals);
 }
 
+/** Team averages are shown as printed in the source: up to 2 decimals, no padding. */
+function formatGpsAvg(value: number): string {
+  return String(Math.round(value * 100) / 100);
+}
+
 export default function GpsStatsPanel({ reports }: { reports: GpsHalfReport[] }) {
   const { t, L } = useLanguage();
 
@@ -14,13 +19,15 @@ export default function GpsStatsPanel({ reports }: { reports: GpsHalfReport[] })
     key: keyof GpsHalfReport['players'][number];
     labelKey: UiKey;
     decimals?: number;
+    /** Decimals when the report keeps the source precision (report.exactValues). */
+    exactDecimals?: number;
     suffix?: string;
   }[] = [
     { key: 'totalDistanceM', labelKey: 'gpsColTotalDist' },
     { key: 'distancePerMin', labelKey: 'gpsColDistPerMin' },
     { key: 'distanceOver16KmhM', labelKey: 'gpsColOver16' },
-    { key: 'distance20to24KmhM', labelKey: 'gpsCol20to24', decimals: 1 },
-    { key: 'distanceOver24KmhM', labelKey: 'gpsColOver24', decimals: 1 },
+    { key: 'distance20to24KmhM', labelKey: 'gpsCol20to24', decimals: 1, exactDecimals: 2 },
+    { key: 'distanceOver24KmhM', labelKey: 'gpsColOver24', decimals: 1, exactDecimals: 2 },
     { key: 'metabolicPowerWkg', labelKey: 'gpsColMetPower', decimals: 1 },
     { key: 'accelerationsOver3', labelKey: 'gpsColAcc' },
     { key: 'decelerationsUnder3', labelKey: 'gpsColDec' },
@@ -50,13 +57,35 @@ export default function GpsStatsPanel({ reports }: { reports: GpsHalfReport[] })
                     <th scope="row">{row.player}</th>
                     {columns.map((col) => (
                       <td key={col.key}>
-                        {formatGpsNum(row[col.key] as number, col.decimals)}
+                        {formatGpsNum(
+                          row[col.key] as number,
+                          report.exactValues
+                            ? (col.exactDecimals ?? col.decimals)
+                            : col.decimals
+                        )}
                         {col.suffix ?? ''}
                       </td>
                     ))}
                   </tr>
                 ))}
               </tbody>
+              {report.teamAverage ? (
+                <tfoot>
+                  <tr className="gps-table-avg">
+                    <th scope="row">{t('gpsTeamAverage')}</th>
+                    {columns.map((col) => (
+                      <td key={col.key}>
+                        {formatGpsAvg(
+                          report.teamAverage![
+                            col.key as keyof NonNullable<GpsHalfReport['teamAverage']>
+                          ]
+                        )}
+                        {col.suffix ?? ''}
+                      </td>
+                    ))}
+                  </tr>
+                </tfoot>
+              ) : null}
             </table>
           </div>
           {report.summary ? (
