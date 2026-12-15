@@ -43,16 +43,16 @@
   "goals": [
     {
       "minute": 41,
-      "scorer": "Pereyra",
+      "scorer": "Pereyra Álvarez",
       "teamId": "u19"
     },
     {
-      "minute": 60,
-      "scorer": "Pereyra",
+      "minute": 59,
+      "scorer": "Pereyra Álvarez",
       "teamId": "u19"
     },
     {
-      "minute": 65,
+      "minute": 66,
       "scorer": "Chiummariello",
       "teamId": "u19"
     },
@@ -144,24 +144,24 @@
       "positionPercent": 61
     },
     {
-      "minute": 60,
+      "minute": 59,
       "label": {
         "en": "Goal Pereyra (2–0)",
         "it": "Gol Pereyra (2–0)"
       },
       "type": "goal",
       "teamId": "u19",
-      "positionPercent": 63
+      "positionPercent": 62
     },
     {
-      "minute": 65,
+      "minute": 66,
       "label": {
         "en": "Goal Chiummariello (3–0)",
         "it": "Gol Chiummariello (3–0)"
       },
       "type": "goal",
       "teamId": "u19",
-      "positionPercent": 68
+      "positionPercent": 69
     },
     {
       "minute": 70,
