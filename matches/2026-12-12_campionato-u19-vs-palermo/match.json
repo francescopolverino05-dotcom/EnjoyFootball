@@ -276,49 +276,49 @@
           "number": 2,
           "name": "Zappalà",
           "teamId": "u19",
-          "role": "RB",
+          "role": "LB",
           "bottom": "26%",
-          "left": "12%"
+          "left": "88%"
         },
         {
           "number": 5,
           "name": "Lieto",
-          "teamId": "u19",
-          "role": "RCB",
-          "bottom": "22%",
-          "left": "37%"
-        },
-        {
-          "number": 6,
-          "name": "Marotta",
           "teamId": "u19",
           "role": "LCB",
           "bottom": "22%",
           "left": "63%"
         },
         {
+          "number": 6,
+          "name": "Marotta",
+          "teamId": "u19",
+          "role": "RCB",
+          "bottom": "22%",
+          "left": "37%"
+        },
+        {
           "number": 3,
           "name": "Melnik",
           "teamId": "u19",
-          "role": "LB",
+          "role": "RB",
           "bottom": "26%",
-          "left": "88%"
+          "left": "12%"
         },
         {
           "number": 4,
           "name": "De Stefano",
           "teamId": "u19",
-          "role": "CDM",
-          "bottom": "38%",
-          "left": "50%"
+          "role": "RCM",
+          "bottom": "48%",
+          "left": "32%"
         },
         {
           "number": 10,
           "name": "Baridò",
           "teamId": "u19",
-          "role": "RCM",
-          "bottom": "48%",
-          "left": "32%"
+          "role": "CDM",
+          "bottom": "38%",
+          "left": "50%"
         },
         {
           "number": 8,
