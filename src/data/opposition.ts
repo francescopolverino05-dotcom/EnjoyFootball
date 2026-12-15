@@ -1893,7 +1893,7 @@ if (latina) {
     { name: "Nicholas Callarà", position: "RW", birthYear: 2008, dateOfBirth: "2008-10-25", preferredFoot: "Sinistro" },
     { name: "Diego Traunini", position: "LST", birthYear: 2008 },
     { name: "Emanuele Modugno", position: "CF", birthYear: 2008, dateOfBirth: "2008-01-19", preferredFoot: "Destro" },
-    { name: "Andrea Lo Bianco", position: "RST", birthYear: 2008, dateOfBirth: "2008-07-20" },
+    { name: "Andrea Lo Bianco", position: "RST", birthYear: 2008, dateOfBirth: "2008-07-20", preferredFoot: "Destro" },
     { name: "Mattia Lissoni", position: "LST", birthYear: 2009, dateOfBirth: "2009-02-25", heightCm: 180, preferredFoot: "Destro" },
     { name: "Lorenzo De Caro", position: "CF", birthYear: 2007, dateOfBirth: "2007-01-28" },
     { name: "Matteo Rossi", position: "ST", birthYear: 2009 },
