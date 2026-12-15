@@ -43,16 +43,16 @@
   "goals": [
     {
       "minute": 41,
-      "scorer": "Pereyra Álvarez",
+      "scorer": "Pereyra",
       "teamId": "u19"
     },
     {
-      "minute": 59,
-      "scorer": "Pereyra Álvarez",
+      "minute": 60,
+      "scorer": "Pereyra",
       "teamId": "u19"
     },
     {
-      "minute": 66,
+      "minute": 65,
       "scorer": "Chiummariello",
       "teamId": "u19"
     },
@@ -62,13 +62,904 @@
       "teamId": "u19"
     }
   ],
-  "timeline": [],
+  "timeline": [
+    {
+      "minute": 1,
+      "label": {
+        "en": "Kick-off · Stadio G. Piccolo, Cercola",
+        "it": "Inizio · Stadio G. Piccolo, Cercola"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 1
+    },
+    {
+      "minute": 30,
+      "label": {
+        "en": "Sciortino (5) yellow",
+        "it": "Sciortino (5) ammonito"
+      },
+      "type": "card",
+      "teamId": "palermo",
+      "positionPercent": 32
+    },
+    {
+      "minute": 41,
+      "label": {
+        "en": "Goal Pereyra (1–0)",
+        "it": "Gol Pereyra (1–0)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 43
+    },
+    {
+      "minute": 45,
+      "label": {
+        "en": "Sabella (20) on / Ribeiro Bessa (6) off",
+        "it": "Sabella (20) entra / Ribeiro Bessa (6) esce"
+      },
+      "type": "substitution",
+      "teamId": "palermo",
+      "positionPercent": 47
+    },
+    {
+      "minute": 45,
+      "label": {
+        "en": "Half-time 1–0",
+        "it": "Intervallo 1–0"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 48
+    },
+    {
+      "minute": 55,
+      "label": {
+        "en": "Rovetini (18) on / Favicchio (11) off",
+        "it": "Rovetini (18) entra / Favicchio (11) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 58
+    },
+    {
+      "minute": 58,
+      "label": {
+        "en": "Amato (19) on / Schirliu (11) off",
+        "it": "Amato (19) entra / Schirliu (11) esce"
+      },
+      "type": "substitution",
+      "teamId": "palermo",
+      "positionPercent": 61
+    },
+    {
+      "minute": 58,
+      "label": {
+        "en": "Di Rienzo (18) on / Di Tusa (4) off",
+        "it": "Di Rienzo (18) entra / Di Tusa (4) esce"
+      },
+      "type": "substitution",
+      "teamId": "palermo",
+      "positionPercent": 61
+    },
+    {
+      "minute": 60,
+      "label": {
+        "en": "Goal Pereyra (2–0)",
+        "it": "Gol Pereyra (2–0)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 63
+    },
+    {
+      "minute": 65,
+      "label": {
+        "en": "Goal Chiummariello (3–0)",
+        "it": "Gol Chiummariello (3–0)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 68
+    },
+    {
+      "minute": 70,
+      "label": {
+        "en": "Mané (19) on / Pereyra (9) off",
+        "it": "Mané (19) entra / Pereyra (9) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 74
+    },
+    {
+      "minute": 70,
+      "label": {
+        "en": "Anic (17) on / De Stefano (4) off",
+        "it": "Anic (17) entra / De Stefano (4) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 74
+    },
+    {
+      "minute": 70,
+      "label": {
+        "en": "Ribaudo (17) on / Balsamo (10) off",
+        "it": "Ribaudo (17) entra / Balsamo (10) esce"
+      },
+      "type": "substitution",
+      "teamId": "palermo",
+      "positionPercent": 74
+    },
+    {
+      "minute": 80,
+      "label": {
+        "en": "Liccardo (15) on / Chiummariello (8) off",
+        "it": "Liccardo (15) entra / Chiummariello (8) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 84
+    },
+    {
+      "minute": 80,
+      "label": {
+        "en": "Pepe (21) on / Esposito (7) off",
+        "it": "Pepe (21) entra / Esposito (7) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 84
+    },
+    {
+      "minute": 82,
+      "label": {
+        "en": "Scaccianoce (16) on / Anghileri (9) off",
+        "it": "Scaccianoce (16) entra / Anghileri (9) esce"
+      },
+      "type": "substitution",
+      "teamId": "palermo",
+      "positionPercent": 86
+    },
+    {
+      "minute": 86,
+      "label": {
+        "en": "Spinelli (1) yellow",
+        "it": "Spinelli (1) ammonito"
+      },
+      "type": "card",
+      "teamId": "u19",
+      "positionPercent": 91
+    },
+    {
+      "minute": 90,
+      "label": {
+        "en": "Full time 4–0 (90+4)",
+        "it": "Finale 4–0 (90+4)"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 99
+    },
+    {
+      "minute": 91,
+      "label": {
+        "en": "Goal Anic (4–0)",
+        "it": "Gol Anic (4–0)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 96
+    }
+  ],
   "formations": [],
-  "dynamics": [],
-  "teamStats": [],
+  "dynamics": [
+    {
+      "name": {
+        "en": "Possession %",
+        "it": "Possesso palla %"
+      },
+      "homeValue": 63.5,
+      "awayValue": 36.5,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Pass Accuracy %",
+        "it": "Precisione passaggi %"
+      },
+      "homeValue": 87.5,
+      "awayValue": 82.2,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Shot Accuracy %",
+        "it": "Precisione tiri %"
+      },
+      "homeValue": 36.8,
+      "awayValue": 33.3,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Progressive Passes completed %",
+        "it": "Passaggi progressivi riusciti %"
+      },
+      "homeValue": 57.6,
+      "awayValue": 45.7,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Ground Duels Won %",
+        "it": "Duelli a terra vinti %"
+      },
+      "homeValue": 56.2,
+      "awayValue": 43.8,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "Aerial Duels Won %",
+        "it": "Duelli aerei vinti %"
+      },
+      "homeValue": 46.4,
+      "awayValue": 53.6,
+      "unit": "%"
+    },
+    {
+      "name": {
+        "en": "PPDA",
+        "it": "PPDA"
+      },
+      "homeValue": 10.16,
+      "awayValue": 21.0
+    }
+  ],
+  "teamStats": [
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Goals",
+        "it": "Gol"
+      },
+      "home": "4",
+      "away": "0"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Possession %",
+        "it": "Possesso palla %"
+      },
+      "home": "63.5%",
+      "away": "36.5%"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d'angolo"
+      },
+      "home": "4",
+      "away": "6"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Free kicks",
+        "it": "Punizioni"
+      },
+      "home": "13",
+      "away": "2"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Goal kicks",
+        "it": "Rinvii dal fondo"
+      },
+      "home": "3",
+      "away": "5"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Throw-ins",
+        "it": "Rimesse laterali"
+      },
+      "home": "44",
+      "away": "26"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Fouls committed",
+        "it": "Falli commessi"
+      },
+      "home": "2",
+      "away": "13"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Red cards",
+        "it": "Cartellini rossi"
+      },
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "0",
+      "away": "0"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Shots / on target",
+        "it": "Tiri / in porta"
+      },
+      "home": "19 / 7",
+      "away": "3 / 1"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Shot accuracy",
+        "it": "Precisione tiri"
+      },
+      "home": "36.8%",
+      "away": "33.3%"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Shots inside / outside box",
+        "it": "Tiri in / fuori area"
+      },
+      "home": "10 / 9",
+      "away": "2 / 1"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Expected Goals (xG)",
+        "it": "Expected Goals (xG)"
+      },
+      "home": "1.68",
+      "away": "0.13"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "xG per shot",
+        "it": "xG per tiro"
+      },
+      "home": "0.088",
+      "away": "0.043"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Big chances (xG ≥ 0.25)",
+        "it": "Grandi occasioni (xG ≥ 0.25)"
+      },
+      "home": "1",
+      "away": "0"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes (completed)",
+        "it": "Passaggi (completati)"
+      },
+      "home": "710 (621)",
+      "away": "338 (278)"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Pass accuracy",
+        "it": "Precisione passaggi"
+      },
+      "home": "87.5%",
+      "away": "82.2%"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Progressive Passes (attempted / completed / %)",
+        "it": "Passaggi progressivi (tentati / completati / %)"
+      },
+      "home": "70 / 40 / 57.6%",
+      "away": "41 / 19 / 45.7%"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA",
+        "it": "PPDA"
+      },
+      "home": "10.16",
+      "away": "21.0"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA: opponent passes / defensive actions",
+        "it": "PPDA: passaggi avversari / azioni difensive"
+      },
+      "home": "259 / 26",
+      "away": "515 / 25"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Interceptions",
+        "it": "Intercetti"
+      },
+      "home": "29",
+      "away": "44"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Clearances",
+        "it": "Spazzate"
+      },
+      "home": "36",
+      "away": "83"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Recoveries",
+        "it": "Recuperi"
+      },
+      "home": "38",
+      "away": "20"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Ground duels won",
+        "it": "Duelli a terra vinti"
+      },
+      "home": "9 / 16 (56.2%)",
+      "away": "7 / 16 (43.8%)"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Aerial duels won",
+        "it": "Duelli aerei vinti"
+      },
+      "home": "13 / 28 (46.4%)",
+      "away": "15 / 28 (53.6%)"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Saves",
+        "it": "Parate"
+      },
+      "home": "1",
+      "away": "3"
+    }
+  ],
   "goalkeepers": [],
   "clips": [],
   "analysisVideos": [],
+  "appearances": {
+    "home": [
+      {
+        "name": "Spinelli",
+        "teamId": "u19",
+        "number": 1,
+        "starter": true,
+        "onMinute": 0,
+        "yellowCards": [
+          86
+        ]
+      },
+      {
+        "name": "Zappalà",
+        "teamId": "u19",
+        "number": 2,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Melnik",
+        "teamId": "u19",
+        "number": 3,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "De Stefano",
+        "teamId": "u19",
+        "number": 4,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 70
+      },
+      {
+        "name": "Lieto",
+        "teamId": "u19",
+        "number": 5,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Marotta",
+        "teamId": "u19",
+        "number": 6,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Esposito",
+        "teamId": "u19",
+        "number": 7,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 80
+      },
+      {
+        "name": "Chiummariello",
+        "teamId": "u19",
+        "number": 8,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 80
+      },
+      {
+        "name": "Pereyra",
+        "teamId": "u19",
+        "number": 9,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 70,
+        "notes": {
+          "en": "Captain",
+          "it": "Capitano"
+        }
+      },
+      {
+        "name": "Baridò",
+        "teamId": "u19",
+        "number": 10,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Favicchio",
+        "teamId": "u19",
+        "number": 11,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 55
+      },
+      {
+        "name": "Capasso",
+        "teamId": "u19",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Natale",
+        "teamId": "u19",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Branchizio",
+        "teamId": "u19",
+        "number": 14,
+        "starter": false
+      },
+      {
+        "name": "Liccardo",
+        "teamId": "u19",
+        "number": 15,
+        "starter": false,
+        "onMinute": 80
+      },
+      {
+        "name": "Santella",
+        "teamId": "u19",
+        "number": 16,
+        "starter": false
+      },
+      {
+        "name": "Anic",
+        "teamId": "u19",
+        "number": 17,
+        "starter": false,
+        "onMinute": 70
+      },
+      {
+        "name": "Rovetini",
+        "teamId": "u19",
+        "number": 18,
+        "starter": false,
+        "onMinute": 55
+      },
+      {
+        "name": "Mané",
+        "teamId": "u19",
+        "number": 19,
+        "starter": false,
+        "onMinute": 70
+      },
+      {
+        "name": "Saviano",
+        "teamId": "u19",
+        "number": 20,
+        "starter": false
+      },
+      {
+        "name": "Pepe",
+        "teamId": "u19",
+        "number": 21,
+        "starter": false,
+        "onMinute": 80
+      }
+    ],
+    "away": [
+      {
+        "name": "Balaguss",
+        "teamId": "palermo",
+        "number": 1,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Tarantino",
+        "teamId": "palermo",
+        "number": 2,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Puccio",
+        "teamId": "palermo",
+        "number": 3,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Di Tusa",
+        "teamId": "palermo",
+        "number": 4,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 58
+      },
+      {
+        "name": "Sciortino",
+        "teamId": "palermo",
+        "number": 5,
+        "starter": true,
+        "onMinute": 0,
+        "yellowCards": [
+          30
+        ]
+      },
+      {
+        "name": "Ribeiro Bessa",
+        "teamId": "palermo",
+        "number": 6,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 45
+      },
+      {
+        "name": "Squillacioti",
+        "teamId": "palermo",
+        "number": 7,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Gargiulo",
+        "teamId": "palermo",
+        "number": 8,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Anghileri",
+        "teamId": "palermo",
+        "number": 9,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 82,
+        "notes": {
+          "en": "Captain",
+          "it": "Capitano"
+        }
+      },
+      {
+        "name": "Balsamo",
+        "teamId": "palermo",
+        "number": 10,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 70
+      },
+      {
+        "name": "Schirliu",
+        "teamId": "palermo",
+        "number": 11,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 58
+      },
+      {
+        "name": "Musto",
+        "teamId": "palermo",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Bennardo",
+        "teamId": "palermo",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Plaha",
+        "teamId": "palermo",
+        "number": 14,
+        "starter": false
+      },
+      {
+        "name": "Lentini",
+        "teamId": "palermo",
+        "number": 15,
+        "starter": false
+      },
+      {
+        "name": "Scaccianoce",
+        "teamId": "palermo",
+        "number": 16,
+        "starter": false,
+        "onMinute": 82
+      },
+      {
+        "name": "Ribaudo",
+        "teamId": "palermo",
+        "number": 17,
+        "starter": false,
+        "onMinute": 70
+      },
+      {
+        "name": "Di Rienzo",
+        "teamId": "palermo",
+        "number": 18,
+        "starter": false,
+        "onMinute": 58
+      },
+      {
+        "name": "Amato",
+        "teamId": "palermo",
+        "number": 19,
+        "starter": false,
+        "onMinute": 58
+      },
+      {
+        "name": "Sabella",
+        "teamId": "palermo",
+        "number": 20,
+        "starter": false,
+        "onMinute": 45
+      }
+    ]
+  },
+  "statsSource": {
+    "en": "Team stats counted event by event from the tagged full-match video (no player stats: shirt numbers unreadable); goals, cards, subs and corners from the official match sheet.",
+    "it": "Statistiche di squadra contate evento per evento dal video taggato (niente statistiche individuali: numeri non leggibili); gol, cartellini, cambi e angoli dalla distinta ufficiale."
+  },
   "vimeo": {
     "folderId": "31674596",
     "folderUrl": "https://vimeo.com/user/170593333/folder/31674596",
