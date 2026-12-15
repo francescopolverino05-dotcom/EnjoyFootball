@@ -5603,6 +5603,34 @@ attachReferencePack(
 
 const latinaReferenceMatches = [
   {
+    id: 'latina-ref-monopoli',
+    title: {
+      en: 'Latina vs Monopoli 1–2',
+      it: 'Latina vs Monopoli 1–2',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 9',
+      it: 'Primavera 2 · Giornata 9',
+    },
+    score: '1–2',
+    date: '2026-11-21',
+    videoFile: 'https://vimeo.com/1255624003/a093e93591',
+  },
+  {
+    id: 'latina-ref-pisa',
+    title: {
+      en: 'Latina vs Pisa 0–0',
+      it: 'Latina vs Pisa 0–0',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 11',
+      it: 'Primavera 2 · Giornata 11',
+    },
+    score: '0–0',
+    date: '2026-12-05',
+    videoFile: 'https://vimeo.com/1255620063/bdbea264ea',
+  },
+  {
     id: 'latina-ref-pescara',
     title: {
       en: 'Pescara vs Latina 0–2',
@@ -5614,7 +5642,7 @@ const latinaReferenceMatches = [
     },
     score: '0–2',
     date: '2026-12-12',
-    videoFile: 'https://vimeo.com/1255607539/b93baa81c5',
+    videoFile: 'https://vimeo.com/1255622018/7810ad53f2',
   },
 ];
 
