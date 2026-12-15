@@ -5601,6 +5601,53 @@ attachReferencePack(
   [...palermoStudioReports]
 );
 
+const latinaReferenceMatches = [
+  {
+    id: 'latina-ref-pescara',
+    title: {
+      en: 'Pescara vs Latina 0–2',
+      it: 'Pescara vs Latina 0–2',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 12',
+      it: 'Primavera 2 · Giornata 12',
+    },
+    score: '0–2',
+    date: '2026-12-12',
+    videoFile: 'https://vimeo.com/1255607539/b93baa81c5',
+  },
+];
+
+const latinaStudioReports = [
+  {
+    id: 'latina-studio-report',
+    title: {
+      en: 'Team Studio Latina',
+      it: 'Team Studio Latina',
+    },
+    description: {
+      en: 'Opposition studio report (Avversari → Studio Report).',
+      it: 'Studio report avversario (Avversari → Studio Report).',
+    },
+    videoFile: 'https://vimeo.com/1255604762/975182d783',
+    tags: ['vimeo', 'opposition', 'studio-report'],
+  },
+];
+
+attachReferencePack(
+  'latina',
+  '2026-12-19_campionato-latina-vs-u19',
+  [...latinaReferenceMatches],
+  [...latinaStudioReports]
+);
+
+attachReferencePack(
+  'latina',
+  '2027-04-24_campionato-u19-vs-latina',
+  [...latinaReferenceMatches],
+  [...latinaStudioReports]
+);
+
 const bariReferenceMatches = [
   {
     id: 'bari-ref-napoli',
