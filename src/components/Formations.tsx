@@ -3,6 +3,7 @@ import { useLanguage } from '../i18n/LanguageContext';
 import { mediaUrl } from '../utils/mediaUrl';
 import { withGoalkeeperInSystem } from '../utils/formationSystem';
 import { localizePdfPosition } from '../i18n/positions';
+import { suspensionMatchesLabel } from '../utils/availability';
 
 interface FormationsProps {
   formations: Formation[];
@@ -78,6 +79,20 @@ export default function Formations({ formations, matchSlug }: FormationsProps) {
                 {renderPitch(change.players)}
               </div>
             ))}
+            {formation.unavailable && formation.unavailable.length > 0 ? (
+              <div className="formation-unavailable">
+                <span className="availability-red-card" aria-hidden="true" />
+                <span className="formation-unavailable-title">{t('oppositionUnavailable')}:</span>
+                {formation.unavailable.map((u) => (
+                  <span className="formation-unavailable-item" key={u.name} title={u.tooltip}>
+                    <strong>{u.name}</strong>
+                    {' · '}
+                    {t('oppositionSuspended').toLowerCase()} {suspensionMatchesLabel(u.matches, locale)}
+                    {u.through ? ` (${t('oppositionSuspensionUntil')} ${u.through.split('-').reverse().join('/')})` : ''}
+                  </span>
+                ))}
+              </div>
+            ) : null}
             {formation.subs ? (
               <div className="formation-subs">
                 <div className="formation-subs-title">{t('oppositionSubsCameOn')}</div>

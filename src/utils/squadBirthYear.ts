@@ -23,13 +23,13 @@ function normalizeName(name: string): string {
     .replace(/\s+/g, ' ');
 }
 
-/** Match a depth-chart short name (e.g. "De Lucia") to a squad row and return its birth year. */
-export function birthYearForDepthName(
+/** Best squad matches for a depth-chart short name (e.g. "De Lucia"); several rows when ambiguous. */
+export function squadMatchesForDepthName(
   depthName: string,
   squad: readonly OppositionSquadPlayer[],
-): number | undefined {
+): OppositionSquadPlayer[] {
   const needle = normalizeName(depthName);
-  if (!needle || squad.length === 0) return undefined;
+  if (!needle || squad.length === 0) return [];
 
   const scored = squad
     .map((player) => {
@@ -48,18 +48,33 @@ export function birthYearForDepthName(
     .filter((row) => row.score > 0)
     .sort((a, b) => b.score - a.score);
 
-  if (scored.length === 0) return undefined;
-
+  if (scored.length === 0) return [];
   const best = scored[0]!.score;
-  const top = scored.filter((row) => row.score === best);
+  return scored.filter((row) => row.score === best).map((row) => row.player);
+}
+
+/** The single squad row a depth name points to, or undefined when none/ambiguous. */
+export function squadPlayerForDepthName(
+  depthName: string,
+  squad: readonly OppositionSquadPlayer[],
+): OppositionSquadPlayer | undefined {
+  const top = squadMatchesForDepthName(depthName, squad);
+  return top.length === 1 ? top[0] : undefined;
+}
+
+/** Match a depth-chart short name (e.g. "De Lucia") to a squad row and return its birth year. */
+export function birthYearForDepthName(
+  depthName: string,
+  squad: readonly OppositionSquadPlayer[],
+): number | undefined {
+  const top = squadMatchesForDepthName(depthName, squad);
+  if (top.length === 0) return undefined;
+  if (top.length === 1) return birthYearOfPlayer(top[0]!);
+  // Ambiguous name: only show a year if every best match agrees.
   const years = [
     ...new Set(
-      top
-        .map((row) => birthYearOfPlayer(row.player))
-        .filter((year): year is number => year != null),
+      top.map((p) => birthYearOfPlayer(p)).filter((year): year is number => year != null),
     ),
   ];
-  if (top.length === 1) return birthYearOfPlayer(top[0]!.player);
-  // Ambiguous name: only show a year if every best match agrees.
   return years.length === 1 ? years[0] : undefined;
 }

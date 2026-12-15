@@ -6,7 +6,10 @@ import {
 } from '../types/opposition';
 import { withGoalkeeperInSystem } from '../utils/formationSystem';
 import { shirtNumberForPrimavera2Role } from '../utils/primavera2Shirts';
-import { birthYearForDepthName } from '../utils/squadBirthYear';
+import { birthYearForDepthName, squadPlayerForDepthName } from '../utils/squadBirthYear';
+import { activeSuspension } from '../utils/availability';
+import { todayIsoDate } from '../data/opposition';
+import { DiffidaTag, SuspensionTag } from './AvailabilityTags';
 
 interface SquadDepthPanelProps {
   depth: OppositionSquadDepth;
@@ -27,6 +30,7 @@ export default function SquadDepthPanel({
   showPositionShirts = false,
 }: SquadDepthPanelProps) {
   const { t, L, locale } = useLanguage();
+  const today = todayIsoDate();
   const pitchTitle =
     locale === 'it' ? `Rosa ${teamName}` : `${teamName} Squad`;
 
@@ -46,14 +50,19 @@ export default function SquadDepthPanel({
           <div className="pitch-center-circle" />
           <div className="pitch-penalty-area bottom" />
           <div className="pitch-penalty-area top" />
-          {depth.slots.map((slot) => (
+          {depth.slots.map((slot) => {
+            const primaryRow = slot.players[0]
+              ? squadPlayerForDepthName(slot.players[0].name, squad)
+              : undefined;
+            const primaryOut = Boolean(activeSuspension(primaryRow, today));
+            return (
             <div
               key={slot.role}
               className={`squad-depth-slot ${slot.role === 'GK' ? 'is-gk' : ''}`}
               style={{ top: slot.top, left: slot.left }}
             >
               <div
-                className={`pitch-player ${slot.role === 'GK' ? 'gk' : teamId}`}
+                className={`pitch-player ${slot.role === 'GK' ? 'gk' : teamId}${primaryOut ? ' is-suspended' : ''}`}
                 title={slot.role}
               >
                 {showPositionShirts
@@ -63,22 +72,31 @@ export default function SquadDepthPanel({
               <div className="squad-depth-stack">
                 {slot.players.map((p, index) => {
                   const birthYear = birthYearForDepthName(p.name, squad);
+                  const row = squadPlayerForDepthName(p.name, squad);
+                  const suspension = activeSuspension(row, today);
                   return (
                     <div
                       key={`${slot.role}-${p.name}`}
-                      className={`squad-depth-stack-name ${index === 0 ? 'primary' : ''}`}
+                      className={`squad-depth-stack-item${suspension ? ' is-suspended' : ''}`}
                     >
-                      <span className="squad-depth-stack-label">{p.name}</span>
-                      {birthYear != null ? (
-                        <span className="squad-depth-birth-year">{birthYear}</span>
-                      ) : null}
-                      <span className="squad-depth-starts">{p.starts}</span>
+                      <div
+                        className={`squad-depth-stack-name ${index === 0 ? 'primary' : ''}`}
+                      >
+                        <span className="squad-depth-stack-label">{p.name}</span>
+                        {birthYear != null ? (
+                          <span className="squad-depth-birth-year">{birthYear}</span>
+                        ) : null}
+                        <span className="squad-depth-starts">{p.starts}</span>
+                      </div>
+                      {suspension ? <SuspensionTag suspension={suspension} /> : null}
+                      {!suspension && row?.diffida ? <DiffidaTag /> : null}
                     </div>
                   );
                 })}
               </div>
             </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </div>

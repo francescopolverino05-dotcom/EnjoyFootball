@@ -1755,8 +1755,9 @@ if (latina) {
       { number: 9, name: p.LST, role: 'LST', teamId, top: '78%', left: '60%' },
     ];
   };
-  // Usual / most likely XI (most starts per slot over the four distinte; ties go to the most recent start).
-  latina.starters = latina532({ GK: "Sbaccanti", LWB: "Marroni", RCB: "Bacilieri", CDM: "De Fraia", LCB: "Papa", CCB: "Chittaro", RWB: "Palomba", LCM: "Saurini", LST: "Traunini", RCM: "Troiano", RST: "Lo Bianco" });
+  // Probable XI vs Napoli (19 Dec 2026): the usual 5-3-2 without the two suspended players. Ienco (4) and Lissoni (7) take
+  // De Fraia's and Palomba's slots as in the Pescara game (12 Dec); Bacilieri (captain) and Marroni served their one-match ban at Pescara.
+  latina.starters = latina532({ GK: "Sbaccanti", LWB: "Marroni", RCB: "Bacilieri", CDM: "Ienco", LCB: "Papa", CCB: "Chittaro", RWB: "Lissoni", LCM: "Mutarelli", LST: "Traunini", RCM: "Troiano", RST: "Lo Bianco" });
   latina.scoutedFormations = [
     {
       id: 'latina-pescara',
@@ -1879,9 +1880,9 @@ if (latina) {
     { name: "Gabriele Lupi", position: "CB", birthYear: 2007, dateOfBirth: "2007-12-20" },
     { name: "Leonardo Cacciotti", position: "LB", birthYear: 2009, preferredFoot: "Sinistro" },
     { name: "Nicolò Ciaffei", birthYear: 2009, dateOfBirth: "2009-04-22" },
-    { name: "Mattia Palomba", position: "RWB", birthYear: 2009 },
+    { name: "Mattia Palomba", position: "RWB", birthYear: 2009, suspension: { matches: 2, through: "2026-12-19", reason: { en: "Disrespectful words to the referee after the game (Latina–Pisa, 5 Dec)", it: "Espressioni irriguardose all'Arbitro al termine della gara (Latina–Pisa, 5 dic)" }, source: "C.U. LNPB n.76 del 09/12/2026 (Giudice Sportivo, Primavera 2, 11ª giornata)" } },
     { name: "Simone Baldacci", position: "RWB / LCM", birthYear: 2009, dateOfBirth: "2009-07-09" },
-    { name: "Davide De Fraia", position: "CDM", birthYear: 2008, dateOfBirth: "2008-01-30", preferredFoot: "Destro" },
+    { name: "Davide De Fraia", position: "CDM", birthYear: 2008, dateOfBirth: "2008-01-30", preferredFoot: "Destro", suspension: { matches: 3, through: "2027-01-09", reason: { en: "Kicked an opponent, 46th minute of the 2nd half (Latina–Pisa, 5 Dec)", it: "Calcio a un avversario al 46° del secondo tempo (Latina–Pisa, 5 dic)" }, source: "C.U. LNPB n.76 del 09/12/2026 (Giudice Sportivo, Primavera 2, 11ª giornata)" } },
     { name: "Matteo Mutarelli", position: "LCM", birthYear: 2008, dateOfBirth: "2008-07-05" },
     { name: "Pierluigi Saurini", position: "LCM", birthYear: 2007, dateOfBirth: "2007-02-10", heightCm: 190, preferredFoot: "Destro" },
     { name: "Federico Troiano", position: "RCM", birthYear: 2008, dateOfBirth: "2008-07-24" },

@@ -61,6 +61,8 @@ export interface Formation {
   changes?: FormationChange[];
   /** Substitutes who came on (opposition setups). */
   subs?: { name: string; role?: string; minute?: string }[];
+  /** Players out of this XI through a ban (opposition probable XI). */
+  unavailable?: { name: string; matches: number; through?: string; tooltip?: string }[];
 }
 
 export interface FormationChange {

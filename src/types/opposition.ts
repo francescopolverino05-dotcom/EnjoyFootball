@@ -17,6 +17,17 @@ export const OPPOSITION_MAX_REFERENCE_MATCHES = 4;
 /** Default: three recent games of theirs (no 4th return-fixture slot). */
 export const OPPOSITION_BASE_REFERENCE_MATCHES = 3;
 
+/** A ban from the Giudice Sportivo (official C.U.) that keeps a player out of upcoming games. */
+export interface OppositionSuspension {
+  /** Giornate effettive of the ban as published. */
+  matches: number;
+  /** ISO date of the last game the player misses (the tag disappears after that day). */
+  through?: string;
+  reason?: Localized;
+  /** Official document the ban comes from (shown as a tooltip only). */
+  source?: string;
+}
+
 export interface OppositionSquadPlayer {
   number?: number | null;
   name: string;
@@ -30,6 +41,10 @@ export interface OppositionSquadPlayer {
   preferredFoot?: string;
   /** Height in cm. */
   heightCm?: number | null;
+  /** Currently suspended (red tag, shown as unavailable). */
+  suspension?: OppositionSuspension;
+  /** Under warning (diffidato): one more yellow means a ban. Still available. */
+  diffida?: boolean;
 }
 
 /** Named scouted XI (recent game or combined). */

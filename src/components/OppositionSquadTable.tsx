@@ -18,6 +18,9 @@ import { openOppositionSquadPdf } from '../utils/oppositionSquadPdf';
 import { formatDateOfBirth, squadHasDateOfBirth } from '../utils/dateOfBirth';
 import { isPrimavera2TeamId } from '../data/opposition';
 import type { MostSubRow } from '../utils/mostSubs';
+import { activeSuspension } from '../utils/availability';
+import { todayIsoDate } from '../data/opposition';
+import { DiffidaTag, SuspensionTag } from './AvailabilityTags';
 
 interface OppositionSquadTableProps {
   players: OppositionSquadPlayer[];
@@ -76,6 +79,7 @@ export default function OppositionSquadTable({
   const hideShirtNumbers = Boolean(teamId && isPrimavera2TeamId(teamId));
   const showDob = squadHasDateOfBirth(players);
   const ordered = sortOppositionSquadByDepth(players);
+  const today = todayIsoDate();
 
   const downloadPdf = (pdfLocale: Locale) => {
     openOppositionSquadPdf(
@@ -134,7 +138,18 @@ export default function OppositionSquadTable({
                   {p.number != null ? p.number : '—'}
                 </td>
               )}
-              <td className="opposition-squad-name">{p.name}</td>
+              <td className="opposition-squad-name">
+                {(() => {
+                  const suspension = activeSuspension(p, today);
+                  return (
+                    <>
+                      <span className={suspension ? 'squad-name-suspended' : undefined}>{p.name}</span>
+                      {suspension ? <SuspensionTag suspension={suspension} /> : null}
+                      {!suspension && p.diffida ? <DiffidaTag /> : null}
+                    </>
+                  );
+                })()}
+              </td>
               <td>
                 {teamId === 'porto'
                   ? localizePdfPosition(p.position, locale)

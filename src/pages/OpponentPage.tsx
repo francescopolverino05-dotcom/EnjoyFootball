@@ -1,5 +1,6 @@
 import { computeMostSubs, withSquadRoles } from '../utils/mostSubs';
 import { localizePdfPosition } from '../i18n/positions';
+import { activeSuspension, suspensionTooltip } from '../utils/availability';
 import { parseSubs } from '../utils/parseSubs';
 import { applyPrimavera2PitchNumbers } from '../utils/primavera2Shirts';
 import SetPiecesPanel from '../components/SetPiecesPanel';
@@ -125,6 +126,12 @@ export default function OpponentPage() {
       : f.players,
     subs: parseSubs(typeof f.notes === 'string' ? f.notes : f.notes?.en, f.players, opponent.squad),
   }));
+  const unavailable = opponent.squad.flatMap((p) => {
+    const s = activeSuspension(p, today);
+    return s
+      ? [{ name: p.name, matches: s.matches, through: s.through, tooltip: suspensionTooltip(s, locale) || undefined }]
+      : [];
+  });
   const prependMostLikely =
     scoutedPitches.length > 0 &&
     opponent.starters.length > 0 &&
@@ -140,6 +147,7 @@ export default function OpponentPage() {
               players: isPrimavera2TeamId(opponent.id)
                 ? applyPrimavera2PitchNumbers(opponent.starters, opponent.formationSystem, opponent.id)
                 : opponent.starters,
+              unavailable,
             },
             ...scoutedPitches,
           ]
@@ -159,6 +167,7 @@ export default function OpponentPage() {
                 ? applyPrimavera2PitchNumbers(raw, system, opponent.id)
                 : raw;
             })(),
+            ...(useScoutedStarters ? { unavailable } : {}),
           };
         });
   const firstLeg = selectedMatch?.firstLegSlug
