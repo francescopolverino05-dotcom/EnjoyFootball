@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-17_giovedi-2-latina",
+  "slug": "2026-12-17_giovedi-2-latina",
+  "date": "2026-12-17",
+  "title": {
+    "en": "Giovedì (-2 Latina)",
+    "it": "Giovedì (-2 Latina)"
+  },
+  "focus": {
+    "en": "Activation + possession + 11v8 attack focus vs Latina",
+    "it": "Attivazione + possesso + 11v8 focus attacco vs Latina"
+  },
+  "sessionType": "activation",
+  "startTime": "09:00",
+  "endTime": "11:00",
+  "status": "published",
+  "notes": {
+    "en": "Videos hosted on Vimeo — run npm run sync-vimeo -- --training 2026-12-17_giovedi-2-latina",
+    "it": "Video su Vimeo — esegui npm run sync-vimeo -- --training 2026-12-17_giovedi-2-latina"
+  },
+  "video": {
+    "parts": [
+      {
+        "id": "vimeo-1256207508",
+        "title": {
+          "en": "attivazione tecnica",
+          "it": "attivazione tecnica"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256207508/74531457e4",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1256204776",
+        "title": {
+          "en": "11v 8 attack focus (latina) v. Mezzala esce su terzino",
+          "it": "11v 8 attack focus (latina) v. Mezzala esce su terzino"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256204776/f0ad4d91e8",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1256204777",
+        "title": {
+          "en": "11v 8 attack focus (latina) v. quinto esce su terzino.008",
+          "it": "11v 8 attack focus (latina) v. quinto esce su terzino.008"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256204777/6801dae432",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1256204767",
+        "title": {
+          "en": "posssesso",
+          "it": "posssesso"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256204767/d8a03231c2",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1256204775",
+        "title": {
+          "en": "11v 8 attack focus (latina) v. pensiero libero",
+          "it": "11v 8 attack focus (latina) v. pensiero libero"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256204775/b367a40bb6",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      }
+    ],
+    "fullSession": "https://vimeo.com/1256204767/d8a03231c2",
+    "notes": {
+      "en": "Session recordings on Vimeo (5 videos).",
+      "it": "Registrazioni sessione su Vimeo (5 video)."
+    }
+  },
+  "clips": [],
+  "analysisVideos": [],
+  "goalkeepers": {
+    "clips": [],
+    "analysisVideos": [],
+    "video": {
+      "parts": []
+    }
+  },
+  "trainingDesign": [],
+  "vimeo": {
+    "folderId": "31745118",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31745118",
+    "lastSyncedAt": "2026-12-17T15:59:34.179Z"
+  }
+}
