@@ -1,0 +1,79 @@
+{
+  "id": "2026-12-18_venerdi-1-latina",
+  "slug": "2026-12-18_venerdi-1-latina",
+  "date": "2026-12-18",
+  "title": {
+    "en": "Venerdì (-1 Latina)",
+    "it": "Venerdì (-1 Latina)"
+  },
+  "focus": {
+    "en": "Match-day eve: offensive/defensive movements + set pieces vs Latina",
+    "it": "Vigilia: movimenti offensivi e difensivi + piazzati vs Latina"
+  },
+  "sessionType": "match-practice",
+  "startTime": "09:00",
+  "endTime": "11:00",
+  "status": "published",
+  "notes": {
+    "en": "Videos hosted on Vimeo — run npm run sync-vimeo -- --training 2026-12-18_venerdi-1-latina",
+    "it": "Video su Vimeo — esegui npm run sync-vimeo -- --training 2026-12-18_venerdi-1-latina"
+  },
+  "video": {
+    "parts": [
+      {
+        "id": "vimeo-1256521782",
+        "title": {
+          "en": "Movimenti Offensivi e Difensivi",
+          "it": "Movimenti Offensivi e Difensivi"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256521782/5b5a2e2dbc",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      }
+    ],
+    "fullSession": "https://vimeo.com/1256521782/5b5a2e2dbc",
+    "notes": {
+      "en": "Session recordings on Vimeo (1 videos).",
+      "it": "Registrazioni sessione su Vimeo (1 video)."
+    }
+  },
+  "clips": [],
+  "analysisVideos": [],
+  "goalkeepers": {
+    "clips": [],
+    "analysisVideos": [],
+    "video": {
+      "parts": []
+    }
+  },
+  "trainingDesign": [],
+  "vimeo": {
+    "folderId": "31758537",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31758537",
+    "lastSyncedAt": "2026-12-18T16:03:40.898Z"
+  },
+  "setPieces": {
+    "parts": [
+      {
+        "id": "vimeo-1256521781",
+        "title": {
+          "en": "Piazzati Offensivi",
+          "it": "Piazzati Offensivi"
+        },
+        "videoFile": "https://vimeo.com/1256521781/69e1291505",
+        "tags": [
+          "vimeo",
+          "training",
+          "set-pieces"
+        ]
+      }
+    ]
+  }
+}
