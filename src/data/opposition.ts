@@ -5648,16 +5648,16 @@ const latinaReferenceMatches = [
 
 const latinaStudioReports = [
   {
-    id: 'latina-studio-report-2026-12-17',
+    id: 'latina-studio-report-v5',
     title: {
-      en: 'Team Studio Latina',
-      it: 'Team Studio Latina',
+      en: 'Team Studio Latina V5',
+      it: 'Team Studio Latina V5',
     },
     description: {
-      en: 'Opposition studio report (Avversari → Studio Report). Updated cut 17 Dec 2026.',
-      it: 'Studio report avversario (Avversari → Studio Report). Versione aggiornata 17 dic 2026.',
+      en: 'Opposition studio report (Avversari → Studio Report).',
+      it: 'Studio report avversario (Avversari → Studio Report).',
     },
-    videoFile: 'https://vimeo.com/1255604762/975182d783',
+    videoFile: 'https://vimeo.com/1256477334/8801de2b5f',
     tags: ['vimeo', 'opposition', 'studio-report'],
   },
 ];
