@@ -36,13 +36,54 @@
     "colorClass": "u19",
     "logo": "napoli-logo.png"
   },
-  "score": null,
-  "goals": [],
+  "score": {
+    "home": 1,
+    "away": 4
+  },
+  "goals": [
+    {
+      "minute": 2,
+      "scorer": "Melnyk",
+      "teamId": "u19"
+    },
+    {
+      "minute": 9,
+      "scorer": "Traunini (pen)",
+      "teamId": "latina"
+    },
+    {
+      "minute": 56,
+      "scorer": "Chiummariello (pen)",
+      "teamId": "u19"
+    },
+    {
+      "minute": 71,
+      "scorer": "Favicchio (pen)",
+      "teamId": "u19"
+    },
+    {
+      "minute": 90,
+      "scorer": "Anic",
+      "teamId": "u19"
+    }
+  ],
   "timeline": [],
   "formations": [],
   "dynamics": [],
   "teamStats": [],
   "goalkeepers": [],
   "clips": [],
-  "analysisVideos": []
+  "analysisVideos": [],
+  "vimeo": {
+    "folderId": "31767583",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31767583",
+    "lastSyncedAt": "2026-12-19T18:34:00.596Z"
+  },
+  "video": {
+    "fullMatch": "https://vimeo.com/1256742259/db384074a7",
+    "notes": {
+      "en": "Full match hosted on Vimeo.",
+      "it": "Partita intera su Vimeo."
+    }
+  }
 }
