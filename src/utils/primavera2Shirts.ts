@@ -120,6 +120,19 @@ export const PRIMAVERA2_TEAM_POSITION_SHIRT: Record<string, Record<string, numbe
     RCM: 10,
     RST: 11,
   },
+  cosenza: {
+    GK: 1,
+    LWB: 7,
+    LCB: 2,
+    CCB: 6,
+    RCB: 5,
+    RWB: 3,
+    LCM: 8,
+    CDM: 4,
+    RCM: 11,
+    LST: 10,
+    RST: 9,
+  },
 };
 
 /**
