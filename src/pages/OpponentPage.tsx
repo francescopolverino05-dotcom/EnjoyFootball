@@ -365,7 +365,7 @@ export default function OpponentPage() {
               </table>
             )}
             <div className="section-title">{t('oppositionSquad')}</div>
-            {opponent.squad.length === 0 ? (
+            {opponent.squad.length === 0 && !opponent.squadDepth ? (
               <p className="home-empty">{t('oppositionSquadEmpty')}</p>
             ) : (
               <OppositionSquadTable
@@ -374,6 +374,7 @@ export default function OpponentPage() {
                 teamId={opponent.id}
                 depth={opponent.squadDepth}
                 mostSubs={mostSubs}
+                recentFormations={opponent.scoutedFormations}
               />
             )}
           </div>

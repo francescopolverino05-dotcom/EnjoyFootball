@@ -1,5 +1,6 @@
 import {
   squadDepthMatchCount,
+  type OppositionScoutedFormation,
   type OppositionSquadDepth,
   type OppositionSquadPlayer,
 } from '../types/opposition';
@@ -31,6 +32,8 @@ interface OppositionSquadTableProps {
   depth?: OppositionSquadDepth;
   /** Most frequent substitutes (shown as a PDF section). */
   mostSubs?: MostSubRow[];
+  /** Recent scouted formations (first 3 shown on page 1 of the PDF). */
+  recentFormations?: OppositionScoutedFormation[];
 }
 
 function cell(value: string | number | null | undefined): string {
@@ -74,6 +77,7 @@ export default function OppositionSquadTable({
   teamId,
   depth,
   mostSubs,
+  recentFormations,
 }: OppositionSquadTableProps) {
   const { t, locale } = useLanguage();
   const hideShirtNumbers = Boolean(teamId && isPrimavera2TeamId(teamId));
@@ -90,6 +94,7 @@ export default function OppositionSquadTable({
         locale: pdfLocale,
         ...(depth && teamId ? { depth, teamId } : {}),
         mostSubs,
+        recentFormations,
         hideShirtNumbers: Boolean(teamId && isPrimavera2TeamId(teamId)),
         positionShirtsOnDepth: Boolean(teamId && isPrimavera2TeamId(teamId)),
       }
@@ -117,6 +122,9 @@ export default function OppositionSquadTable({
           </button>
         </div>
       </div>
+      {players.length === 0 ? (
+        <p className="home-empty">{t('oppositionSquadEmpty')}</p>
+      ) : (
       <table className={`opposition-squad-table${hideShirtNumbers ? ' no-shirt-numbers' : ''}`}>
         <thead>
           <tr>
@@ -170,6 +178,7 @@ export default function OppositionSquadTable({
           ))}
         </tbody>
       </table>
+      )}
     </div>
   );
 }

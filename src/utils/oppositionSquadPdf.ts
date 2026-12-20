@@ -1,4 +1,5 @@
 import type {
+  OppositionScoutedFormation,
   OppositionSquadDepth,
   OppositionSquadPlayer,
 } from '../types/opposition';
@@ -7,10 +8,10 @@ import {
   localizePreferredFoot,
   sortOppositionSquadByDepth,
 } from '../i18n/positions';
-import type { Locale } from '../i18n/translations';
+import { localize, type Locale } from '../i18n/translations';
 import { withGoalkeeperInSystem } from './formationSystem';
 import type { MostSubRow } from './mostSubs';
-import { shirtNumberForPrimavera2Role } from './primavera2Shirts';
+import { applyPrimavera2PitchNumbers, shirtNumberForPrimavera2Role } from './primavera2Shirts';
 import { splitSquadListName } from './playerNameFormat';
 import { birthYearOfPlayer } from './squadBirthYear';
 import blankPitch from '../assets/blank-pitch.png?inline';
@@ -126,14 +127,8 @@ function renderDepthSection(
     })
     .join('\n');
 
-  const note = labels.depthNote
-    ? `<p class="depth-note">${esc(labels.depthNote)}</p>`
-    : '';
-
   return `
   <section class="depth-section">
-    <h2>${esc(labels.depthTitle)}</h2>
-    ${note}
     <div class="pitch-card">
       <div class="pitch-header">${esc(labels.depthPitchTitle)} (${esc(withGoalkeeperInSystem(depth.system))})</div>
       <div class="pitch">
@@ -185,7 +180,7 @@ function renderSubsSection(
     )
     .join('\n');
   return `
-  <section class="subs-section">
+  <section class="subs-section${rows.length > 10 ? ' subs-many' : ''}">
     <h2>${esc(labels.subsTitle)}</h2>
     <table>
       <thead>
@@ -236,6 +231,101 @@ export interface OppositionSquadPdfOptions {
   hideShirtNumbers?: boolean;
   /** Primavera 2: number depth-pitch tokens by position map, not squad shirts. */
   positionShirtsOnDepth?: boolean;
+  /** Recent scouted formations (first 3 populate the 3 right-hand vertical pitches on page 1). */
+  recentFormations?: OppositionScoutedFormation[];
+}
+
+const MONTH_MAP: Record<string, string> = {
+  jan: '01', gen: '01', feb: '02', mar: '03', apr: '04', may: '05', mag: '05',
+  jun: '06', giu: '06', jul: '07', lug: '07', aug: '08', ago: '08',
+  sep: '09', set: '09', oct: '10', ott: '10', nov: '11', dec: '12', dic: '12',
+};
+
+function extractShortDate(notes: OppositionScoutedFormation['notes'], locale: Locale): string | null {
+  const text = notes ? localize(notes, locale) : '';
+  if (!text) return null;
+  const slash = text.match(/\b(\d{1,2})\/(\d{1,2})(?:\/\d{2,4})?\b/);
+  if (slash) return `${slash[1].padStart(2, '0')}/${slash[2].padStart(2, '0')}`;
+  const named = text.match(/\b(\d{1,2})\s+([A-Za-zÀ-ÿ]{3})[A-Za-zÀ-ÿ]*\s+20\d{2}\b/);
+  if (named) {
+    const mm = MONTH_MAP[named[2].toLowerCase()];
+    if (mm) return `${named[1].padStart(2, '0')}/${mm}`;
+  }
+  return null;
+}
+
+function clampMiniLeft(left: string): string {
+  const pct = parseFloat(left);
+  if (!Number.isFinite(pct)) return left;
+  const clamped = Math.max(14, Math.min(86, pct));
+  return `${clamped}%`;
+}
+
+function renderMiniFormationCard(
+  formation: OppositionScoutedFormation,
+  teamId: string,
+  locale: Locale,
+  positionShirtsOnDepth: boolean
+): string {
+  const rawPlayers = positionShirtsOnDepth
+    ? applyPrimavera2PitchNumbers(formation.players, formation.system, teamId)
+    : formation.players;
+  const placed = rawPlayers.filter((p) => !p.positionUnknown);
+  if (placed.length === 0) return '';
+  const colors = playerDotColor(teamId);
+  const label = localize(formation.label, locale);
+  const dateStr = extractShortDate(formation.notes, locale);
+  const sys = formation.system.trim() ? withGoalkeeperInSystem(formation.system) : '';
+  const meta = [dateStr, sys].filter(Boolean).join(' · ');
+
+  const tokens = placed
+    .map((p) => {
+      const topStyle = p.top ? `top:${esc(p.top)};` : p.bottom ? `bottom:${esc(p.bottom)};` : 'top:50%;';
+      const leftStyle = `left:${esc(clampMiniLeft(p.left))};`;
+      const num = p.number != null && p.number > 0 ? esc(String(p.number)) : '';
+      const dotStyle = p.isGk
+        ? 'background:#f59e0b;border-color:#0f172a;color:#0f172a;'
+        : `background:${colors.fill};border-color:${colors.border};color:${colors.text};`;
+      return `<div class="mini-player${p.isGk ? ' is-gk' : ''}" style="${topStyle}${leftStyle}">
+        <div class="mini-dot" style="${dotStyle}">${num}</div>
+        <div class="mini-name">${esc(p.name)}</div>
+      </div>`;
+    })
+    .join('');
+
+  return `<div class="mini-form-card">
+    <div class="mini-form-header">
+      <span class="mini-form-title">${esc(label)}</span>
+      ${meta ? `<span class="mini-form-meta">${esc(meta)}</span>` : ''}
+    </div>
+    <div class="mini-pitch">
+      <div class="mini-center-line"></div>
+      <div class="mini-center-circle"></div>
+      <div class="mini-box top"></div>
+      <div class="mini-box bottom"></div>
+      ${tokens}
+    </div>
+  </div>`;
+}
+
+
+/** Open vertical pitch drawn to the page-2 slot size (74 × 77 mm) so markings stay in proportion. */
+function openPitchSvg(): string {
+  const W = 74, H = 77, s = 'stroke="#1f2937" stroke-width="0.35" fill="none"';
+  const pbW = 44, pbD = 12.5, gaW = 20, gaD = 4.2, cx = W / 2;
+  const box = (y: number, d: number, w: number) => `<rect x="${cx - w / 2}" y="${y}" width="${w}" height="${d}" ${s}/>`;
+  return `<svg class="open-pitch" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" ${s}/>
+    <line x1="0.5" y1="${H / 2}" x2="${W - 0.5}" y2="${H / 2}" ${s}/>
+    <circle cx="${cx}" cy="${H / 2}" r="6.5" ${s}/>
+    <circle cx="${cx}" cy="${H / 2}" r="0.45" fill="#1f2937"/>
+    ${box(0.5, pbD, pbW)}${box(0.5, gaD, gaW)}
+    ${box(H - 0.5 - pbD, pbD, pbW)}${box(H - 0.5 - gaD, gaD, gaW)}
+    <circle cx="${cx}" cy="${0.5 + 8.5}" r="0.45" fill="#1f2937"/>
+    <circle cx="${cx}" cy="${H - 0.5 - 8.5}" r="0.45" fill="#1f2937"/>
+    <path d="M ${cx - 5.2} ${0.5 + pbD} A 6.5 6.5 0 0 0 ${cx + 5.2} ${0.5 + pbD}" ${s}/>
+    <path d="M ${cx - 5.2} ${H - 0.5 - pbD} A 6.5 6.5 0 0 1 ${cx + 5.2} ${H - 0.5 - pbD}" ${s}/>
+  </svg>`;
 }
 
 /** Opens a print-ready squad sheet (browser “Save as PDF”). */
@@ -265,7 +355,9 @@ export function buildOppositionSquadPdfHtml(
   options?: OppositionSquadPdfOptions
 ): string {
   const locale = options?.locale ?? 'en';
-  const yearColHeader = locale === 'it' ? 'Anno' : 'Year of birth';
+  const yearColHeader = locale === 'it' ? 'Anno' : 'Yr';
+  const heightColHeader = locale === 'it' ? 'Alt.' : 'Ht';
+  const page2Title = locale === 'it' ? 'Rosa' : 'Squad';
   const showYear = players.some((p) => birthYearOfPlayer(p) != null);
   const rowList = sortOppositionSquadByDepth(
     withSubRoleFallback(players, options?.mostSubs ?? [])
@@ -281,7 +373,7 @@ export function buildOppositionSquadPdfHtml(
         : '';
       return `<tr>
         ${numCell}
-        <td class="name">${squadListNameHtml(p.name, players, options?.teamId ?? '')}</td>
+        <td class="name">${squadListNameHtml(p.name, players, options?.teamId ?? '')}${p.diffida ? ` <span class="pdf-diffida">${locale === 'it' ? 'Diff.' : 'Warn'}</span>` : ''}</td>
         <td class="role">${esc(localizePdfPosition(p.position, locale))}</td>
         ${dobCell}
         <td class="meta">${esc(height)}</td>
@@ -291,11 +383,13 @@ export function buildOppositionSquadPdfHtml(
   // Page 2 must always hold the full squad on ONE page (v5 two-page layout):
   // up to SQUAD_FULL_ROWS keep the original density, then tighter rows, then two columns.
   const squadDensity: 'normal' | 'compact' | 'two-col' =
-    rowList.length <= SQUAD_FULL_ROWS
-      ? 'normal'
-      : rowList.length <= SQUAD_COMPACT_ROWS
-        ? 'compact'
-        : 'two-col';
+    options?.depth && options.teamId
+      ? 'two-col'
+      : rowList.length <= SQUAD_FULL_ROWS
+        ? 'normal'
+        : rowList.length <= SQUAD_COMPACT_ROWS
+          ? 'compact'
+          : 'two-col';
   const rows = rowList.join('\n');
   const half = Math.ceil(rowList.length / 2);
   const rowsLeft = rowList.slice(0, half).join('\n');
@@ -307,7 +401,7 @@ export function buildOppositionSquadPdfHtml(
           <th>${esc(labels.colPlayer)}</th>
           <th>${esc(labels.colRole)}</th>
           ${showYear ? `<th class="dob">${esc(yearColHeader)}</th>` : ''}
-          <th>${esc(labels.colHeight)}</th>
+          <th>${esc(heightColHeader)}</th>
           <th>${esc(labels.colFoot)}</th>
         </tr>
       </thead>`;
@@ -349,6 +443,25 @@ export function buildOppositionSquadPdfHtml(
     locale,
     depthHtml ? PAGE1_SUBS_CAP : undefined
   );
+  const recentTop3 = (options?.recentFormations ?? []).slice(0, 3);
+  const drawSlotsHtml = [0, 1, 2]
+    .map((idx) => {
+      const f = recentTop3[idx];
+      const card =
+        f && options?.teamId
+          ? renderMiniFormationCard(
+              f,
+              options.teamId,
+              locale,
+              options.positionShirtsOnDepth === true
+            )
+          : '';
+      return card
+        ? `<div class="draw-slot">${card}</div>`
+        : `<div class="draw-slot"><img src="${blankPitch}" alt="" /></div>`;
+    })
+    .join('\n    ');
+
 
   return `<!DOCTYPE html>
 <html lang="${locale === 'it' ? 'it' : 'en'}">
@@ -584,10 +697,114 @@ export function buildOppositionSquadPdfHtml(
     .top-left { grid-column: 1; grid-row: 2 / 4; max-width: none; flex: none; min-height: 0; margin-right: 4mm; }
     .top-right { grid-column: 2; grid-row: 2; max-width: none; flex: none; align-self: stretch; overflow: hidden; }
     .draw-row { display: contents; }
-    .draw-row img { width: 63mm; height: 84mm; display: block; }
-    .draw-row img:nth-child(1) { grid-column: 3; grid-row: 2; }
-    .draw-row img:nth-child(2) { grid-column: 2; grid-row: 3; }
-    .draw-row img:nth-child(3) { grid-column: 3; grid-row: 3; }
+    .draw-row .draw-slot { width: 63mm; height: 84mm; overflow: hidden; }
+    .draw-row .draw-slot > img { width: 63mm; height: 84mm; display: block; }
+    .draw-row .draw-slot:nth-child(1) { grid-column: 3; grid-row: 2; }
+    .draw-row .draw-slot:nth-child(2) { grid-column: 2; grid-row: 3; }
+    .draw-row .draw-slot:nth-child(3) { grid-column: 3; grid-row: 3; }
+    .mini-form-card {
+      width: 63mm;
+      height: 84mm;
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .mini-form-header {
+      flex: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 4px;
+      padding: 3px 6px;
+      background: #f8fafc;
+      border-bottom: 1px solid #e2e8f0;
+      color: #0f172a;
+      line-height: 1.15;
+    }
+    .mini-form-title {
+      font-size: 7pt;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .mini-form-meta {
+      font-size: 6pt;
+      font-weight: 600;
+      color: #475569;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .mini-pitch {
+      position: relative;
+      flex: 1 1 auto;
+      min-height: 0;
+      background: linear-gradient(180deg, #1f7a3a 0%, #176530 100%);
+      overflow: hidden;
+    }
+    .mini-center-line {
+      position: absolute;
+      left: 0; right: 0; top: 50%;
+      height: 1px;
+      background: rgba(255,255,255,0.45);
+    }
+    .mini-center-circle {
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 34px; height: 34px;
+      margin: -17px 0 0 -17px;
+      border: 1px solid rgba(255,255,255,0.45);
+      border-radius: 50%;
+    }
+    .mini-box {
+      position: absolute;
+      left: 50%;
+      width: 44%;
+      height: 15%;
+      margin-left: -22%;
+      border: 1px solid rgba(255,255,255,0.4);
+    }
+    .mini-box.top { top: 0; border-top: none; }
+    .mini-box.bottom { bottom: 0; border-bottom: none; }
+    .mini-player {
+      position: absolute;
+      transform: translate(-50%, -50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1.5px;
+      z-index: 2;
+    }
+    .mini-player.is-gk { z-index: 3; }
+    .mini-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 1.5px solid #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 6pt;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .mini-name {
+      font-size: 5.3pt;
+      font-weight: 700;
+      color: #0f172a;
+      background: rgba(255,255,255,0.93);
+      border: 0.5px solid rgba(15,23,42,0.16);
+      border-radius: 2px;
+      padding: 0.5px 2.5px;
+      line-height: 1.15;
+      white-space: nowrap;
+      max-width: 15.5mm;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
     .top-right .subs-section h2 { font-size: 11pt; margin-bottom: 2px; }
     .top-right .subs-section th, .top-right .subs-section td { padding: 3.6px 3px; font-size: 8.5pt; line-height: 1.2; }
     .top-right .subs-section td.role { font-size: 7.5pt; }
@@ -654,6 +871,129 @@ export function buildOppositionSquadPdfHtml(
     .squad-two-col.squad-no-num.has-dob th:nth-child(3), .squad-two-col.squad-no-num.has-dob td:nth-child(3) { width: 18%; text-align: left; }
     .squad-two-col.squad-no-num.has-dob th:nth-child(4), .squad-two-col.squad-no-num.has-dob td:nth-child(4) { width: 16%; text-align: left; }
     .squad-two-col.squad-no-num.has-dob th:nth-child(5), .squad-two-col.squad-no-num.has-dob td:nth-child(5) { width: 16%; text-align: left; }
+    /* Page 2 with 3 open vertical pitches at the bottom (A4 landscape, single-page fit) */
+    .squad-section.has-open-pitches {
+      display: flex;
+      flex-direction: column;
+      height: 190mm;
+      overflow: hidden;
+    }
+    .squad-section.has-open-pitches header {
+      flex: none;
+      margin-bottom: 3px;
+    }
+    .squad-section.has-open-pitches header h1 {
+      font-size: 13.5pt;
+    }
+    .squad-section.has-open-pitches header .meta-line {
+      font-size: 8pt;
+    }
+    .squad-section.has-open-pitches .squad-cols {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow: hidden;
+      column-gap: 6mm;
+    }
+    .squad-section.has-open-pitches table {
+      margin-top: 0;
+    }
+    .squad-section.has-open-pitches th {
+      font-size: 6.5pt;
+      padding: 2px 4px;
+    }
+    .squad-section.has-open-pitches td {
+      font-size: 7.8pt;
+      padding: 1.55px 4px;
+      line-height: 1.15;
+    }
+    .squad-section.has-open-pitches.squad-dense td {
+      font-size: 7.3pt;
+      padding: 1.1px 4px;
+      line-height: 1.1;
+    }
+    .squad-section.has-open-pitches .role {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(1),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(1) { width: 34%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(2),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(2) { width: 29%; text-align: center; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(3),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(3) { width: 10%; text-align: center; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(4),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(4) { width: 14%; text-align: left; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(5),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(5) { width: 13%; text-align: left; }
+    .pdf-diffida {
+      display: inline-block;
+      margin-left: 3px;
+      padding: 0 3px;
+      border-radius: 2px;
+      background: #fef3c7;
+      border: 0.5px solid #d97706;
+      color: #92400e;
+      font-size: 6pt;
+      font-weight: 700;
+      vertical-align: middle;
+    }
+    .page2-pitches {
+      flex: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 6mm;
+      margin-top: 3mm;
+      height: 78mm;
+    }
+    .page2-pitches img {
+      display: block;
+      height: 78mm;
+      width: auto;
+      max-width: calc((100% - 12mm) / 3);
+      object-fit: contain;
+    }
+    /* Page 2 bigger names + pitches that fill the remaining height */
+    .squad-section.has-open-pitches header h1 { font-size: 15pt; }
+    .squad-section.has-open-pitches .squad-cols { flex: none; }
+    .squad-section.has-open-pitches th { font-size: 7.5pt; padding: 2.5px 5px; }
+    .squad-section.has-open-pitches td { font-size: 9.6pt; padding: 2.6px 5px; line-height: 1.2; }
+    .squad-section.has-open-pitches.squad-dense td { font-size: 8.8pt; padding: 1.6px 5px; line-height: 1.15; }
+    .squad-section.has-open-pitches td.name { font-size: 10.2pt; }
+    .squad-section.has-open-pitches.squad-dense td.name { font-size: 9.3pt; }
+    .squad-section.has-open-pitches .pdf-diffida { font-size: 7pt; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(1),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(1) { width: 33%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(2),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(2) { width: 32%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(3),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(3) { width: 9%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(4),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(4) { width: 12%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(5),
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(5) { width: 14%; }
+    .squad-section.has-open-pitches .name, .squad-section.has-open-pitches .role { white-space: normal; overflow: visible; text-overflow: clip; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(1), .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(1) { width: 38%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(2), .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(2) { width: 29%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(3), .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(3) { width: 8%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(4), .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(4) { width: 11%; }
+    .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob td:nth-child(5), .squad-section.has-open-pitches.squad-two-col.squad-no-num.has-dob th:nth-child(5) { width: 14%; }
+    .page2-pitches { flex: 1 1 auto; min-height: 0; height: auto; margin-top: 4mm; justify-content: space-evenly; gap: 4mm; align-items: stretch; }
+    .page2-pitches img { height: 100%; max-height: 100%; width: auto; max-width: calc((100% - 8mm) / 3); object-fit: contain; }
+    .page2-pitches .open-pitch { display: block; width: 74mm; height: 100%; max-height: 100%; flex: none; }
+    .squad-section.has-open-pitches td:last-child, .squad-section.has-open-pitches th:last-child { padding-right: 8px; }
+    /* Page 1 most-subbed table: a little bigger to fill its quadrant (fits the 12-row cap) */
+    .page-1 .top-right .subs-section h2 { font-size: 13pt; margin-bottom: 4px; }
+    .page-1 .top-right .subs-section th { font-size: 6.8pt; padding: 3px 3px; }
+    .page-1 .top-right .subs-section td { font-size: 10pt; padding: 4.4px 3px; line-height: 1.2; }
+    .page-1 .top-right .subs-section td.role { font-size: 8.6pt; }
+    .page-1 .top-right .subs-section td.name { white-space: nowrap; }
+    .page-1 .top-right .subs-section th:nth-child(1), .page-1 .top-right .subs-section td:nth-child(1) { width: 31%; }
+    .page-1 .top-right .subs-section th:nth-child(2), .page-1 .top-right .subs-section td:nth-child(2) { width: 49%; }
+    .page-1 .top-right .subs-section th:nth-child(3), .page-1 .top-right .subs-section td:nth-child(3) { width: 20%; }
+    .page-1 .top-right .subs-section.subs-many td { font-size: 9.2pt; padding: 3.3px 3px; }
+    .page-1 .top-right .subs-section.subs-many td.role { font-size: 7.9pt; }
     @media print {
       body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
       .page-1, .depth-section { break-inside: avoid; page-break-inside: avoid; }
@@ -678,27 +1018,18 @@ export function buildOppositionSquadPdfHtml(
     ${subsHtml ? `<div class="top-right">${subsHtml}</div>` : ''}
   </div>
   <div class="draw-row">
-    <img src="${blankPitch}" alt="" />
-    <img src="${blankPitch}" alt="" />
-    <img src="${blankPitch}" alt="" />
+    ${drawSlotsHtml}
   </div>
-</div>
-  <section class="squad-section page-break${squadClass}">
+</div>${
+      rowList.length > 0
+        ? `
+  <section class="squad-section page-break has-open-pitches${rowList.length > 34 ? ' squad-dense' : ''}${squadClass}">
     <header>
       <p class="eyebrow">Enjoy Football</p>
-      <h1>${esc(teamName)} — ${esc(labels.title)}</h1>
-      <p class="meta-line">${esc(labels.generatedLabel)} ${esc(dateLine)}</p>
+      <h1>${esc(teamName)} — ${esc(page2Title)}</h1>
+      <p class="meta-line">${esc(dateLine)}</p>
     </header>
-    ${useColumns ? '<div class="squad-cols"><table>' : '<table>'}`
-      : `<header>
-    <p class="eyebrow">Enjoy Football</p>
-    <h1>${esc(teamName)} — ${esc(labels.title)}</h1>
-    <p class="meta-line">${esc(labels.generatedLabel)} ${esc(dateLine)}</p>
-  </header>
-  ${subsHtml}
-  <section class="squad-section${squadClass}">
-    ${useColumns ? '<div class="squad-cols"><table>' : '<table>'}`
-  }
+    ${useColumns ? '<div class="squad-cols"><table>' : '<table>'}
       ${theadHtml}
       <tbody>
         ${useColumns ? rowsLeft : rows}
@@ -713,7 +1044,36 @@ export function buildOppositionSquadPdfHtml(
     </table></div>`
         : ''
     }
-  </section>
+    <div class="page2-pitches">
+      ${openPitchSvg()}${openPitchSvg()}${openPitchSvg()}
+    </div>
+  </section>`
+        : ''
+    }`
+      : `<header>
+    <p class="eyebrow">Enjoy Football</p>
+    <h1>${esc(teamName)} — ${esc(labels.title)}</h1>
+    <p class="meta-line">${esc(labels.generatedLabel)} ${esc(dateLine)}</p>
+  </header>
+  ${subsHtml}
+  <section class="squad-section${squadClass}">
+    ${useColumns ? '<div class="squad-cols"><table>' : '<table>'}
+      ${theadHtml}
+      <tbody>
+        ${useColumns ? rowsLeft : rows}
+      </tbody>
+    </table>${
+      useColumns
+        ? `<table>
+      ${theadHtml}
+      <tbody>
+        ${rowsRight}
+      </tbody>
+    </table></div>`
+        : ''
+    }
+  </section>`
+  }
   <script>
     window.addEventListener('load', function () {
       setTimeout(function () { window.print(); }, 80);

@@ -2033,6 +2033,45 @@ if (cosenza) {
     { name: "Marco Popescu", position: 'RCM' },
     { name: "Filippo Tedeschi", position: 'LCM' },
   ];
+  /**
+   * 2026/27 call-ups squad (31 active players called up in Primavera 2 / Coppa Italia Primavera).
+   * Excludes 3 TM roster players never called up in 2026/27 (Brusco, Perri, De Salvatore),
+   * Giuseppe Sasso (left club 17/12/2026, free agent), and unidentified N. N. Cardinale (1 unused sub).
+   * Sources: official distinte MD9–MD13 + Transfermarkt 26/27. 01/01 TM placeholder DOBs omitted (birthYear kept).
+   */
+  cosenza.squad = [
+    { name: "Carmelo Rantuccio", position: "GK", isGk: true, birthYear: 2009, dateOfBirth: "2009-11-09" },
+    { name: "Giuseppe De Sensi", position: "GK", isGk: true, birthYear: 2009, dateOfBirth: "2009-05-15" },
+    { name: "Marco Rogano", position: "GK", isGk: true, birthYear: 2010, dateOfBirth: "2010-04-26" },
+    { name: "Daniel Sicilia", position: "GK", isGk: true, birthYear: 2011 },
+    { name: "Lucio Bonofiglio", position: "RCB", birthYear: 2007, dateOfBirth: "2007-05-17", heightCm: 184, preferredFoot: "Destro" },
+    { name: "Giuseppe Ziccarelli", position: "CCB", birthYear: 2009, dateOfBirth: "2009-03-07" },
+    { name: "Giuseppe Cuconato", position: "LCB", birthYear: 2009, dateOfBirth: "2009-02-23" },
+    { name: "Manuel Mazza", position: "LCB", birthYear: 2008, dateOfBirth: "2008-12-29", heightCm: 187, preferredFoot: "Ambidestro" },
+    { name: "Francesco Bettolino", position: "CB", birthYear: 2010 },
+    { name: "Andrea Baldino", position: "RWB", birthYear: 2009, dateOfBirth: "2009-01-21", heightCm: 176 },
+    { name: "Raffaele Carbone", position: "LWB", birthYear: 2009, dateOfBirth: "2009-07-12", preferredFoot: "Sinistro" },
+    { name: "Manuel Bartucci", position: "LWB", birthYear: 2009, dateOfBirth: "2009-10-12" },
+    { name: "Flavio Grosso", position: "LB", birthYear: 2009, dateOfBirth: "2009-02-11", heightCm: 183, preferredFoot: "Sinistro" },
+    { name: "Antonio Cotroneo", position: "CDM", birthYear: 2008, dateOfBirth: "2008-04-09" },
+    { name: "Pierfrancesco Castagna", position: "CDM", birthYear: 2008 },
+    { name: "Filippo Tedeschi", position: "LCM", birthYear: 2008, dateOfBirth: "2008-02-07" },
+    { name: "Daniele Caruso", position: "LCM", birthYear: 2009, dateOfBirth: "2009-04-04" },
+    { name: "Marco Popescu", position: "RCM", birthYear: 2008, dateOfBirth: "2008-04-07", heightCm: 179, preferredFoot: "Destro" },
+    { name: "Federico Scervino", position: "CM", birthYear: 2009, dateOfBirth: "2009-04-21" },
+    { name: "Adam Dirane", position: "CM", birthYear: 2009, dateOfBirth: "2009-08-10" },
+    { name: "Emanuele Tucci", position: "CM", birthYear: 2010, dateOfBirth: "2010-10-22" },
+    { name: "Francesco Innocentini", position: "LW", birthYear: 2008, dateOfBirth: "2008-03-10" },
+    { name: "Vincenzo De Lia", position: "RW", birthYear: 2008, dateOfBirth: "2008-10-28" },
+    { name: "Adolfo Mazzulla", position: "LST", birthYear: 2008, dateOfBirth: "2008-06-06", preferredFoot: "Sinistro" },
+    { name: "Michele Balsamo", position: "RST", birthYear: 2009, dateOfBirth: "2009-06-05", preferredFoot: "Destro" },
+    { name: "Davide Guarneri", position: "RST", birthYear: 2009, dateOfBirth: "2009-02-03", heightCm: 185 },
+    { name: "Antonio Grande", position: "LST", birthYear: 2009, diffida: true },
+    { name: "Noah Brian Lisi", position: "LST", birthYear: 2009, dateOfBirth: "2009-01-16" },
+    { name: "Leandro Angelo Marino", position: "ST", birthYear: 2009, dateOfBirth: "2009-01-11", preferredFoot: "Destro" },
+    { name: "Francesco Citrigno", position: "ST", birthYear: 2009, dateOfBirth: "2009-06-03", heightCm: 187 },
+    { name: "Filippo Selvaggi", position: "ST", birthYear: 2010, dateOfBirth: "2010-01-20" },
+  ];
 }
 
 /** Ascoli scouted XI — 4-3-3 with holding mid (sheet 15 Sep 2026). */
