@@ -5692,6 +5692,20 @@ const cosenzaReferenceMatches = [
     videoFile: 'https://vimeo.com/1256870771/d0d32dd006',
   },
   {
+    id: 'cosenza-ref-perugia',
+    title: {
+      en: 'Perugia vs Cosenza 1–1',
+      it: 'Perugia vs Cosenza 1–1',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 11',
+      it: 'Primavera 2 · Giornata 11',
+    },
+    score: '1–1',
+    date: '2026-12-05',
+    videoFile: 'https://vimeo.com/1256882138/0eb40a3578',
+  },
+  {
     id: 'cosenza-ref-palermo',
     title: {
       en: 'Palermo vs Cosenza 0–0',
@@ -6020,50 +6034,104 @@ attachReferencePack(
   ]
 );
 
+const ascoliReferenceMatches = [
+  {
+    id: 'ascoli-ref-spezia',
+    title: {
+      en: 'Ascoli vs Spezia',
+      it: 'Ascoli vs Spezia',
+    },
+    competition: {
+      en: 'Reference · First leg',
+      it: 'Riferimento · Andata',
+    },
+    videoFile: 'https://vimeo.com/1225049015/95b818e419',
+  },
+  {
+    id: 'ascoli-ref-bari',
+    title: {
+      en: 'Bari vs Ascoli',
+      it: 'Bari vs Ascoli',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 2',
+      it: 'Primavera 2 · Giornata 2',
+    },
+    videoFile: 'https://vimeo.com/1226442948/3870ec7bac',
+  },
+  {
+    id: 'ascoli-ref-salernitana',
+    title: {
+      en: 'Salernitana vs Ascoli 1–0',
+      it: 'Salernitana vs Ascoli 1–0',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 13',
+      it: 'Primavera 2 · Giornata 13',
+    },
+    score: '1–0',
+    date: '2026-12-19',
+    videoFile: 'https://vimeo.com/1256882261/5c32670f7e',
+  },
+];
+
+const ascoliStudioReports = [
+  {
+    id: 'ascoli-studio-report',
+    title: {
+      en: 'Studio Ascoli',
+      it: 'Studio Ascoli',
+    },
+    description: {
+      en: 'Opposition studio report (Avversari → Studio Report).',
+      it: 'Studio report avversario (Avversari → Studio Report).',
+    },
+    videoFile: 'https://vimeo.com/1228007586/b5ac126223',
+    tags: ['vimeo', 'opposition', 'studio-report'],
+  },
+];
+
 attachReferencePack(
   'ascoli',
   '2026-09-19_campionato-ascoli-vs-u19',
-  [
-    {
-      id: 'ascoli-ref-spezia',
-      title: {
-        en: 'Ascoli vs Spezia',
-        it: 'Ascoli vs Spezia',
-      },
-      competition: {
-        en: 'Reference · First leg',
-        it: 'Riferimento · Andata',
-      },
-      videoFile: 'https://vimeo.com/1225049015/95b818e419',
+  [...ascoliReferenceMatches],
+  [...ascoliStudioReports]
+);
+
+attachReferencePack(
+  'ascoli',
+  '2027-01-30_campionato-u19-vs-ascoli',
+  [...ascoliReferenceMatches],
+  [...ascoliStudioReports]
+);
+
+const salernitanaReferenceMatches = [
+  {
+    id: 'salernitana-ref-ascoli',
+    title: {
+      en: 'Salernitana vs Ascoli 1–0',
+      it: 'Salernitana vs Ascoli 1–0',
     },
-    {
-      id: 'ascoli-ref-bari',
-      title: {
-        en: 'Bari vs Ascoli',
-        it: 'Bari vs Ascoli',
-      },
-      competition: {
-        en: 'Primavera 2 · Matchday 2',
-        it: 'Primavera 2 · Giornata 2',
-      },
-      videoFile: 'https://vimeo.com/1226442948/3870ec7bac',
+    competition: {
+      en: 'Primavera 2 · Matchday 13',
+      it: 'Primavera 2 · Giornata 13',
     },
-  ],
-  [
-    {
-      id: 'ascoli-studio-report',
-      title: {
-        en: 'Studio Ascoli',
-        it: 'Studio Ascoli',
-      },
-      description: {
-        en: 'Opposition studio report (Avversari → Studio Report).',
-        it: 'Studio report avversario (Avversari → Studio Report).',
-      },
-      videoFile: 'https://vimeo.com/1228007586/b5ac126223',
-      tags: ['vimeo', 'opposition', 'studio-report'],
-    },
-  ]
+    score: '1–0',
+    date: '2026-12-19',
+    videoFile: 'https://vimeo.com/1256882261/5c32670f7e',
+  },
+];
+
+attachReferencePack(
+  'salernitana',
+  '2027-01-16_campionato-u19-vs-salernitana',
+  [...salernitanaReferenceMatches]
+);
+
+attachReferencePack(
+  'salernitana',
+  '2027-04-17_campionato-salernitana-vs-u19',
+  [...salernitanaReferenceMatches]
 );
 
 attachReferencePack('porto', '2026-11-04_uyl-porto-vs-u19', [
