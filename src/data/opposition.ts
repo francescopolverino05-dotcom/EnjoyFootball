@@ -6107,6 +6107,20 @@ attachReferencePack(
 
 const salernitanaReferenceMatches = [
   {
+    id: 'salernitana-ref-frosinone',
+    title: {
+      en: 'Frosinone vs Salernitana 1–1',
+      it: 'Frosinone vs Salernitana 1–1',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 12',
+      it: 'Primavera 2 · Giornata 12',
+    },
+    score: '1–1',
+    date: '2026-12-12',
+    videoFile: 'https://vimeo.com/1256883215/c7d3db0845',
+  },
+  {
     id: 'salernitana-ref-ascoli',
     title: {
       en: 'Salernitana vs Ascoli 1–0',
