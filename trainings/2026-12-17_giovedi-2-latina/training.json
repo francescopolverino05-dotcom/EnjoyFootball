@@ -104,6 +104,57 @@
           "training",
           "session"
         ]
+      },
+      {
+        "id": "vimeo-1256878980",
+        "title": {
+          "en": "Practice Match 1H",
+          "it": "Practice Match 1H"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256878980/e3cbe554d8",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1256878979",
+        "title": {
+          "en": "PArtitella 1H",
+          "it": "PArtitella 1H"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256878979/11ec1183a6",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
+      },
+      {
+        "id": "vimeo-1256878987",
+        "title": {
+          "en": "Partitella 2H",
+          "it": "Partitella 2H"
+        },
+        "description": {
+          "en": "Training session recording.",
+          "it": "Registrazione della sessione di allenamento."
+        },
+        "videoFile": "https://vimeo.com/1256878987/f330ca0e14",
+        "tags": [
+          "vimeo",
+          "training",
+          "session"
+        ]
       }
     ],
     "fullSession": "https://vimeo.com/1256204775/b367a40bb6",
@@ -125,6 +176,6 @@
   "vimeo": {
     "folderId": "31745118",
     "folderUrl": "https://vimeo.com/user/170593333/folder/31745118",
-    "lastSyncedAt": "2026-12-18T13:08:54.401Z"
+    "lastSyncedAt": "2026-12-20T19:15:59.385Z"
   }
 }

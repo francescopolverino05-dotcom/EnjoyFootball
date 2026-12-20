@@ -5676,6 +5676,49 @@ attachReferencePack(
   [...latinaStudioReports]
 );
 
+const cosenzaReferenceMatches = [
+  {
+    id: 'cosenza-ref-ascoli',
+    title: {
+      en: 'Cosenza vs Ascoli 1–1',
+      it: 'Cosenza vs Ascoli 1–1',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 10',
+      it: 'Primavera 2 · Giornata 10',
+    },
+    score: '1–1',
+    date: '2026-11-28',
+    videoFile: 'https://vimeo.com/1256870771/d0d32dd006',
+  },
+  {
+    id: 'cosenza-ref-palermo',
+    title: {
+      en: 'Palermo vs Cosenza 0–0',
+      it: 'Palermo vs Cosenza 0–0',
+    },
+    competition: {
+      en: 'Primavera 2 · Matchday 13',
+      it: 'Primavera 2 · Giornata 13',
+    },
+    score: '0–0',
+    date: '2026-12-19',
+    videoFile: 'https://vimeo.com/1256874401/6a9d182770',
+  },
+];
+
+attachReferencePack(
+  'cosenza',
+  '2027-01-09_campionato-cosenza-vs-u19',
+  [...cosenzaReferenceMatches]
+);
+
+attachReferencePack(
+  'cosenza',
+  '2027-04-03_campionato-u19-vs-cosenza',
+  [...cosenzaReferenceMatches]
+);
+
 const bariReferenceMatches = [
   {
     id: 'bari-ref-napoli',
