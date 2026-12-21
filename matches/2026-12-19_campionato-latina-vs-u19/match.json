@@ -43,16 +43,16 @@
   "goals": [
     {
       "minute": 2,
-      "scorer": "Melnyk",
+      "scorer": "Lieto",
       "teamId": "u19"
     },
     {
-      "minute": 9,
+      "minute": 8,
       "scorer": "Traunini (pen)",
       "teamId": "latina"
     },
     {
-      "minute": 56,
+      "minute": 57,
       "scorer": "Chiummariello (pen)",
       "teamId": "u19"
     },
@@ -62,15 +62,444 @@
       "teamId": "u19"
     },
     {
-      "minute": 90,
+      "minute": 89,
       "scorer": "Anic",
       "teamId": "u19"
     }
   ],
-  "timeline": [],
-  "formations": [],
+  "timeline": [
+    {
+      "minute": 1,
+      "label": {
+        "en": "Kick-off · Stadio Comunale \"D. Francioni\", Latina (14:30)",
+        "it": "Inizio · Stadio Comunale \"D. Francioni\", Latina (14:30)"
+      },
+      "type": "other",
+      "teamId": "latina",
+      "positionPercent": 1
+    },
+    {
+      "minute": 2,
+      "label": {
+        "en": "Goal Lieto (0–1)",
+        "it": "Gol Lieto (0–1)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 2
+    },
+    {
+      "minute": 8,
+      "label": {
+        "en": "Goal Traunini, pen (1–1)",
+        "it": "Gol Traunini, rigore (1–1)"
+      },
+      "type": "goal",
+      "teamId": "latina",
+      "positionPercent": 8
+    },
+    {
+      "minute": 47,
+      "label": {
+        "en": "Half-time 1–1 (+2)",
+        "it": "Intervallo 1–1 (+2)"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 49
+    },
+    {
+      "minute": 57,
+      "label": {
+        "en": "Goal Chiummariello, pen (1–2)",
+        "it": "Gol Chiummariello, rigore (1–2)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 60
+    },
+    {
+      "minute": 62,
+      "label": {
+        "en": "Liccardo (15) on / Lieto (5) off",
+        "it": "Liccardo (15) entra / Lieto (5) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 65
+    },
+    {
+      "minute": 65,
+      "label": {
+        "en": "Manè (19) on / Saviano (9) off",
+        "it": "Manè (19) entra / Saviano (9) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 68
+    },
+    {
+      "minute": 71,
+      "label": {
+        "en": "Goal Favicchio, pen (1–3)",
+        "it": "Gol Favicchio, rigore (1–3)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 75
+    },
+    {
+      "minute": 72,
+      "label": {
+        "en": "Rovetini (18) on / Esposito (7) off",
+        "it": "Rovetini (18) entra / Esposito (7) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 76
+    },
+    {
+      "minute": 72,
+      "label": {
+        "en": "Branchizio (14) on / Favicchio (11) off",
+        "it": "Branchizio (14) entra / Favicchio (11) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 76
+    },
+    {
+      "minute": 75,
+      "label": {
+        "en": "Grilanc (15) on / Troiano (10) off",
+        "it": "Grilanc (15) entra / Troiano (10) esce"
+      },
+      "type": "substitution",
+      "teamId": "latina",
+      "positionPercent": 79
+    },
+    {
+      "minute": 75,
+      "label": {
+        "en": "Modugno (21) on / Lo Bianco (11) off",
+        "it": "Modugno (21) entra / Lo Bianco (11) esce"
+      },
+      "type": "substitution",
+      "teamId": "latina",
+      "positionPercent": 79
+    },
+    {
+      "minute": 80,
+      "label": {
+        "en": "Anic (17) on / De Stefano (4) off",
+        "it": "Anic (17) entra / De Stefano (4) esce"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 84
+    },
+    {
+      "minute": 80,
+      "label": {
+        "en": "Cucchi (17) on / Lissoni (7) off",
+        "it": "Cucchi (17) entra / Lissoni (7) esce"
+      },
+      "type": "substitution",
+      "teamId": "latina",
+      "positionPercent": 84
+    },
+    {
+      "minute": 80,
+      "label": {
+        "en": "Meo (20) on / Ienco (4) off",
+        "it": "Meo (20) entra / Ienco (4) esce"
+      },
+      "type": "substitution",
+      "teamId": "latina",
+      "positionPercent": 84
+    },
+    {
+      "minute": 85,
+      "label": {
+        "en": "Baldacci (18) on / Saurini (8) off",
+        "it": "Baldacci (18) entra / Saurini (8) esce"
+      },
+      "type": "substitution",
+      "teamId": "latina",
+      "positionPercent": 89
+    },
+    {
+      "minute": 89,
+      "label": {
+        "en": "Goal Anic (1–4)",
+        "it": "Gol Anic (1–4)"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 94
+    },
+    {
+      "minute": 90,
+      "label": {
+        "en": "Full time 1–4 (90+5)",
+        "it": "Finale 1–4 (90+5)"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 95
+    }
+  ],
+  "formations": [
+    {
+      "teamId": "u19",
+      "label": {
+        "en": "Napoli Primavera",
+        "it": "Napoli Primavera"
+      },
+      "system": "4-3-3",
+      "players": [
+        {
+          "number": 1,
+          "name": "Spinelli",
+          "teamId": "u19",
+          "role": "GK",
+          "isGk": true,
+          "bottom": "10%",
+          "left": "50%"
+        },
+        {
+          "number": 2,
+          "name": "Zappalà",
+          "teamId": "u19",
+          "role": "RB",
+          "bottom": "26%",
+          "left": "85%"
+        },
+        {
+          "number": 5,
+          "name": "Lieto",
+          "teamId": "u19",
+          "role": "RCB",
+          "bottom": "22%",
+          "left": "62%"
+        },
+        {
+          "number": 6,
+          "name": "Marotta",
+          "teamId": "u19",
+          "role": "LCB",
+          "bottom": "22%",
+          "left": "38%"
+        },
+        {
+          "number": 3,
+          "name": "Melnyk",
+          "teamId": "u19",
+          "role": "LB",
+          "bottom": "26%",
+          "left": "15%"
+        },
+        {
+          "number": 4,
+          "name": "De Stefano",
+          "teamId": "u19",
+          "role": "RCM",
+          "bottom": "50%",
+          "left": "68%"
+        },
+        {
+          "number": 10,
+          "name": "Baridò",
+          "teamId": "u19",
+          "role": "CDM",
+          "bottom": "38%",
+          "left": "50%"
+        },
+        {
+          "number": 8,
+          "name": "Chiummariello",
+          "teamId": "u19",
+          "role": "LCM",
+          "bottom": "50%",
+          "left": "32%"
+        },
+        {
+          "number": 7,
+          "name": "Esposito",
+          "teamId": "u19",
+          "role": "RW",
+          "bottom": "68%",
+          "left": "85%"
+        },
+        {
+          "number": 9,
+          "name": "Saviano",
+          "teamId": "u19",
+          "role": "ST",
+          "bottom": "78%",
+          "left": "50%"
+        },
+        {
+          "number": 11,
+          "name": "Favicchio",
+          "teamId": "u19",
+          "role": "LW",
+          "bottom": "68%",
+          "left": "15%"
+        }
+      ]
+    },
+    {
+      "teamId": "latina",
+      "label": {
+        "en": "Latina",
+        "it": "Latina"
+      },
+      "system": "5-3-2",
+      "players": [
+        {
+          "number": 1,
+          "name": "Giora",
+          "teamId": "latina",
+          "role": "GK",
+          "isGk": true,
+          "top": "8%",
+          "left": "50%"
+        },
+        {
+          "number": 7,
+          "name": "Lissoni",
+          "teamId": "latina",
+          "role": "RWB",
+          "top": "34%",
+          "left": "10%"
+        },
+        {
+          "number": 3,
+          "name": "Bacilieri",
+          "teamId": "latina",
+          "role": "RCB",
+          "top": "22%",
+          "left": "30%"
+        },
+        {
+          "number": 6,
+          "name": "Chittaro",
+          "teamId": "latina",
+          "role": "CCB",
+          "top": "20%",
+          "left": "50%"
+        },
+        {
+          "number": 5,
+          "name": "Pantalone",
+          "teamId": "latina",
+          "role": "LCB",
+          "top": "22%",
+          "left": "70%"
+        },
+        {
+          "number": 2,
+          "name": "Marroni",
+          "teamId": "latina",
+          "role": "LWB",
+          "top": "34%",
+          "left": "90%"
+        },
+        {
+          "number": 10,
+          "name": "Troiano",
+          "teamId": "latina",
+          "role": "RCM",
+          "top": "48%",
+          "left": "30%"
+        },
+        {
+          "number": 4,
+          "name": "Ienco",
+          "teamId": "latina",
+          "role": "CDM",
+          "top": "44%",
+          "left": "50%"
+        },
+        {
+          "number": 8,
+          "name": "Saurini",
+          "teamId": "latina",
+          "role": "LCM",
+          "top": "48%",
+          "left": "70%"
+        },
+        {
+          "number": 11,
+          "name": "Lo Bianco",
+          "teamId": "latina",
+          "role": "RST",
+          "top": "72%",
+          "left": "40%"
+        },
+        {
+          "number": 9,
+          "name": "Traunini",
+          "teamId": "latina",
+          "role": "LST",
+          "top": "72%",
+          "left": "60%"
+        }
+      ]
+    }
+  ],
   "dynamics": [],
-  "teamStats": [],
+  "teamStats": [
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Goals",
+        "it": "Gol"
+      },
+      "home": "1",
+      "away": "4"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d'angolo"
+      },
+      "home": "5",
+      "away": "3"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "5",
+      "away": "2"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Red cards",
+        "it": "Cartellini rossi"
+      },
+      "home": "2",
+      "away": "0"
+    }
+  ],
   "goalkeepers": [],
   "clips": [],
   "analysisVideos": [],
@@ -85,5 +514,822 @@
       "en": "Full match hosted on Vimeo.",
       "it": "Partita intera su Vimeo."
     }
+  },
+  "gpsStats": [
+    {
+      "half": {
+        "en": "GPS — 1st Half",
+        "it": "GPS — 1° Tempo"
+      },
+      "exactValues": true,
+      "players": [
+        {
+          "player": "Chiummariello",
+          "totalDistanceM": 6042,
+          "distancePerMin": 120,
+          "distanceOver16KmhM": 1039,
+          "distance20to24KmhM": 285.57,
+          "distanceOver24KmhM": 102.92,
+          "metabolicPowerWkg": 10.8,
+          "accelerationsOver3": 18,
+          "decelerationsUnder3": 24,
+          "maxSpeedKmh": 29.66,
+          "recoveryPct": 62.93
+        },
+        {
+          "player": "De Stefano",
+          "totalDistanceM": 5675,
+          "distancePerMin": 117,
+          "distanceOver16KmhM": 1282,
+          "distance20to24KmhM": 352.17,
+          "distanceOver24KmhM": 80.64,
+          "metabolicPowerWkg": 10.8,
+          "accelerationsOver3": 21,
+          "decelerationsUnder3": 23,
+          "maxSpeedKmh": 29.48,
+          "recoveryPct": 66.96
+        },
+        {
+          "player": "Zappalà",
+          "totalDistanceM": 5490,
+          "distancePerMin": 109,
+          "distanceOver16KmhM": 907,
+          "distance20to24KmhM": 355.34,
+          "distanceOver24KmhM": 98.32,
+          "metabolicPowerWkg": 10.1,
+          "accelerationsOver3": 7,
+          "decelerationsUnder3": 21,
+          "maxSpeedKmh": 30.68,
+          "recoveryPct": 67.05
+        },
+        {
+          "player": "Marotta",
+          "totalDistanceM": 5441,
+          "distancePerMin": 104,
+          "distanceOver16KmhM": 694,
+          "distance20to24KmhM": 169.18,
+          "distanceOver24KmhM": 101.87,
+          "metabolicPowerWkg": 9.2,
+          "accelerationsOver3": 14,
+          "decelerationsUnder3": 13,
+          "maxSpeedKmh": 27.86,
+          "recoveryPct": 73.17
+        },
+        {
+          "player": "Saviano",
+          "totalDistanceM": 5374,
+          "distancePerMin": 110,
+          "distanceOver16KmhM": 630,
+          "distance20to24KmhM": 191.08,
+          "distanceOver24KmhM": 14.56,
+          "metabolicPowerWkg": 9.6,
+          "accelerationsOver3": 11,
+          "decelerationsUnder3": 15,
+          "maxSpeedKmh": 26.54,
+          "recoveryPct": 69.0
+        },
+        {
+          "player": "Lieto",
+          "totalDistanceM": 5311,
+          "distancePerMin": 104,
+          "distanceOver16KmhM": 633,
+          "distance20to24KmhM": 240.09,
+          "distanceOver24KmhM": 64.01,
+          "metabolicPowerWkg": 9.5,
+          "accelerationsOver3": 17,
+          "decelerationsUnder3": 17,
+          "maxSpeedKmh": 28.16,
+          "recoveryPct": 69.1
+        },
+        {
+          "player": "Esposito",
+          "totalDistanceM": 5196,
+          "distancePerMin": 106,
+          "distanceOver16KmhM": 1045,
+          "distance20to24KmhM": 300.4,
+          "distanceOver24KmhM": 44.57,
+          "metabolicPowerWkg": 9.8,
+          "accelerationsOver3": 20,
+          "decelerationsUnder3": 23,
+          "maxSpeedKmh": 27.66,
+          "recoveryPct": 72.77
+        },
+        {
+          "player": "Baridò",
+          "totalDistanceM": 5113,
+          "distancePerMin": 106,
+          "distanceOver16KmhM": 433,
+          "distance20to24KmhM": 106.24,
+          "distanceOver24KmhM": 30.75,
+          "metabolicPowerWkg": 9.1,
+          "accelerationsOver3": 13,
+          "decelerationsUnder3": 9,
+          "maxSpeedKmh": 27.66,
+          "recoveryPct": 69.2
+        },
+        {
+          "player": "Melnyk",
+          "totalDistanceM": 5099,
+          "distancePerMin": 99,
+          "distanceOver16KmhM": 864,
+          "distance20to24KmhM": 289.16,
+          "distanceOver24KmhM": 175.33,
+          "metabolicPowerWkg": 9.0,
+          "accelerationsOver3": 17,
+          "decelerationsUnder3": 29,
+          "maxSpeedKmh": 30.01,
+          "recoveryPct": 72.33
+        },
+        {
+          "player": "Favicchio",
+          "totalDistanceM": 4588,
+          "distancePerMin": 95,
+          "distanceOver16KmhM": 724,
+          "distance20to24KmhM": 311.97,
+          "distanceOver24KmhM": 66.97,
+          "metabolicPowerWkg": 8.8,
+          "accelerationsOver3": 17,
+          "decelerationsUnder3": 28,
+          "maxSpeedKmh": 29.98,
+          "recoveryPct": 78.76
+        }
+      ],
+      "teamAverage": {
+        "totalDistanceM": 5332.9,
+        "distancePerMin": 107.0,
+        "distanceOver16KmhM": 825.2,
+        "distance20to24KmhM": 260.12,
+        "distanceOver24KmhM": 77.99,
+        "metabolicPowerWkg": 9.67,
+        "accelerationsOver3": 15.5,
+        "decelerationsUnder3": 20.2,
+        "maxSpeedKmh": 28.77,
+        "recoveryPct": 70.13
+      }
+    },
+    {
+      "half": {
+        "en": "GPS — 2nd Half",
+        "it": "GPS — 2° Tempo"
+      },
+      "exactValues": true,
+      "players": [
+        {
+          "player": "Chiummariello",
+          "totalDistanceM": 5835,
+          "distancePerMin": 101,
+          "distanceOver16KmhM": 1119,
+          "distance20to24KmhM": 307.6,
+          "distanceOver24KmhM": 56.5,
+          "metabolicPowerWkg": 9.0,
+          "accelerationsOver3": 20,
+          "decelerationsUnder3": 15,
+          "maxSpeedKmh": 27.46,
+          "recoveryPct": 72.2
+        },
+        {
+          "player": "Marotta",
+          "totalDistanceM": 5252,
+          "distancePerMin": 89,
+          "distanceOver16KmhM": 417,
+          "distance20to24KmhM": 143.9,
+          "distanceOver24KmhM": 28.86,
+          "metabolicPowerWkg": 7.9,
+          "accelerationsOver3": 18,
+          "decelerationsUnder3": 10,
+          "maxSpeedKmh": 26.68,
+          "recoveryPct": 78.05
+        },
+        {
+          "player": "Baridò",
+          "totalDistanceM": 5221,
+          "distancePerMin": 99,
+          "distanceOver16KmhM": 396,
+          "distance20to24KmhM": 124.96,
+          "distanceOver24KmhM": 2.03,
+          "metabolicPowerWkg": 8.5,
+          "accelerationsOver3": 12,
+          "decelerationsUnder3": 10,
+          "maxSpeedKmh": 24.35,
+          "recoveryPct": 73.02
+        },
+        {
+          "player": "Zappalà",
+          "totalDistanceM": 4985,
+          "distancePerMin": 95,
+          "distanceOver16KmhM": 382,
+          "distance20to24KmhM": 91.56,
+          "distanceOver24KmhM": 16.05,
+          "metabolicPowerWkg": 8.8,
+          "accelerationsOver3": 14,
+          "decelerationsUnder3": 14,
+          "maxSpeedKmh": 26.93,
+          "recoveryPct": 71.1
+        },
+        {
+          "player": "Melnyk",
+          "totalDistanceM": 4907,
+          "distancePerMin": 91,
+          "distanceOver16KmhM": 751,
+          "distance20to24KmhM": 212.7,
+          "distanceOver24KmhM": 83.67,
+          "metabolicPowerWkg": 8.3,
+          "accelerationsOver3": 21,
+          "decelerationsUnder3": 26,
+          "maxSpeedKmh": 28.58,
+          "recoveryPct": 74.9
+        },
+        {
+          "player": "De Stefano",
+          "totalDistanceM": 3870,
+          "distancePerMin": 103,
+          "distanceOver16KmhM": 850,
+          "distance20to24KmhM": 197.23,
+          "distanceOver24KmhM": 129.49,
+          "metabolicPowerWkg": 9.5,
+          "accelerationsOver3": 9,
+          "decelerationsUnder3": 18,
+          "maxSpeedKmh": 29.53,
+          "recoveryPct": 70.5
+        },
+        {
+          "player": "Esposito",
+          "totalDistanceM": 2592,
+          "distancePerMin": 97,
+          "distanceOver16KmhM": 422,
+          "distance20to24KmhM": 123.97,
+          "distanceOver24KmhM": 43.13,
+          "metabolicPowerWkg": 8.8,
+          "accelerationsOver3": 5,
+          "decelerationsUnder3": 7,
+          "maxSpeedKmh": 29.89,
+          "recoveryPct": 77.15
+        },
+        {
+          "player": "Favicchio",
+          "totalDistanceM": 2460,
+          "distancePerMin": 84,
+          "distanceOver16KmhM": 434,
+          "distance20to24KmhM": 114.08,
+          "distanceOver24KmhM": 85.98,
+          "metabolicPowerWkg": 7.8,
+          "accelerationsOver3": 10,
+          "decelerationsUnder3": 17,
+          "maxSpeedKmh": 31.2,
+          "recoveryPct": 80.56
+        },
+        {
+          "player": "Saviano",
+          "totalDistanceM": 2251,
+          "distancePerMin": 108,
+          "distanceOver16KmhM": 219,
+          "distance20to24KmhM": 49.54,
+          "distanceOver24KmhM": 9.51,
+          "metabolicPowerWkg": 9.4,
+          "accelerationsOver3": 1,
+          "decelerationsUnder3": 4,
+          "maxSpeedKmh": 25.08,
+          "recoveryPct": 67.53
+        }
+      ],
+      "teamAverage": {
+        "totalDistanceM": 4152.6,
+        "distancePerMin": 96.3,
+        "distanceOver16KmhM": 554.4,
+        "distance20to24KmhM": 151.73,
+        "distanceOver24KmhM": 50.58,
+        "metabolicPowerWkg": 8.67,
+        "accelerationsOver3": 12.22,
+        "decelerationsUnder3": 13.44,
+        "maxSpeedKmh": 27.74,
+        "recoveryPct": 73.89
+      },
+      "summary": {
+        "it": "Nota: per Lieto non è stato allegato il 2° tempo (nella partita intera sono riportati i soli dati del 1° tempo).",
+        "en": "Note: Lieto's 2nd-half data was not attached (his full-match figures are 1st-half only)."
+      }
+    },
+    {
+      "half": {
+        "en": "GPS — Full Match",
+        "it": "GPS — Partita intera"
+      },
+      "exactValues": true,
+      "players": [
+        {
+          "player": "Chiummariello",
+          "totalDistanceM": 11982,
+          "distancePerMin": 99,
+          "distanceOver16KmhM": 2158,
+          "distance20to24KmhM": 593.17,
+          "distanceOver24KmhM": 159.42,
+          "metabolicPowerWkg": 8.9,
+          "accelerationsOver3": 38,
+          "decelerationsUnder3": 39,
+          "maxSpeedKmh": 29.66,
+          "recoveryPct": 71.2
+        },
+        {
+          "player": "Marotta",
+          "totalDistanceM": 10722,
+          "distancePerMin": 88,
+          "distanceOver16KmhM": 1112,
+          "distance20to24KmhM": 313.08,
+          "distanceOver24KmhM": 130.73,
+          "metabolicPowerWkg": 7.8,
+          "accelerationsOver3": 32,
+          "decelerationsUnder3": 23,
+          "maxSpeedKmh": 27.86,
+          "recoveryPct": 77.85
+        },
+        {
+          "player": "Zappalà",
+          "totalDistanceM": 10639,
+          "distancePerMin": 92,
+          "distanceOver16KmhM": 1288,
+          "distance20to24KmhM": 446.91,
+          "distanceOver24KmhM": 114.37,
+          "metabolicPowerWkg": 8.5,
+          "accelerationsOver3": 21,
+          "decelerationsUnder3": 35,
+          "maxSpeedKmh": 30.68,
+          "recoveryPct": 72.55
+        },
+        {
+          "player": "Baridò",
+          "totalDistanceM": 10578,
+          "distancePerMin": 92,
+          "distanceOver16KmhM": 829,
+          "distance20to24KmhM": 231.19,
+          "distanceOver24KmhM": 32.78,
+          "metabolicPowerWkg": 7.9,
+          "accelerationsOver3": 25,
+          "decelerationsUnder3": 19,
+          "maxSpeedKmh": 27.66,
+          "recoveryPct": 74.61
+        },
+        {
+          "player": "Melnyk",
+          "totalDistanceM": 10251,
+          "distancePerMin": 88,
+          "distanceOver16KmhM": 1615,
+          "distance20to24KmhM": 501.86,
+          "distanceOver24KmhM": 259.0,
+          "metabolicPowerWkg": 7.9,
+          "accelerationsOver3": 38,
+          "decelerationsUnder3": 55,
+          "maxSpeedKmh": 30.01,
+          "recoveryPct": 76.31
+        },
+        {
+          "player": "De Stefano",
+          "totalDistanceM": 9723,
+          "distancePerMin": 98,
+          "distanceOver16KmhM": 2112,
+          "distance20to24KmhM": 549.4,
+          "distanceOver24KmhM": 210.13,
+          "metabolicPowerWkg": 9.0,
+          "accelerationsOver3": 30,
+          "decelerationsUnder3": 41,
+          "maxSpeedKmh": 29.53,
+          "recoveryPct": 72.17
+        },
+        {
+          "player": "Esposito",
+          "totalDistanceM": 8140,
+          "distancePerMin": 87,
+          "distanceOver16KmhM": 1467,
+          "distance20to24KmhM": 424.37,
+          "distanceOver24KmhM": 87.7,
+          "metabolicPowerWkg": 8.0,
+          "accelerationsOver3": 25,
+          "decelerationsUnder3": 30,
+          "maxSpeedKmh": 29.39,
+          "recoveryPct": 79.22
+        },
+        {
+          "player": "Saviano",
+          "totalDistanceM": 7820,
+          "distancePerMin": 94,
+          "distanceOver16KmhM": 849,
+          "distance20to24KmhM": 240.63,
+          "distanceOver24KmhM": 24.06,
+          "metabolicPowerWkg": 8.2,
+          "accelerationsOver3": 12,
+          "decelerationsUnder3": 19,
+          "maxSpeedKmh": 26.54,
+          "recoveryPct": 73.75
+        },
+        {
+          "player": "Favicchio",
+          "totalDistanceM": 7502,
+          "distancePerMin": 80,
+          "distanceOver16KmhM": 1158,
+          "distance20to24KmhM": 426.0,
+          "distanceOver24KmhM": 152.96,
+          "metabolicPowerWkg": 7.4,
+          "accelerationsOver3": 27,
+          "decelerationsUnder3": 45,
+          "maxSpeedKmh": 31.2,
+          "recoveryPct": 82.34
+        },
+        {
+          "player": "Lieto",
+          "totalDistanceM": 5311,
+          "distancePerMin": 104,
+          "distanceOver16KmhM": 633,
+          "distance20to24KmhM": 240.09,
+          "distanceOver24KmhM": 64.01,
+          "metabolicPowerWkg": 9.5,
+          "accelerationsOver3": 17,
+          "decelerationsUnder3": 17,
+          "maxSpeedKmh": 28.16,
+          "recoveryPct": 69.1
+        }
+      ],
+      "teamAverage": {
+        "totalDistanceM": 9266.8,
+        "distancePerMin": 92.2,
+        "distanceOver16KmhM": 1322.1,
+        "distance20to24KmhM": 396.67,
+        "distanceOver24KmhM": 123.52,
+        "metabolicPowerWkg": 8.31,
+        "accelerationsOver3": 26.5,
+        "decelerationsUnder3": 32.3,
+        "maxSpeedKmh": 29.07,
+        "recoveryPct": 74.91
+      },
+      "summary": {
+        "it": "Nota: per Lieto non è stato allegato il 2° tempo (nella partita intera sono riportati i soli dati del 1° tempo).",
+        "en": "Note: Lieto's 2nd-half data was not attached (his full-match figures are 1st-half only)."
+      }
+    }
+  ],
+  "appearances": {
+    "home": [
+      {
+        "name": "Giora",
+        "teamId": "latina",
+        "number": 1,
+        "starter": true,
+        "onMinute": 0,
+        "yellowCards": [
+          null
+        ]
+      },
+      {
+        "name": "Marroni",
+        "teamId": "latina",
+        "number": 2,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Bacilieri",
+        "teamId": "latina",
+        "number": 3,
+        "starter": true,
+        "onMinute": 0,
+        "yellowCards": [
+          null
+        ],
+        "notes": {
+          "en": "Captain — sent off (minute not on the match sheet)",
+          "it": "Capitano — espulso (minuto non indicato in distinta)"
+        }
+      },
+      {
+        "name": "Ienco",
+        "teamId": "latina",
+        "number": 4,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 80,
+        "yellowCards": [
+          null
+        ]
+      },
+      {
+        "name": "Pantalone",
+        "teamId": "latina",
+        "number": 5,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Chittaro",
+        "teamId": "latina",
+        "number": 6,
+        "starter": true,
+        "onMinute": 0,
+        "yellowCards": [
+          null
+        ],
+        "notes": {
+          "en": "Sent off (minute not on the match sheet)",
+          "it": "Espulso (minuto non indicato in distinta)"
+        }
+      },
+      {
+        "name": "Lissoni",
+        "teamId": "latina",
+        "number": 7,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 80,
+        "yellowCards": [
+          null
+        ]
+      },
+      {
+        "name": "Saurini",
+        "teamId": "latina",
+        "number": 8,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 85,
+        "notes": {
+          "en": "Vice-captain",
+          "it": "Vice capitano"
+        }
+      },
+      {
+        "name": "Traunini",
+        "teamId": "latina",
+        "number": 9,
+        "starter": true,
+        "onMinute": 0,
+        "goals": [
+          8
+        ]
+      },
+      {
+        "name": "Troiano",
+        "teamId": "latina",
+        "number": 10,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 75
+      },
+      {
+        "name": "Lo Bianco",
+        "teamId": "latina",
+        "number": 11,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 75
+      },
+      {
+        "name": "Capasso",
+        "teamId": "latina",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Petrella",
+        "teamId": "latina",
+        "number": 22,
+        "starter": false
+      },
+      {
+        "name": "Cacciotti",
+        "teamId": "latina",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Ciaffei",
+        "teamId": "latina",
+        "number": 14,
+        "starter": false
+      },
+      {
+        "name": "Grilanc",
+        "teamId": "latina",
+        "number": 15,
+        "starter": false,
+        "onMinute": 75
+      },
+      {
+        "name": "Dorelfi",
+        "teamId": "latina",
+        "number": 16,
+        "starter": false
+      },
+      {
+        "name": "Cucchi",
+        "teamId": "latina",
+        "number": 17,
+        "starter": false,
+        "onMinute": 80
+      },
+      {
+        "name": "Baldacci",
+        "teamId": "latina",
+        "number": 18,
+        "starter": false,
+        "onMinute": 85
+      },
+      {
+        "name": "Fusco",
+        "teamId": "latina",
+        "number": 19,
+        "starter": false
+      },
+      {
+        "name": "Meo",
+        "teamId": "latina",
+        "number": 20,
+        "starter": false,
+        "onMinute": 80
+      },
+      {
+        "name": "Modugno",
+        "teamId": "latina",
+        "number": 21,
+        "starter": false,
+        "onMinute": 75
+      },
+      {
+        "name": "Iazzetta",
+        "teamId": "latina",
+        "number": 23,
+        "starter": false
+      }
+    ],
+    "away": [
+      {
+        "name": "Spinelli",
+        "teamId": "u19",
+        "number": 1,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Zappalà",
+        "teamId": "u19",
+        "number": 2,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Melnyk",
+        "teamId": "u19",
+        "number": 3,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "De Stefano",
+        "teamId": "u19",
+        "number": 4,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 80
+      },
+      {
+        "name": "Lieto",
+        "teamId": "u19",
+        "number": 5,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 62,
+        "yellowCards": [
+          null
+        ],
+        "goals": [
+          2
+        ]
+      },
+      {
+        "name": "Marotta",
+        "teamId": "u19",
+        "number": 6,
+        "starter": true,
+        "onMinute": 0,
+        "notes": {
+          "en": "Captain",
+          "it": "Capitano"
+        }
+      },
+      {
+        "name": "Esposito",
+        "teamId": "u19",
+        "number": 7,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 72,
+        "yellowCards": [
+          null
+        ]
+      },
+      {
+        "name": "Chiummariello",
+        "teamId": "u19",
+        "number": 8,
+        "starter": true,
+        "onMinute": 0,
+        "goals": [
+          57
+        ],
+        "notes": {
+          "en": "Vice-captain",
+          "it": "Vice capitano"
+        }
+      },
+      {
+        "name": "Saviano",
+        "teamId": "u19",
+        "number": 9,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 65
+      },
+      {
+        "name": "Baridò",
+        "teamId": "u19",
+        "number": 10,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Favicchio",
+        "teamId": "u19",
+        "number": 11,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 72,
+        "goals": [
+          71
+        ]
+      },
+      {
+        "name": "Capasso",
+        "teamId": "u19",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Natale",
+        "teamId": "u19",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Branchizio",
+        "teamId": "u19",
+        "number": 14,
+        "starter": false,
+        "onMinute": 72
+      },
+      {
+        "name": "Liccardo",
+        "teamId": "u19",
+        "number": 15,
+        "starter": false,
+        "onMinute": 62
+      },
+      {
+        "name": "Santella",
+        "teamId": "u19",
+        "number": 16,
+        "starter": false
+      },
+      {
+        "name": "Anic",
+        "teamId": "u19",
+        "number": 17,
+        "starter": false,
+        "onMinute": 80,
+        "goals": [
+          89
+        ]
+      },
+      {
+        "name": "Rovetini",
+        "teamId": "u19",
+        "number": 18,
+        "starter": false,
+        "onMinute": 72
+      },
+      {
+        "name": "Manè",
+        "teamId": "u19",
+        "number": 19,
+        "starter": false,
+        "onMinute": 65
+      },
+      {
+        "name": "Pepe",
+        "teamId": "u19",
+        "number": 20,
+        "starter": false
+      }
+    ]
+  },
+  "durationMinutes": 97,
+  "statsSource": {
+    "en": "Line-ups, goals, cards, subs and corners from the official match sheet. Referee: Ferdinando Carluccio (sez. AQU); assistants Andrea Mantuano (sez. LAT), J. Latte Do Rosario (sez. APR). Coaches: A. Esposito (Latina, booked), A. Nocerino (Napoli). Stoppage time: 2' + 5'.",
+    "it": "Formazioni, gol, cartellini, cambi e angoli dalla distinta ufficiale. Arbitro: Ferdinando Carluccio (sez. AQU); assistenti Andrea Mantuano (sez. LAT), J. Latte Do Rosario (sez. APR). Allenatori: A. Esposito (Latina, ammonito), A. Nocerino (Napoli). Recupero: 2' + 5'."
   }
 }
