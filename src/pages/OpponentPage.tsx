@@ -14,7 +14,6 @@ import MatchMedia from '../components/MatchMedia';
 import ReportHeader from '../components/ReportHeader';
 import OppositionSquadTable from '../components/OppositionSquadTable';
 import SquadDepthPanel from '../components/SquadDepthPanel';
-import TwoColumnNotesPanel from '../components/TwoColumnNotesPanel';
 import { strikersForGkTab } from '../data/gkStrikerSample';
 import { getMatchBySlug } from '../data/matches';
 import { teamCrestUrl } from '../data/teamLogos';
@@ -32,7 +31,6 @@ import {
 } from '../data/opposition';
 import { MATCH_COMPETITION_LABELS } from '../data/matchCompetitions';
 import { OPPOSITION_MAX_REFERENCE_MATCHES } from '../types/opposition';
-import { EMPTY_STRENGTHS_WEAKNESSES } from '../types/scoutNotes';
 import {
   OPPOSITION_CLIP_GROUP_IDS,
   OPPOSITION_CLIP_GROUP_LABEL_KEYS,
@@ -46,7 +44,6 @@ import type { Formation } from '../types/match';
 type OpponentTab =
   | 'formation'
   | 'clips'
-  | 'strengths'
   | 'matches'
   | 'report'
   | 'gk'
@@ -182,8 +179,6 @@ export default function OpponentPage() {
   const emptySlots = Math.max(0, refCap - refs.length);
   const reports = pack.reportItems;
   const writtenReports = pack.writtenReports ?? [];
-  const strengthsWeaknesses =
-    pack.strengthsWeaknesses ?? EMPTY_STRENGTHS_WEAKNESSES;
   const gkStrikers = strikersForGkTab(opponent.gkStrikers, opponent.shortName);
   const selectedGkStriker =
     gkStrikers.find((s) => s.id === gkStrikerId) ?? gkStrikers[0] ?? null;
@@ -205,7 +200,6 @@ export default function OpponentPage() {
     OpponentTab,
     | 'tabOppositionFormation'
     | 'tabOppositionClips'
-    | 'tabOppositionStrengthsWeaknesses'
     | 'tabOppositionMatches'
     | 'tabOppositionReport'
     | 'tabOppositionGk'
@@ -213,7 +207,6 @@ export default function OpponentPage() {
   ][] = [
     ['formation', 'tabOppositionFormation'],
     ['clips', 'tabOppositionClips'],
-    ['strengths', 'tabOppositionStrengthsWeaknesses'],
     ['matches', 'tabOppositionMatches'],
     ['report', 'tabOppositionReport'],
     ['gk', 'tabOppositionGk'],
@@ -449,20 +442,6 @@ export default function OpponentPage() {
               ))
             )}
             </>)}
-          </div>
-        ) : null}
-
-        {tab === 'strengths' ? (
-          <div className="tab-content active" role="tabpanel">
-            <TwoColumnNotesPanel
-              hint={t('oppositionStrengthsWeaknessesHint')}
-              leftTitle={t('oppositionStrengths')}
-              rightTitle={t('oppositionWeaknesses')}
-              leftEmpty={t('oppositionStrengthsEmpty')}
-              rightEmpty={t('oppositionWeaknessesEmpty')}
-              leftNotes={strengthsWeaknesses.strengths}
-              rightNotes={strengthsWeaknesses.weaknesses}
-            />
           </div>
         ) : null}
 

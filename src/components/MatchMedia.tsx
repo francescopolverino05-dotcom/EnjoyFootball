@@ -50,6 +50,8 @@ export default function MatchMedia({
 }: MatchMediaProps) {
   const [playing] = useState(autoload);
 
+  if (!src?.trim()) return null;
+
   if (isVimeoUrl(src)) {
     const embed = vimeoEmbedUrl(src);
     if (!embed) {

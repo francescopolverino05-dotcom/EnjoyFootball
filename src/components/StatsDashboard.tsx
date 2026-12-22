@@ -8,8 +8,6 @@ import { getTqrSessionByMatchSlug } from '../data/tqrLoad';
 import MatchMedia from './MatchMedia';
 import PhaseClipsPanel from './PhaseClipsPanel';
 import PhysicalLoadPanel from './PhysicalLoadPanel';
-import TwoColumnNotesPanel from './TwoColumnNotesPanel';
-import { EMPTY_MATCH_REFLECTION } from '../types/scoutNotes';
 
 export interface PlayerStatsTabData {
   homeName: string;
@@ -33,7 +31,6 @@ type TabId =
   | 'fullmatch'
   | 'clips'
   | 'videoanalysis'
-  | 'reflection'
   | 'physicalload';
 
 type TabLabelKey =
@@ -44,7 +41,6 @@ type TabLabelKey =
   | 'tabFullMatch'
   | 'tabClips'
   | 'tabVideoAnalysis'
-  | 'tabWwbEbi'
   | 'tabPhysicalLoad';
 
 export default function StatsDashboard({
@@ -58,7 +54,6 @@ export default function StatsDashboard({
   const hasPhysicalLoad = Boolean(
     rpeSession || tqrSession || match.gpsStats?.length
   );
-  const reflection = match.reflection ?? EMPTY_MATCH_REFLECTION;
   const hasGk =
     match.goalkeepers.length > 0 ||
     Boolean(match.goalkeeperAnalysisVideos?.length);
@@ -75,31 +70,23 @@ export default function StatsDashboard({
     ['fullmatch', 'tabFullMatch'],
     ['clips', 'tabClips'],
     ['videoanalysis', 'tabVideoAnalysis'],
-    ['reflection', 'tabWwbEbi'],
     ...(hasPhysicalLoad
       ? ([['physicalload', 'tabPhysicalLoad']] as [TabId, TabLabelKey][])
       : []),
   ];
 
-  const tabs = hideEmptyTabs
-    ? allTabs.filter(([id]) => {
-        if (id === 'dynamics') return match.dynamics.length > 0;
-        if (id === 'teamstats') return match.teamStats.length > 0;
-        if (id === 'playerstats') return hasPlayerStats;
-        if (id === 'gkanalysis') return hasGk;
-        if (id === 'fullmatch') return Boolean(match.video?.fullMatch);
-        if (id === 'clips') return match.clips.length > 0;
-        if (id === 'videoanalysis') return match.analysisVideos.length > 0;
-        if (id === 'reflection') {
-          return (
-            reflection.wentWell.length > 0 ||
-            reflection.evenBetterIf.length > 0
-          );
-        }
-        if (id === 'physicalload') return hasPhysicalLoad;
-        return true;
-      })
-    : allTabs;
+  const tabs = allTabs.filter(([id]) => {
+    if (id === 'fullmatch') return Boolean(match.video?.fullMatch);
+    if (!hideEmptyTabs) return true;
+    if (id === 'dynamics') return match.dynamics.length > 0;
+    if (id === 'teamstats') return match.teamStats.length > 0;
+    if (id === 'playerstats') return hasPlayerStats;
+    if (id === 'gkanalysis') return hasGk;
+    if (id === 'clips') return match.clips.length > 0;
+    if (id === 'videoanalysis') return match.analysisVideos.length > 0;
+    if (id === 'physicalload') return hasPhysicalLoad;
+    return true;
+  });
 
   const [activeTab, setActiveTab] = useState<TabId>(
     () => tabs[0]?.[0] ?? 'dynamics'
@@ -188,17 +175,6 @@ export default function StatsDashboard({
         ) : null}
         {visibleActive === 'videoanalysis' ? (
           <VideoAnalysisPanel match={match} />
-        ) : null}
-        {visibleActive === 'reflection' ? (
-          <TwoColumnNotesPanel
-            hint={t('reflectionHint')}
-            leftTitle={t('reflectionWentWell')}
-            rightTitle={t('reflectionEvenBetterIf')}
-            leftEmpty={t('reflectionWentWellEmpty')}
-            rightEmpty={t('reflectionEvenBetterIfEmpty')}
-            leftNotes={reflection.wentWell}
-            rightNotes={reflection.evenBetterIf}
-          />
         ) : null}
         {visibleActive === 'physicalload' && hasPhysicalLoad ? (
           <PhysicalLoadPanel
@@ -547,11 +523,7 @@ function FullMatchPanel({ match }: { match: MatchData }) {
           autoload
           title={t('fullMatchVideo')}
         />
-      ) : (
-        <div className="video-placeholder">
-          {t('noVideo').replace('{slug}', match.slug)}
-        </div>
-      )}
+      ) : null}
     </div>
   );
 }

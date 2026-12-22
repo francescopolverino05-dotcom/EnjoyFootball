@@ -30,9 +30,7 @@ import {
 import { teamCrestUrl } from '../data/teamLogos';
 import { getWeekStartMonday } from '../data/trainingWeeks';
 import { useLanguage } from '../i18n/LanguageContext';
-import type { Localized } from '../i18n/translations';
 import type { MatchSummary } from '../types/match';
-import type { ScoutNote } from '../types/scoutNotes';
 
 function todayIso(): string {
   return new Date().toISOString().slice(0, 10);
@@ -89,15 +87,6 @@ function shortCalendarLabel(
   return title;
 }
 
-function firstWentWellText(
-  notes: ScoutNote[] | undefined,
-  L: (value: Localized | undefined) => string
-): string {
-  const first = notes?.[0];
-  if (!first) return '';
-  return L(first.text);
-}
-
 function dowShort(iso: string, locale: 'en' | 'it'): string {
   const [y, m, d] = iso.split('-').map(Number);
   const dt = new Date(Date.UTC(y, m - 1, d));
@@ -116,8 +105,7 @@ function pickLatestPulse(matches: MatchSummary[], today: string) {
     if (!full) continue;
     const hasDepth =
       (full.analysisVideos?.length ?? 0) > 0 ||
-      (full.clips?.length ?? 0) > 0 ||
-      (full.reflection?.wentWell?.length ?? 0) > 0;
+      (full.clips?.length ?? 0) > 0;
     if (hasDepth) return { summary, full };
   }
   if (past[0]) {
@@ -211,15 +199,9 @@ export default function HomePage() {
   const pulseTitle = pulse
     ? `${opponentOf(pulse.summary)} · ${formatScore(pulse.summary)}`
     : t('homePulseEmpty');
-  const wentWellText = firstWentWellText(
-    pulse?.full?.reflection?.wentWell,
-    L
-  );
-  const pulseBlurb = wentWellText
-    ? wentWellText.slice(0, 90) + (wentWellText.length > 90 ? '…' : '')
-    : pulse
-      ? `${L(pulse.summary.competition)} · ${shortDate(pulse.summary.date)}`
-      : t('homePulseEmptyHint');
+  const pulseBlurb = pulse
+    ? `${L(pulse.summary.competition)} · ${shortDate(pulse.summary.date)}`
+    : t('homePulseEmptyHint');
 
   function renderDayCell(iso: string) {
     const dayEvents = eventsByDate.get(iso) ?? [];

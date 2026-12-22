@@ -92,14 +92,26 @@ function findRow(pack: LeagueMatchStats, needle: string) {
   return pack.teamStats.find((r) => r.stat.toLowerCase() === n);
 }
 
-function parseNumber(raw: string): number | null {
-  const cleaned = raw.replace('%', '').trim();
+function asStatText(raw: unknown): string {
+  if (raw == null) return '';
+  if (typeof raw === 'string') return raw;
+  if (typeof raw === 'number' || typeof raw === 'boolean') return String(raw);
+  if (typeof raw === 'object') {
+    const rec = raw as { en?: unknown; it?: unknown };
+    if (typeof rec.en === 'string') return rec.en;
+    if (typeof rec.it === 'string') return rec.it;
+  }
+  return '';
+}
+
+function parseNumber(raw: unknown): number | null {
+  const cleaned = asStatText(raw).replace('%', '').trim();
   const n = Number(cleaned);
   return Number.isFinite(n) ? n : null;
 }
 
-function parseRatioPct(raw: string): number | null {
-  const m = raw.match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
+function parseRatioPct(raw: unknown): number | null {
+  const m = asStatText(raw).match(/(\d+(?:\.\d+)?)\s*\/\s*(\d+(?:\.\d+)?)/);
   if (!m) return null;
   const won = Number(m[1]);
   const total = Number(m[2]);
@@ -188,8 +200,8 @@ export function mapLeagueDynamics(pack: LeagueMatchStats): DynamicMetric[] {
   return out;
 }
 
-function parseScore(score: string): { home: number; away: number } {
-  const [h, a] = score
+function parseScore(score: unknown): { home: number; away: number } {
+  const [h, a] = asStatText(score)
     .replace('–', '-')
     .split('-')
     .map((n) => Number(n.trim()));

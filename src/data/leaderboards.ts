@@ -24,8 +24,23 @@ const normTeam = (id: string) => (id === 'u19' ? US : id);
 interface TeamGame { teamId: string; team: string; gf: number; ga: number; stats: Record<string, string> }
 interface Game { key: string; competitionId: string; teams: [TeamGame, TeamGame]; goals: { scorer: string; teamId: string; assist?: string | null }[] }
 
-function parseScore(s: string): [number, number] | null {
-  const m = s.match(/(\d+)\s*[–-]\s*(\d+)/);
+/** Team-stat cells are usually strings, but some match sheets store Localized objects or numbers. */
+function asStatText(value: unknown): string {
+  if (value == null) return '';
+  if (typeof value === 'string') return value;
+  if (typeof value === 'number' || typeof value === 'boolean') return String(value);
+  if (typeof value === 'object') {
+    const rec = value as { en?: unknown; it?: unknown };
+    if (typeof rec.en === 'string') return rec.en;
+    if (typeof rec.it === 'string') return rec.it;
+  }
+  return '';
+}
+
+function parseScore(s: unknown): [number, number] | null {
+  const text = asStatText(s);
+  if (!text) return null;
+  const m = text.match(/(\d+)\s*[–-]\s*(\d+)/);
   return m ? [Number(m[1]), Number(m[2])] : null;
 }
 
@@ -42,7 +57,7 @@ function collectGames(): Game[] {
       const out: Record<string, string> = {};
       for (const r of (m.teamStats ?? []) as unknown as { name?: Localized; stat?: string; home: string; away: string }[]) {
         const n = typeof r.name === 'string' ? r.name : r.name?.en ?? r.stat ?? '';
-        out[n] = r[side];
+        out[n] = asStatText(r[side]);
       }
       return out;
     };
@@ -60,7 +75,7 @@ function collectGames(): Game[] {
     const sc = parseScore(p.score);
     if (!sc) continue;
     const k = key(p.date, p.home.teamId, p.away.teamId);
-    const side = (s: 'home' | 'away') => Object.fromEntries(p.teamStats.map((r) => [r.stat, r[s]]));
+    const side = (s: 'home' | 'away') => Object.fromEntries(p.teamStats.map((r) => [r.stat, asStatText(r[s])]));
     const existing = games.get(k);
     if (existing) {
       // Prefer the tagged sheet's team stats; keep our report's goals/assists.
@@ -168,9 +183,10 @@ function seasonRows(id: string, lowerIsBetter = false): LeaderRow[] | null {
   return rows.sort((a, b) => (lowerIsBetter ? a.value - b.value : b.value - a.value) || a.name.localeCompare(b.name));
 }
 
-function num(raw: string | undefined, pick: 'first' | 'last' = 'first'): number | null {
-  if (raw == null) return null;
-  const all = raw.match(/-?\d+(?:\.\d+)?/g);
+function num(raw: unknown, pick: 'first' | 'last' = 'first'): number | null {
+  const text = asStatText(raw);
+  if (!text) return null;
+  const all = text.match(/-?\d+(?:\.\d+)?/g);
   if (!all) return null;
   return Number(pick === 'last' ? all[all.length - 1] : all[0]);
 }
@@ -178,8 +194,10 @@ function num(raw: string | undefined, pick: 'first' | 'last' = 'first'): number 
 function statFor(stats: Record<string, string>, re: RegExp): string | undefined {
   const k = Object.keys(stats).find((n) => re.test(n));
   if (!k) return undefined;
+  const text = asStatText(stats[k]);
+  if (!text) return undefined;
   // "(1H / 2H / total)" rows: keep only the total.
-  return /total\)$/i.test(k) ? stats[k].split('/').pop() : stats[k];
+  return /total\)$/i.test(k) ? text.split('/').pop() : text;
 }
 
 const surname = (n: string) => n.replace(/\(.*?\)/g, '').trim().split(/\s+/).pop()!.toLowerCase();

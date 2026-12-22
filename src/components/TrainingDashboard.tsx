@@ -97,6 +97,10 @@ export default function TrainingDashboard({
 
   const content = contentForRole(session, role);
   const emptyKey = role === 'gk' ? 'noGkContent' : undefined;
+  const hasSessionVideo = Boolean(
+    (content.video?.parts ?? []).some((part) => part.videoFile?.trim()) ||
+      content.video?.fullSession?.trim()
+  );
 
   const setRole = (next: RoleView) => {
     setSearchParams(
@@ -117,7 +121,9 @@ export default function TrainingDashboard({
   }, [role, activeTab]);
 
   const tabs: [TabId, TabLabelKey][] = [
-    ['fullsession', 'tabFullSession'],
+    ...(hasSessionVideo
+      ? ([['fullsession', 'tabFullSession']] as [TabId, TabLabelKey][])
+      : []),
     ['clips', 'tabClips'],
     ['trainingdesign', 'tabTrainingDesign'],
     ['videoanalysis', 'tabVideoAnalysis'],
@@ -125,6 +131,9 @@ export default function TrainingDashboard({
       ? ([['physicalload', 'tabPhysicalLoad']] as [TabId, TabLabelKey][])
       : []),
   ];
+  const visibleActive: TabId = tabs.some(([id]) => id === activeTab)
+    ? activeTab
+    : (tabs[0]?.[0] ?? 'clips');
 
   return (
     <>
@@ -179,8 +188,8 @@ export default function TrainingDashboard({
             key={id}
             type="button"
             role="tab"
-            aria-selected={activeTab === id}
-            className={`tab-button ${activeTab === id ? 'active' : ''}`}
+            aria-selected={visibleActive === id}
+            className={`tab-button ${visibleActive === id ? 'active' : ''}`}
             onClick={() => setActiveTab(id)}
           >
             {t(labelKey)}
@@ -188,14 +197,15 @@ export default function TrainingDashboard({
         ))}
       </div>
 
-      <div className={`tab-content ${activeTab === 'fullsession' ? 'active' : ''}`}>
+      {hasSessionVideo ? (
+      <div className={`tab-content ${visibleActive === 'fullsession' ? 'active' : ''}`}>
         <FullSessionPanel
           slug={session.slug}
           video={content.video}
-          emptyKey={emptyKey ?? 'noTrainingVideo'}
         />
       </div>
-      <div className={`tab-content ${activeTab === 'clips' ? 'active' : ''}`}>
+      ) : null}
+      <div className={`tab-content ${visibleActive === 'clips' ? 'active' : ''}`}>
         <PhaseClipsPanel
           slug={session.slug}
           clips={content.clips}
@@ -208,7 +218,7 @@ export default function TrainingDashboard({
         />
       </div>
       <div
-        className={`tab-content ${activeTab === 'trainingdesign' ? 'active' : ''}`}
+        className={`tab-content ${visibleActive === 'trainingdesign' ? 'active' : ''}`}
       >
         <TrainingDesignPanel
           slug={session.slug}
@@ -218,7 +228,7 @@ export default function TrainingDashboard({
         />
       </div>
       <div
-        className={`tab-content ${activeTab === 'videoanalysis' ? 'active' : ''}`}
+        className={`tab-content ${visibleActive === 'videoanalysis' ? 'active' : ''}`}
       >
         <TrainingAnalysisPanel
           slug={session.slug}
@@ -228,7 +238,7 @@ export default function TrainingDashboard({
       </div>
       {hasPhysicalLoad ? (
         <div
-          className={`tab-content ${activeTab === 'physicalload' ? 'active' : ''}`}
+          className={`tab-content ${visibleActive === 'physicalload' ? 'active' : ''}`}
         >
           <PhysicalLoadPanel
             session={rpeSession ?? null}
@@ -274,22 +284,22 @@ function SetPiecesPanel({ slug, parts }: { slug: string; parts: AnalysisVideo[] 
 function FullSessionPanel({
   slug,
   video,
-  emptyKey,
 }: {
   slug: string;
   video?: TrainingMediaBlock;
-  emptyKey: 'noTrainingVideo' | 'noGkContent';
 }) {
   const { t, L } = useLanguage();
   const parts = video?.parts ?? [];
   const src = video?.fullSession ?? null;
 
-  if (parts.length > 0) {
+  const playableParts = parts.filter((item) => item.videoFile?.trim());
+
+  if (playableParts.length > 0) {
     return (
       <div className="video-section">
         <div className="section-title">{t('fullSessionVideo')}</div>
         <div className="analysis-grid">
-          {parts.map((item) => {
+          {playableParts.map((item) => {
             const src = item.videoFile || '';
             const remote = /^https?:\/\//i.test(src);
             // Local session parts live under analysis/ (paths often omit the prefix).
@@ -336,11 +346,7 @@ function FullSessionPanel({
           autoload
           title={t('fullSessionVideo')}
         />
-      ) : (
-        <div className="video-placeholder">
-          {t(emptyKey).replace(/\{slug\}/g, slug)}
-        </div>
-      )}
+      ) : null}
     </div>
   );
 }
