@@ -35,27 +35,57 @@ const POSITION_DEPTH_RANK: Record<string, number> = {
   CF: 80,
 };
 
-/** English role codes → Italian coaching abbreviations (after canonical collapse). */
+/** English role codes → full Italian football terms (after canonical collapse). */
 const POSITION_IT: Record<string, string> = {
-  GK: 'Por',
-  POR: 'Por',
-  RB: 'TD',
-  LB: 'TS',
-  CB: 'DC',
-  RWB: 'EDd',
-  LWB: 'EDs',
-  CM: 'CC',
-  CDM: 'Med',
-  LDM: 'Med sx',
-  RDM: 'Med dx',
-  CAM: 'Trq',
-  AM: 'Trq',
-  RM: 'ED',
-  LM: 'ES',
-  RW: 'AD',
-  LW: 'AS',
-  ST: 'Att',
-  CF: 'Att',
+  GK: 'Portiere',
+  POR: 'Portiere',
+  RB: 'Terzino destro',
+  LB: 'Terzino sinistro',
+  CB: 'Difensore centrale',
+  RWB: 'Quinto di destra',
+  LWB: 'Quinto di sinistra',
+  CM: 'Centrocampista',
+  CDM: 'Mediano',
+  LDM: 'Mediano sinistro',
+  RDM: 'Mediano destro',
+  CAM: 'Trequartista',
+  AM: 'Trequartista',
+  RM: 'Esterno destro',
+  LM: 'Esterno sinistro',
+  RW: 'Ala destra',
+  LW: 'Ala sinistra',
+  ST: 'Attaccante',
+  CF: 'Attaccante',
+};
+
+const PDF_ROLE_IT: Record<string, string> = {
+  GK: 'Portiere',
+  CB: 'Difensore centrale',
+  RB: 'Terzino destro',
+  LB: 'Terzino sinistro',
+  RWB: 'Quinto di destra',
+  LWB: 'Quinto di sinistra',
+  RM: 'Esterno destro',
+  LM: 'Esterno sinistro',
+  CDM: 'Mediano',
+  LDM: 'Mediano sinistro',
+  RDM: 'Mediano destro',
+  CM: 'Centrocampista',
+  LCM: 'Mezzala sinistra',
+  RCM: 'Mezzala destra',
+  CAM: 'Trequartista',
+  LAM: 'Trequartista sinistro',
+  RAM: 'Trequartista destro',
+  RW: 'Ala destra',
+  LW: 'Ala sinistra',
+  ST: 'Attaccante',
+  LS: 'Attaccante',
+  RS: 'Attaccante',
+  CF: 'Attaccante',
+  DF: 'Difensore',
+  MF: 'Centrocampista',
+  FW: 'Attaccante',
+  W: 'Esterno',
 };
 
 const FOOT_IT: Record<string, string> = {
@@ -121,7 +151,7 @@ export function localizePosition(
     .map((part) => {
       const raw = part.trim().toUpperCase();
       const code = POSITION_CANONICAL[raw] ?? raw;
-      if (locale === 'it') return POSITION_IT[code] ?? part.trim();
+      if (locale === 'it') return POSITION_IT[code] ?? PDF_ROLE_IT[code] ?? part.trim();
       return code;
     })
     .join(' / ');
@@ -178,36 +208,6 @@ const PDF_CODE_ALIASES: Record<string, string> = {
   WINGER: 'W',
   'TERZINO DX': 'RB',
   'TERZINO SX': 'LB',
-};
-
-const PDF_ROLE_IT: Record<string, string> = {
-  GK: 'Portiere',
-  CB: 'Difensore centrale',
-  RB: 'Terzino destro',
-  LB: 'Terzino sinistro',
-  RWB: 'Esterno destro',
-  LWB: 'Esterno sinistro',
-  RM: 'Esterno destro',
-  LM: 'Esterno sinistro',
-  CDM: 'Mediano',
-  LDM: 'Mediano sinistro',
-  RDM: 'Mediano destro',
-  CM: 'Centrocampista centrale',
-  LCM: 'Mezzala sinistra',
-  RCM: 'Mezzala destra',
-  CAM: 'Trequartista',
-  LAM: 'Trequartista sinistro',
-  RAM: 'Trequartista destro',
-  RW: 'Ala destra',
-  LW: 'Ala sinistra',
-  ST: 'Attaccante',
-  LS: 'Attaccante',
-  RS: 'Attaccante',
-  CF: 'Attaccante',
-  DF: 'Difensore',
-  MF: 'Centrocampista',
-  FW: 'Attaccante',
-  W: 'Esterno',
 };
 
 /** Role label for PDFs: English abbreviations on EN, full Italian words on IT. */

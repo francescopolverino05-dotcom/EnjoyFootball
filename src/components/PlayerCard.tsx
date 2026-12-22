@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
 import { localizePdfPosition } from '../i18n/positions';
+import { getPlayerTechStats } from '../data/playerMatchStats';
 import {
   playerInitials,
   playerPhotoUrl,
@@ -21,6 +22,12 @@ function squadLabel(
   return squad;
 }
 
+function minutesLabel(minutes: number, unknown: number, appearances: number): string {
+  if (appearances === 0) return '0';
+  if (unknown === appearances) return '–';
+  return unknown > 0 ? `${minutes}*` : String(minutes);
+}
+
 interface PlayerCardProps {
   player: Player;
 }
@@ -31,6 +38,12 @@ export default function PlayerCard({ player }: PlayerCardProps) {
   const squadClass = playerSquadClass(player.squad);
   const label = squadLabel(player.squad, t);
   const positionLabel = localizePdfPosition(player.positionShort, locale);
+  const secondary = (player.secondaryPositions ?? []).map((code) =>
+    localizePdfPosition(code, locale)
+  );
+  const stats = getPlayerTechStats(player.slug);
+  const cards = stats.total.yellowCards + stats.total.redCards;
+  const gps = stats.gps;
 
   return (
     <Link to={`/players/${player.slug}`} className="match-card player-card">
@@ -51,11 +64,50 @@ export default function PlayerCard({ player }: PlayerCardProps) {
           <div className="match-card-title notranslate" translate="no">
             {player.displayName}
           </div>
-          <div className="player-card-position notranslate" translate="no">
-            {positionLabel}
+          <div className="player-role-pills">
+            <span className="player-role-pill is-primary notranslate" translate="no">
+              {positionLabel}
+            </span>
+            {secondary.map((role) => (
+              <span
+                key={role}
+                className="player-role-pill is-secondary notranslate"
+                translate="no"
+              >
+                {role}
+              </span>
+            ))}
           </div>
         </div>
       </div>
+      <dl className="player-card-kpis">
+        <div>
+          <dt>{t('playerCardApps')}</dt>
+          <dd>{stats.total.appearances}</dd>
+        </div>
+        <div>
+          <dt>{t('playerCardMinutes')}</dt>
+          <dd>
+            {minutesLabel(
+              stats.total.minutes,
+              stats.total.minutesUnknown,
+              stats.total.appearances
+            )}
+          </dd>
+        </div>
+        <div>
+          <dt>{t('playerCardGoals')}</dt>
+          <dd>{stats.total.goals}</dd>
+        </div>
+        <div>
+          <dt>{t('playerCardCards')}</dt>
+          <dd>{cards}</dd>
+        </div>
+        <div>
+          <dt>{t('playerCardGps')}</dt>
+          <dd>{gps ? `${gps.avgDistanceM} m` : '–'}</dd>
+        </div>
+      </dl>
       <div className="match-card-meta">
         <span className={`squad-badge ${squadClass}`}>{label}</span>
       </div>

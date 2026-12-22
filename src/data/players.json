@@ -16,7 +16,7 @@
     {
       "slug": "anic-ivan",
       "displayName": "Anic Ivan",
-      "positionShort": "AM",
+      "positionShort": "CDM",
       "age": 19,
       "birthDate": "16/01/2007",
       "foot": "Right",
@@ -24,7 +24,11 @@
       "weightKg": 78.3,
       "bmi": 21.9,
       "squad": "Primavera",
-      "photoPath": "/players/anic-ivan.png"
+      "photoPath": "/players/anic-ivan.png",
+      "secondaryPositions": [
+        "CM",
+        "CAM"
+      ]
     },
     {
       "slug": "ascione-simone",
@@ -42,7 +46,7 @@
     {
       "slug": "barido-francisco-martin",
       "displayName": "Baridó Francisco Martin",
-      "positionShort": "AM",
+      "positionShort": "CDM",
       "age": 18,
       "birthDate": "01/01/2008",
       "foot": "Left",
@@ -50,7 +54,11 @@
       "weightKg": null,
       "bmi": null,
       "squad": "Primavera",
-      "photoPath": "/players/barido-francisco-martin.png"
+      "photoPath": "/players/barido-francisco-martin.png",
+      "secondaryPositions": [
+        "CM",
+        "CAM"
+      ]
     },
     {
       "slug": "branchizio-agostino",
@@ -68,7 +76,7 @@
     {
       "slug": "candela-ivan-giovanni",
       "displayName": "Candela Ivan Giovanni",
-      "positionShort": "LWB",
+      "positionShort": "LB",
       "age": 18,
       "birthDate": "28/03/2008",
       "foot": "Left",
@@ -78,9 +86,12 @@
       "squad": "Primavera",
       "photoPath": "/players/candela-ivan-giovanni.png",
       "notes": {
-        "en": "Can also play CB or LWB.",
-        "it": "Può giocare anche CB o LWB."
-      }
+        "en": "Can also play centre-back.",
+        "it": "Può giocare anche da difensore centrale."
+      },
+      "secondaryPositions": [
+        "CB"
+      ]
     },
     {
       "slug": "capasso-antonio",
@@ -98,7 +109,7 @@
     {
       "slug": "chiaiese-riccardo",
       "displayName": "Chiaiese Riccardo",
-      "positionShort": "LWB",
+      "positionShort": "LB",
       "age": 16,
       "birthDate": "25/08/2009",
       "foot": "Left",
@@ -163,7 +174,7 @@
     {
       "slug": "esposito-luigi",
       "displayName": "Esposito Luigi",
-      "positionShort": "AM",
+      "positionShort": "RW",
       "age": 18,
       "birthDate": "19/06/2008",
       "foot": "Left",
@@ -176,7 +187,7 @@
     {
       "slug": "favicchio-elia",
       "displayName": "Favicchio Elia",
-      "positionShort": "AM",
+      "positionShort": "LW",
       "age": 18,
       "birthDate": "12/03/2008",
       "foot": "Right",
@@ -210,7 +221,11 @@
       "weightKg": null,
       "bmi": null,
       "squad": "Primavera",
-      "photoPath": "/players/liccardo.jpg"
+      "photoPath": "/players/liccardo.jpg",
+      "secondaryPositions": [
+        "RB",
+        "RW"
+      ]
     },
     {
       "slug": "lieto-claudio",
@@ -267,7 +282,7 @@
     {
       "slug": "melnyk-mykyta",
       "displayName": "Melnyk Mykyta",
-      "positionShort": "RWB",
+      "positionShort": "RB",
       "age": 18,
       "birthDate": "08/01/2008",
       "foot": "Right",
@@ -277,9 +292,12 @@
       "squad": "Primavera",
       "photoPath": "/players/melnyk-mykyta.png",
       "notes": {
-        "en": "Can also play LWB and CB.",
-        "it": "Può giocare anche LWB e CB."
-      }
+        "en": "Can also play left-back.",
+        "it": "Può giocare anche da terzino sinistro."
+      },
+      "secondaryPositions": [
+        "LB"
+      ]
     },
     {
       "slug": "merone-alessandro-emanuele",
@@ -375,7 +393,7 @@
     {
       "slug": "riccio-luigi",
       "displayName": "Riccio Luigi",
-      "positionShort": "AM",
+      "positionShort": "CM",
       "age": 17,
       "birthDate": "20/03/2009",
       "foot": "Right",
@@ -383,12 +401,16 @@
       "weightKg": 71,
       "bmi": 23.2,
       "squad": "Primavera",
-      "photoPath": "/players/riccio-luigi.png"
+      "photoPath": "/players/riccio-luigi.png",
+      "secondaryPositions": [
+        "CDM",
+        "CAM"
+      ]
     },
     {
       "slug": "rovetini-alessandro",
       "displayName": "Rovetini Alessandro",
-      "positionShort": "AM",
+      "positionShort": "CM",
       "age": 18,
       "birthDate": "18/04/2008",
       "foot": "Right",
@@ -396,7 +418,13 @@
       "weightKg": 77,
       "bmi": 24.3,
       "squad": "Primavera",
-      "photoPath": "/players/rovetini-alessandro.png"
+      "photoPath": "/players/rovetini-alessandro.png",
+      "secondaryPositions": [
+        "CAM",
+        "LW",
+        "RW",
+        "ST"
+      ]
     },
     {
       "slug": "russo-giorgio",
@@ -414,7 +442,7 @@
     {
       "slug": "santella-alessandro",
       "displayName": "Santella Alessandro",
-      "positionShort": "LWB",
+      "positionShort": "LB",
       "age": 18,
       "birthDate": "25/01/2008",
       "foot": "Left",
@@ -422,7 +450,10 @@
       "weightKg": 74,
       "bmi": 20.9,
       "squad": "Primavera",
-      "photoPath": "/players/santella-alessandro.png"
+      "photoPath": "/players/santella-alessandro.png",
+      "secondaryPositions": [
+        "RB"
+      ]
     },
     {
       "slug": "saviano-raffaele-junior",
@@ -453,7 +484,7 @@
     {
       "slug": "zappala-andrea",
       "displayName": "Zappalá Andrea",
-      "positionShort": "CB",
+      "positionShort": "RB",
       "age": 17,
       "birthDate": "13/01/2009",
       "foot": "Right",
@@ -465,7 +496,11 @@
       "notes": {
         "en": "Can play anywhere in defence.",
         "it": "Può giocare in ogni ruolo della difesa."
-      }
+      },
+      "secondaryPositions": [
+        "LB",
+        "CB"
+      ]
     }
   ]
 }

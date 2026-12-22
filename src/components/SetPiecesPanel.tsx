@@ -1,34 +1,52 @@
 import SetPiecePitch, { SP_OUTCOME_COLOR } from '../components/SetPiecePitch';
 import type { OppositionSetPieces, SpPanel, SpSection } from '../data/setPieces';
+import { localizePreferredFoot } from '../i18n/positions';
 import { useLanguage } from '../i18n/LanguageContext';
+import {
+  compactSource,
+  keyFactChips,
+  panelFactChips,
+  sectionFactChips,
+  type SpFactChip,
+} from '../utils/setPieceFacts';
 
-const card: React.CSSProperties = { flex: 1, minWidth: 300, background: 'var(--card-bg, rgba(255,255,255,0.04))', border: '1px solid rgba(127,127,127,0.25)', borderRadius: 10, padding: 14 };
-const noteStyle: React.CSSProperties = { marginTop: 8, padding: 8, borderLeft: '3px solid #2e9e5b', background: 'rgba(46,158,91,0.1)', fontSize: 13 };
-const cell: React.CSSProperties = { padding: 5, borderBottom: '1px solid rgba(127,127,127,0.25)', textAlign: 'right' };
-const first: React.CSSProperties = { ...cell, textAlign: 'left' };
-
-function Panel({ title, panel }: { title: string; panel?: SpPanel }) {
-  const { t, L } = useLanguage();
+function FactChips({ chips }: { chips: SpFactChip[] }) {
+  if (!chips.length) return null;
   return (
-    <div style={card}>
-      <h4 style={{ margin: '0 0 8px', fontSize: 12, letterSpacing: 1, opacity: 0.7 }}>{title}</h4>
-      <SetPiecePitch panel={panel} label={title} />
-      {panel?.note && <div style={noteStyle}><b>{panel.noteTitle ? L(panel.noteTitle) : t('spTakers')}</b> {L(panel.note)}</div>}
-      {panel?.orderedNotes?.length ? (
-        <div style={noteStyle}>
-          <b>{L(panel.orderedNotesTitle)}</b>
-          <ol style={{ margin: '4px 0 0 18px', padding: 0 }}>
-            {panel.orderedNotes.map((n, i) => <li key={i}>{L(n)}</li>)}
-          </ol>
-        </div>
-      ) : null}
+    <div className="sp-fact-chips">
+      {chips.map((chip) => (
+        <span key={chip.key} className="sp-fact-chip">
+          {chip.label ? <b>{chip.label}:</b> : null} {chip.value}
+        </span>
+      ))}
     </div>
   );
 }
 
-const legendChip: React.CSSProperties = { display: 'inline-flex', alignItems: 'center', gap: 5, marginRight: 14, whiteSpace: 'nowrap' };
+function Panel({
+  title,
+  panel,
+}: {
+  title: string;
+  panel?: SpPanel;
+}) {
+  const { t, locale } = useLanguage();
+  const chips = panelFactChips(panel, locale, {
+    taker: t('spFactTaker'),
+    foot: t('spFactFoot'),
+    zone: t('spFactZone'),
+    delivery: t('spFactDelivery'),
+    outcome: t('spFactOutcome'),
+  });
+  return (
+    <div className="sp-panel-card">
+      <h4 className="sp-panel-title">{title}</h4>
+      <SetPiecePitch panel={panel} label={title} />
+      <FactChips chips={chips} />
+    </div>
+  );
+}
 
-/** Colour key for the outcome arrows; only rendered when a section's arrows carry outcomes. */
 function Legend({ data }: { data?: SpSection }) {
   const { t } = useLanguage();
   const arrows = [data?.left, data?.right, data?.centre].flatMap((p) => p?.arrows ?? []);
@@ -40,60 +58,94 @@ function Legend({ data }: { data?: SpSection }) {
     ['save', SP_OUTCOME_COLOR.save, t('spLegendSave')],
     ['cleared', SP_OUTCOME_COLOR.cleared, t('spLegendCleared')],
     ['offTarget', SP_OUTCOME_COLOR.offTarget, t('spLegendOff')],
-    ['short', '#00796b', t('spLegendShort')],
-  ].filter(([k]) => k === 'short' ? arrows.some((a) => a.swing === 'short') : arrows.some((a) => a.outcome === k)) as [string, string, string][];
+    ['short', '#38BDF8', t('spLegendShort')],
+  ].filter(([k]) =>
+    k === 'short' ? arrows.some((a) => a.swing === 'short') : arrows.some((a) => a.outcome === k)
+  ) as [string, string, string][];
   return (
-    <div style={{ ...noteStyle, marginTop: 12 }}>
-      <b>{t('spLegend')}</b>{' '}
+    <div className="sp-legend">
+      <span className="sp-legend-label">{t('spLegend')}</span>
       {items.map(([k, c, label]) => (
-        <span key={k} style={legendChip}>
-          <span style={{ width: 18, height: 0, borderTop: `3px ${k === 'short' ? 'dashed' : 'solid'} ${c}`, display: 'inline-block' }} />
+        <span key={k} className="sp-legend-item">
+          <span
+            className="sp-legend-swatch"
+            style={{ borderTop: `3px ${k === 'short' ? 'dashed' : 'solid'} ${c}` }}
+          />
           {label}
         </span>
       ))}
       {arrows.some((a) => a.headerWon === 'confirmed') && (
-        <span style={legendChip}>
-          <span style={{ width: 12, height: 12, borderRadius: 99, background: '#ffd34d', border: '2px solid #8a6d00', display: 'inline-block' }} />
+        <span className="sp-legend-item">
+          <span className="sp-legend-header is-confirmed" />
           {t('spLegendHeaderConfirmed')}
         </span>
       )}
       {arrows.some((a) => a.headerWon === 'possible') && (
-        <span style={legendChip}>
-          <span style={{ width: 12, height: 12, borderRadius: 99, background: 'transparent', border: '2px dashed #ffd34d', display: 'inline-block' }} />
+        <span className="sp-legend-item">
+          <span className="sp-legend-header is-possible" />
           {t('spLegendHeaderPossible')}
         </span>
       )}
-      <div style={{ marginTop: 4, opacity: 0.8 }}>{t('spLegendIn')}</div>
     </div>
   );
 }
 
 function Section({ kind, data }: { kind: 'corners' | 'freeKicks'; data?: SpSection }) {
-  const { t, L } = useLanguage();
+  const { t, L, locale } = useLanguage();
   const corners = kind === 'corners';
   const title = t(corners ? 'spCorners' : 'spFreeKicks');
   const showCentre = !!data?.takers?.some((tk) => tk.fromCentre != null);
+  const takerChips = sectionFactChips(data, locale, {
+    taker: t('spFactTaker'),
+    foot: t('spFactFoot'),
+    zone: t('spFactZone'),
+    delivery: t('spFactDelivery'),
+    outcome: t('spFactOutcome'),
+  });
   return (
-    <section style={{ marginTop: 24 }}>
+    <section className="sp-section">
       <div className="section-title">{title}</div>
-      <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap' }}>
+      <FactChips chips={takerChips} />
+      <div className="sp-panel-grid">
         <Panel title={t(corners ? 'spLeftCorners' : 'spLeftFreeKicks')} panel={data?.left} />
         <Panel title={t(corners ? 'spRightCorners' : 'spRightFreeKicks')} panel={data?.right} />
         {data?.centre && <Panel title={t('spCentreFreeKicks')} panel={data.centre} />}
       </div>
       <Legend data={data} />
-      <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: 13, marginTop: 12 }}>
-        <thead>
-          <tr><th style={first}>{t(corners ? 'spCornersTakers' : 'spFreeKicksTakers')}</th><th style={cell}>{t('spFoot')}</th><th style={cell}>{title}</th><th style={cell}>{t('spFromLeft')}</th><th style={cell}>{t('spFromRight')}</th>{showCentre && <th style={cell}>{t('spFromCentre')}</th>}</tr>
-        </thead>
-        <tbody>
-          {data?.takers?.length ? data.takers.map((tk, i) => (
-            <tr key={i}><td style={first}>{L(tk.player)}</td><td style={cell}>{L(tk.foot)}</td><td style={cell}>{tk.total}</td><td style={cell}>{tk.fromLeft}</td><td style={cell}>{tk.fromRight}</td>{showCentre && <td style={cell}>{tk.fromCentre ?? 0}</td>}</tr>
-          )) : (
-            <tr><td style={{ ...first, opacity: 0.6 }} colSpan={showCentre ? 6 : 5}>{t('spNotFilled')}</td></tr>
-          )}
-        </tbody>
-      </table>
+      <div className="sp-takers-wrap">
+        <table className="sp-takers-table">
+          <thead>
+            <tr>
+              <th>{t(corners ? 'spCornersTakers' : 'spFreeKicksTakers')}</th>
+              <th>{t('spFoot')}</th>
+              <th>{title}</th>
+              <th>{t('spFromLeft')}</th>
+              <th>{t('spFromRight')}</th>
+              {showCentre && <th>{t('spFromCentre')}</th>}
+            </tr>
+          </thead>
+          <tbody>
+            {data?.takers?.length ? (
+              data.takers.map((tk, i) => (
+                <tr key={i}>
+                  <td>{L(tk.player)}</td>
+                  <td>{localizePreferredFoot(L(tk.foot), locale)}</td>
+                  <td>{tk.total}</td>
+                  <td>{tk.fromLeft}</td>
+                  <td>{tk.fromRight}</td>
+                  {showCentre && <td>{tk.fromCentre ?? 0}</td>}
+                </tr>
+              ))
+            ) : (
+              <tr>
+                <td className="sp-empty" colSpan={showCentre ? 6 : 5}>
+                  {t('spNotFilled')}
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </div>
     </section>
   );
 }
@@ -103,19 +155,23 @@ export default function SetPiecesPanel({
   hideMissingSections = false,
 }: {
   data?: OppositionSetPieces;
-  /** Library filters pass one section as undefined and should not draw the empty counterpart. */
   hideMissingSections?: boolean;
 }) {
-  const { L } = useLanguage();
+  const { t, locale } = useLanguage();
   const showCorners = !hideMissingSections || Boolean(data?.corners);
   const showFreeKicks = !hideMissingSections || Boolean(data?.freeKicks);
+  const source = compactSource(data?.source, locale);
+  const keyChips = keyFactChips(data?.keyNotes, locale, {
+    zone: t('spFactZone'),
+    delivery: t('spFactDelivery'),
+    outcome: t('spFactOutcome'),
+  });
   return (
     <div className="set-pieces-panel">
-      {data?.source ? <p className="video-hint">{L(data.source)}</p> : null}
-      {data?.keyNotes?.length ? (
-        <section style={{ marginTop: 16 }}>
-          <div className="section-title">{L(data.keyNotesTitle)}</div>
-          {data.keyNotes.map((n, i) => <div key={i} style={noteStyle}>{L(n)}</div>)}
+      {source ? <p className="video-hint">{source}</p> : null}
+      {keyChips.length ? (
+        <section className="sp-key-facts">
+          <FactChips chips={keyChips} />
         </section>
       ) : null}
       {showCorners ? <Section kind="corners" data={data?.corners} /> : null}
