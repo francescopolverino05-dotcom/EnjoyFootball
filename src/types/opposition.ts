@@ -45,6 +45,14 @@ export interface OppositionSquadPlayer {
   diffida?: boolean;
 }
 
+/** Structured substitution from a scouted XI (preferred over parsing notes). */
+export interface OppositionFormationSub {
+  playerIn: string;
+  playerOut?: string;
+  minute?: string;
+  role?: string;
+}
+
 /** Named scouted XI (recent game or combined). */
 export interface OppositionScoutedFormation {
   id: string;
@@ -52,6 +60,8 @@ export interface OppositionScoutedFormation {
   system: string;
   players: PitchPlayer[];
   notes?: Localized;
+  /** Structured subs when known; OpponentPage falls back to parseSubs(notes). */
+  subs?: OppositionFormationSub[];
 }
 
 /** One player in a depth slot, ordered by starts in that role. */

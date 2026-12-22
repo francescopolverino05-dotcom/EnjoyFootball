@@ -789,6 +789,34 @@ function positionsForPlayer(slug: string, players: Player[]): string[] {
 }
 
 /** Appearance names on Napoli sheets that match no squad profile (for audits). */
+export interface NapoliDisciplineRow {
+  slug: string;
+  name: string;
+  yellowCards: number;
+  redCards: number;
+}
+
+/** Napoli season yellow/red totals from recorded match sheets. Players with zero cards are omitted. */
+export function getNapoliSeasonDiscipline(): NapoliDisciplineRow[] {
+  return getAllPlayers()
+    .map((player) => {
+      const stats = getPlayerTechStats(player.slug);
+      return {
+        slug: player.slug,
+        name: player.displayName,
+        yellowCards: stats.total.yellowCards,
+        redCards: stats.total.redCards,
+      };
+    })
+    .filter((row) => row.yellowCards > 0 || row.redCards > 0)
+    .sort(
+      (a, b) =>
+        b.redCards - a.redCards ||
+        b.yellowCards - a.yellowCards ||
+        a.name.localeCompare(b.name, 'it')
+    );
+}
+
 export function getUnmatchedAppearanceNames(): string[] {
   const players = getAllPlayers();
   const out = new Set<string>();

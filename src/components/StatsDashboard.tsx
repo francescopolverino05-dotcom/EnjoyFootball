@@ -79,15 +79,20 @@ export default function StatsDashboard({
 
   const tabs = allTabs.filter(([id]) => {
     if (id === 'fullmatch') return Boolean(match.video?.fullMatch);
-    if (!hideEmptyTabs) return true;
-    if (id === 'dynamics') return match.dynamics.length > 0;
-    if (id === 'teamstats') return match.teamStats.length > 0;
+    if (id === 'dynamics') return !hideEmptyTabs || match.dynamics.length > 0;
+    if (id === 'teamstats') return !hideEmptyTabs || match.teamStats.length > 0;
     if (id === 'playerstats') return hasPlayerStats;
-    if (id === 'gkanalysis') return hasGk;
+    if (id === 'gkanalysis') return !hideEmptyTabs || hasGk;
     if (id === 'clips') {
-      return match.clips.length > 0 || Boolean(match.clipTabs?.tabs.length);
+      return (
+        !hideEmptyTabs ||
+        match.clips.length > 0 ||
+        Boolean(match.clipTabs?.tabs.length)
+      );
     }
-    if (id === 'videoanalysis') return match.analysisVideos.length > 0;
+    if (id === 'videoanalysis') {
+      return !hideEmptyTabs || match.analysisVideos.length > 0;
+    }
     if (id === 'physicalload') return hasPhysicalLoad;
     return true;
   });
@@ -99,6 +104,8 @@ export default function StatsDashboard({
     tabs.some(([id]) => id === activeTab)
       ? activeTab
       : (tabs[0]?.[0] ?? 'dynamics');
+
+  if (tabs.length === 0) return null;
 
   return (
     <>

@@ -3,6 +3,7 @@ import { localizePdfPosition } from '../i18n/positions';
 import { activeSuspension, suspensionTooltip } from '../utils/availability';
 import { parseSubs } from '../utils/parseSubs';
 import { applyPrimavera2PitchNumbers } from '../utils/primavera2Shirts';
+import DisciplinePanel from '../components/DisciplinePanel';
 import SetPiecesPanel from '../components/SetPiecesPanel';
 import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
@@ -14,7 +15,7 @@ import MatchMedia from '../components/MatchMedia';
 import ReportHeader from '../components/ReportHeader';
 import OppositionSquadTable from '../components/OppositionSquadTable';
 import SquadDepthPanel from '../components/SquadDepthPanel';
-import { getMatchBySlug } from '../data/matches';
+import { getMatchBySlug, getPreviousMeeting } from '../data/matches';
 import { teamCrestUrl } from '../data/teamLogos';
 import {
   getFixturePack,
@@ -120,7 +121,13 @@ export default function OpponentPage() {
     players: isPrimavera2TeamId(opponent.id)
       ? applyPrimavera2PitchNumbers(f.players, f.system, opponent.id)
       : f.players,
-    subs: parseSubs(typeof f.notes === 'string' ? f.notes : f.notes?.en, f.players, opponent.squad),
+    subs: (f.subs?.length
+      ? f.subs.map((sub) => ({
+          name: sub.playerIn,
+          role: sub.role,
+          minute: sub.minute,
+        }))
+      : parseSubs(typeof f.notes === 'string' ? f.notes : f.notes?.en, f.players, opponent.squad)),
   }));
   const unavailable = opponent.squad.flatMap((p) => {
     const s = activeSuspension(p, today);
@@ -166,9 +173,7 @@ export default function OpponentPage() {
             ...(useScoutedStarters ? { unavailable } : {}),
           };
         });
-  const firstLeg = selectedMatch?.firstLegSlug
-    ? getMatchBySlug(selectedMatch.firstLegSlug)
-    : undefined;
+  const firstLeg = selectedMatch ? getPreviousMeeting(selectedMatch) : undefined;
   const reserveFourth =
     Boolean(firstLeg) && refSlotLimit >= OPPOSITION_MAX_REFERENCE_MATCHES;
   const refCap = refSlotLimit - (reserveFourth ? 1 : 0);
@@ -289,6 +294,7 @@ export default function OpponentPage() {
         ) : (
           <p className="home-empty">{t('oppositionNoOurFixtures')}</p>
         )}
+        <DisciplinePanel opponent={opponent} compact />
       </div>
 
       <div className="report-page">

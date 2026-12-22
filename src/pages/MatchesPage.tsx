@@ -9,6 +9,8 @@ import {
 } from '../data/matchCompetitions';
 import MatchCard from '../components/MatchCard';
 import ReportHeader from '../components/ReportHeader';
+import UpcomingFixtures from '../components/UpcomingFixtures';
+import { isUpcomingMatch } from '../data/matches';
 import { useLanguage } from '../i18n/LanguageContext';
 
 export default function MatchesPage() {
@@ -21,6 +23,10 @@ export default function MatchesPage() {
   const selectedCompetition =
     competitions.find((group) => group.id === selectedCompetitionId) ??
     competitions[0];
+  const upcomingMatches =
+    selectedCompetition?.matches.filter((match) => isUpcomingMatch(match)) ?? [];
+  const playedMatches =
+    selectedCompetition?.matches.filter((match) => !isUpcomingMatch(match)) ?? [];
 
   return (
     <div className="app-shell">
@@ -41,7 +47,7 @@ export default function MatchesPage() {
         <div className="section-title" id="matches-list-heading">
           {t('matches')}
           {selectedCompetition
-            ? ` (${selectedCompetition.matches.length})`
+            ? ` (${playedMatches.length})`
             : ` (${matches.length})`}
         </div>
         {!selectedCompetition ? (
@@ -81,11 +87,18 @@ export default function MatchesPage() {
               {selectedCompetition.matches.length === 0 ? (
                 <p className="home-empty">{t('noMatchesInCompetition')}</p>
               ) : (
-                <div className="match-grid">
-                  {selectedCompetition.matches.map((match) => (
-                    <MatchCard key={match.id} match={match} />
-                  ))}
-                </div>
+                <>
+                  {playedMatches.length === 0 ? (
+                    <p className="home-empty">{t('noPlayedMatchesInCompetition')}</p>
+                  ) : (
+                    <div className="match-grid">
+                      {playedMatches.map((match) => (
+                        <MatchCard key={match.id} match={match} />
+                      ))}
+                    </div>
+                  )}
+                  <UpcomingFixtures matches={upcomingMatches} />
+                </>
               )}
             </section>
           </div>
