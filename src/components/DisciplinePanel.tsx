@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { getNapoliSeasonDiscipline } from '../data/playerMatchStats';
+import { getNapoliPrimavera2AtRisk } from '../data/playerMatchStats';
 import {
   opponentDiffidati,
   opponentSuspensions,
@@ -23,7 +23,7 @@ export default function DisciplinePanel({
   const today = todayIsoDate();
   const suspensions = opponent ? opponentSuspensions(opponent, today) : [];
   const diffidati = opponent ? opponentDiffidati(opponent) : [];
-  const napoli = getNapoliSeasonDiscipline();
+  const napoliAtRisk = getNapoliPrimavera2AtRisk();
 
   return (
     <section
@@ -65,39 +65,27 @@ export default function DisciplinePanel({
         </div>
 
         <div className="discipline-col">
-          <h3 className="discipline-col-title">{t('disciplineNapoliCards')}</h3>
-          {napoli.length === 0 ? (
-            <p className="home-empty">{t('disciplineNapoliEmpty')}</p>
+          <h3 className="discipline-col-title">{t('disciplineNapoliAtRisk')}</h3>
+          {napoliAtRisk.length === 0 ? (
+            <p className="home-empty">{t('disciplineNapoliClear')}</p>
           ) : (
-            <table className="standings-table discipline-table">
-              <thead>
-                <tr>
-                  <th scope="col">{t('statsColPlayer')}</th>
-                  <th scope="col">{t('disciplineYellows')}</th>
-                  <th scope="col">{t('disciplineReds')}</th>
-                </tr>
-              </thead>
-              <tbody>
-                {napoli.map(
-                  (row) => (
-                    <tr
-                      key={row.slug}
-                      className={
-                        row.yellowCards >= 4 || row.redCards > 0
-                          ? 'discipline-at-risk'
-                          : undefined
-                      }
-                    >
-                      <td className="standings-team">
-                        <Link to={`/players/${row.slug}`}>{row.name}</Link>
-                      </td>
-                      <td className="stats-value-cell">{row.yellowCards}</td>
-                      <td className="stats-value-cell">{row.redCards}</td>
-                    </tr>
-                  )
-                )}
-              </tbody>
-            </table>
+            <ul className="discipline-list">
+              {napoliAtRisk.map((row) => (
+                <li key={row.slug} className="discipline-at-risk-row">
+                  <Link to={`/players/${row.slug}`} className="discipline-name">
+                    {row.name}
+                  </Link>
+                  <span className="discipline-risk-label">
+                    {t('disciplineDiffidaYellows').replace(
+                      '{n}',
+                      String(row.yellowCards)
+                    )}
+                    {' · '}
+                    {t('disciplineOneYellowFromBan')}
+                  </span>
+                </li>
+              ))}
+            </ul>
           )}
         </div>
       </div>

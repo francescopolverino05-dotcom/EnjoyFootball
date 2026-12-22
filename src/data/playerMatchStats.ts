@@ -796,25 +796,40 @@ export interface NapoliDisciplineRow {
   redCards: number;
 }
 
-/** Napoli season yellow/red totals from recorded match sheets. Players with zero cards are omitted. */
-export function getNapoliSeasonDiscipline(): NapoliDisciplineRow[] {
+/**
+ * Primavera 2 diffida: 4th, 9th, 14th… yellow. The next booking is a ban.
+ * A past red card does not put a player in diffida.
+ */
+export function isPrimavera2Diffida(yellowCards: number): boolean {
+  return yellowCards > 0 && yellowCards % 5 === 4;
+}
+
+/** Napoli Primavera 2 yellow/red totals from recorded match sheets. */
+export function getNapoliPrimavera2Discipline(): NapoliDisciplineRow[] {
   return getAllPlayers()
     .map((player) => {
-      const stats = getPlayerTechStats(player.slug);
+      const line = getPlayerTechStats(player.slug).byCompetition.primavera2;
       return {
         slug: player.slug,
         name: player.displayName,
-        yellowCards: stats.total.yellowCards,
-        redCards: stats.total.redCards,
+        yellowCards: line.yellowCards,
+        redCards: line.redCards,
       };
     })
     .filter((row) => row.yellowCards > 0 || row.redCards > 0)
     .sort(
       (a, b) =>
-        b.redCards - a.redCards ||
         b.yellowCards - a.yellowCards ||
+        b.redCards - a.redCards ||
         a.name.localeCompare(b.name, 'it')
     );
+}
+
+/** Napoli players one Primavera 2 yellow away from a ban. */
+export function getNapoliPrimavera2AtRisk(): NapoliDisciplineRow[] {
+  return getNapoliPrimavera2Discipline().filter((row) =>
+    isPrimavera2Diffida(row.yellowCards)
+  );
 }
 
 export function getUnmatchedAppearanceNames(): string[] {

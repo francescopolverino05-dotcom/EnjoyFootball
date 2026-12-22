@@ -6393,9 +6393,20 @@ a.gacon-ind-row:hover {
   gap: 8px;
   align-items: center;
 }
-.discipline-name { font-weight: 700; }
+.discipline-name { font-weight: 700; color: inherit; text-decoration: none; }
 .discipline-table { width: 100%; }
 .discipline-at-risk { background: rgba(196, 81, 72, 0.08); }
+.discipline-at-risk-row {
+  background: rgba(196, 81, 72, 0.08);
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+.discipline-risk-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #a33b32;
+  text-align: right;
+}
 .discipline-panel--compact { margin-top: 16px; }
 .upcoming-fixtures-toggle {
   width: 100%;
