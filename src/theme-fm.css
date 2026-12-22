@@ -122,7 +122,7 @@ body,
 .section-title,
 .match-card-score,
 .standings-row--us td {
-  color: #f8fafc;
+  color: #ffffff;
 }
 
 .brand-sub-text,
@@ -136,41 +136,46 @@ body,
   color: var(--fm-muted);
 }
 
+.home-pulse-headline,
+.calendar-view-title,
+.calendar-agenda-title,
+.training-week-title,
+.match-competition-title,
+.player-profile-name,
+.player-group-title,
+.notes-column-title,
+.analysis-section-title,
+.team-stats-section-title,
+.match-card-first-leg,
+.opponent-card-next-date,
+.section-title a,
+.readiness-opponent a,
+.standings-team a,
+.standings-team-link {
+  color: var(--title-ink, #ffffff);
+}
+
 .back-link,
 .upcoming-fixture-last,
 .section-title-link:hover,
-.home-pulse-headline,
 .home-tile-link,
 .home-week-link,
 .home-table-comp-link-arrow,
 .home-cup-chip a,
 .home-credit-strip-name,
 .calendar-event-open,
-.calendar-view-title,
-.calendar-agenda-title,
-.training-week-title,
-.match-competition-title,
-.player-profile-name,
-.notes-column-title,
-.analysis-section-title,
-.team-stats-section-title,
 .first-leg-links a,
-.match-card-first-leg,
-.opponent-card-next-date,
 .player-tech-log-link,
 .pdf-action--secondary,
 .opposition-squad-pdf-btn,
 .standings-matchday-btn,
 .video-hint a,
 .home-section-hint a,
-.section-title a,
-.readiness-opponent a,
-.standings-team a,
 .physical-load-table a,
 .report-page p a,
 .app-search-hit,
 .app-search-hit-title {
-  color: var(--gold, #f5c451);
+  color: var(--link, #34d399);
 }
 
 .back-link:hover,
@@ -194,7 +199,7 @@ body,
 .standings-team-link:hover,
 .stats-match-link:hover,
 .home-table-comp-link:hover {
-  color: var(--gold-hover, #ffe08a);
+  color: var(--link-hover, #6ee7b7);
 }
 
 .napoli-logo,
