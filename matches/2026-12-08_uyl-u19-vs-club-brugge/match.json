@@ -70,5 +70,10 @@
       "en": "Full match hosted on Vimeo.",
       "it": "Partita intera su Vimeo."
     }
+  },
+  "gpsStats": [],
+  "appearances": {
+    "home": [],
+    "away": []
   }
 }

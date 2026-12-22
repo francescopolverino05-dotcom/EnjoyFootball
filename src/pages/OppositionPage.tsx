@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
+import DisciplinePanel from '../components/DisciplinePanel';
+import NextOpponentReadiness from '../components/NextOpponentReadiness';
 import OpponentCard from '../components/OpponentCard';
 import ReportHeader from '../components/ReportHeader';
 import {
@@ -32,6 +34,9 @@ export default function OppositionPage() {
           competition={t('season')}
         />
       </div>
+
+      <NextOpponentReadiness />
+      <DisciplinePanel opponent={nextTarget?.opponent ?? null} />
 
       <section className="home-section" aria-labelledby="opposition-heading">
         <div className="section-title" id="opposition-heading">

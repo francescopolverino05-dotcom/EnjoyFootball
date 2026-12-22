@@ -789,6 +789,49 @@ function positionsForPlayer(slug: string, players: Player[]): string[] {
 }
 
 /** Appearance names on Napoli sheets that match no squad profile (for audits). */
+export interface NapoliDisciplineRow {
+  slug: string;
+  name: string;
+  yellowCards: number;
+  redCards: number;
+}
+
+/**
+ * Primavera 2 diffida: 4th, 9th, 14th… yellow. The next booking is a ban.
+ * A past red card does not put a player in diffida.
+ */
+export function isPrimavera2Diffida(yellowCards: number): boolean {
+  return yellowCards > 0 && yellowCards % 5 === 4;
+}
+
+/** Napoli Primavera 2 yellow/red totals from recorded match sheets. */
+export function getNapoliPrimavera2Discipline(): NapoliDisciplineRow[] {
+  return getAllPlayers()
+    .map((player) => {
+      const line = getPlayerTechStats(player.slug).byCompetition.primavera2;
+      return {
+        slug: player.slug,
+        name: player.displayName,
+        yellowCards: line.yellowCards,
+        redCards: line.redCards,
+      };
+    })
+    .filter((row) => row.yellowCards > 0 || row.redCards > 0)
+    .sort(
+      (a, b) =>
+        b.yellowCards - a.yellowCards ||
+        b.redCards - a.redCards ||
+        a.name.localeCompare(b.name, 'it')
+    );
+}
+
+/** Napoli players one Primavera 2 yellow away from a ban. */
+export function getNapoliPrimavera2AtRisk(): NapoliDisciplineRow[] {
+  return getNapoliPrimavera2Discipline().filter((row) =>
+    isPrimavera2Diffida(row.yellowCards)
+  );
+}
+
 export function getUnmatchedAppearanceNames(): string[] {
   const players = getAllPlayers();
   const out = new Set<string>();

@@ -1,7 +1,7 @@
 import { Link, useParams } from 'react-router-dom';
 import FirstLegReference from '../components/FirstLegReference';
 import ClipReferences from '../components/ClipReferences';
-import { getFirstLegMatch, getMatchBySlug } from '../data/matches';
+import { getMatchBySlug, getPreviousMeeting } from '../data/matches';
 import { getLeagueMatchStatsForMatchSlug } from '../data/leagueMatchStats';
 import {
   mapLeagueDynamics,
@@ -43,7 +43,12 @@ export default function MatchPage() {
       : `${match.homeTeam.shortName} ${match.score.home} – ${match.score.away} ${match.awayTeam.shortName}`;
   const microcycleDay = getMicrocycleDay(match.slug);
   const leagueSheet = getLeagueMatchStatsForMatchSlug(match.slug);
-  const firstLeg = getFirstLegMatch(match);
+  const firstLeg = getPreviousMeeting(match);
+  const hasAppearances = Boolean(
+    match.appearances &&
+      ((match.appearances.home?.length ?? 0) > 0 ||
+        (match.appearances.away?.length ?? 0) > 0)
+  );
   const bareFixture =
     match.score == null &&
     match.timeline.length === 0 &&
@@ -99,9 +104,11 @@ export default function MatchPage() {
         ) : null}
         {bareFixture ? null : (
           <>
-            <Timeline events={match.timeline} />
-            <Formations formations={match.formations} matchSlug={match.slug} />
-            {match.appearances ? (
+            {match.timeline.length > 0 ? <Timeline events={match.timeline} /> : null}
+            {match.formations.length > 0 ? (
+              <Formations formations={match.formations} matchSlug={match.slug} />
+            ) : null}
+            {hasAppearances && match.appearances ? (
               <AppearancesPanel
                 appearances={match.appearances}
                 homeTeam={match.homeTeam}

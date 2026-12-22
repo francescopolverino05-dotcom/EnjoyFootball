@@ -314,6 +314,11 @@ export interface MatchSummary {
   microcycleDay?: number | null;
   /** First-phase match slug, when this fixture reuses that report. */
   firstLegSlug?: string;
+  /**
+   * Resolved previous meeting vs the same opponent.
+   * Uses firstLegSlug when present, otherwise the latest completed match.
+   */
+  previousMeetingSlug?: string;
 }
 
 export interface MatchClipReference {

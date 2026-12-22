@@ -2082,5 +2082,6 @@
         "starter": false
       }
     ]
-  }
+  },
+  "gpsStats": []
 }
