@@ -1456,19 +1456,19 @@
     {
       "id": "vimeo-1216679970",
       "title": {
-        "en": "Set piece",
-        "it": "Palla inattiva"
+        "en": "Defending free kicks 31:03",
+        "it": "Punizioni difensive 31:03"
       },
       "comments": {
-        "en": "Set piece",
-        "it": "Palla inattiva"
+        "en": "Defending free kicks 31:03",
+        "it": "Punizioni difensive 31:03"
       },
       "minute": 31,
       "second": 3,
       "videoFile": "https://vimeo.com/1216679970/4ef71953de",
-      "section": "set-piece",
+      "section": "defending-free-kicks",
       "labels": [
-        "set-piece"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
