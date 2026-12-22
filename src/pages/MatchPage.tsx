@@ -106,7 +106,12 @@ export default function MatchPage() {
           <>
             {match.timeline.length > 0 ? <Timeline events={match.timeline} /> : null}
             {match.formations.length > 0 ? (
-              <Formations formations={match.formations} matchSlug={match.slug} />
+              <Formations
+                formations={match.formations}
+                matchSlug={match.slug}
+                homeTeamId={match.homeTeam.id}
+                awayTeamId={match.awayTeam.id}
+              />
             ) : null}
             {hasAppearances && match.appearances ? (
               <AppearancesPanel

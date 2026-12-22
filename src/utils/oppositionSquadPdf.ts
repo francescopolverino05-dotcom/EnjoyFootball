@@ -13,6 +13,8 @@ import { withGoalkeeperInSystem } from './formationSystem';
 import type { MostSubRow } from './mostSubs';
 import { applyPrimavera2PitchNumbers, shirtNumberForPrimavera2Role } from './primavera2Shirts';
 import { splitSquadListName } from './playerNameFormat';
+import { kitColorsFor } from '../data/teamKits';
+import { kitSideForScoutedFormation } from './pitchKits';
 import { birthYearOfPlayer } from './squadBirthYear';
 import blankPitch from '../assets/blank-pitch.png?inline';
 
@@ -52,11 +54,13 @@ export interface OppositionSquadPdfLabels {
   subsColApps?: string;
 }
 
-function playerDotColor(teamId: string): { fill: string; border: string; text: string } {
-  if (teamId === 'villarreal') {
-    return { fill: '#f6c400', border: '#1a1a1a', text: '#1a1a1a' };
-  }
-  return { fill: '#1e3a8a', border: '#0f172a', text: '#ffffff' };
+function playerDotColor(
+  teamId: string,
+  side: 'home' | 'away' = 'home',
+  isGk = false
+): { fill: string; border: string; text: string } {
+  const colors = kitColorsFor(teamId, side, isGk);
+  return { fill: colors.fill, border: colors.border, text: colors.text };
 }
 
 /** Match depth short name (e.g. "Strand") to a squad shirt number. */
@@ -104,6 +108,7 @@ function renderDepthSection(
   const slots = depth.slots
     .map((slot) => {
       const isGk = slot.role === 'GK';
+      const slotColors = playerDotColor(teamId, 'home', isGk);
       const slotNumber = positionShirtsOnDepth
         ? (slot.shirt ?? shirtNumberForPrimavera2Role(slot.role, depth.system, teamId))
         : null;
@@ -121,7 +126,7 @@ function renderDepthSection(
       const dotNum =
         positionShirtsOnDepth && slotNumber != null ? esc(String(slotNumber)) : '';
       return `<div class="depth-slot ${isGk ? 'is-gk' : ''}" style="top:${esc(slot.top)};left:${esc(slot.left)}">
-        <div class="depth-dot" title="${esc(slot.role)}">${dotNum}</div>
+        <div class="depth-dot" title="${esc(slot.role)}" style="background:${slotColors.fill};border-color:${slotColors.border};color:${slotColors.text}">${dotNum}</div>
         <div class="depth-stack">${names}</div>
       </div>`;
     })
@@ -272,7 +277,14 @@ function renderMiniFormationCard(
     : formation.players;
   const placed = rawPlayers.filter((p) => !p.positionUnknown);
   if (placed.length === 0) return '';
-  const colors = playerDotColor(teamId);
+  const scoutedLabel = `${localize(formation.label, 'en')} ${localize(formation.label, 'it')}`;
+  const scoutedNotes =
+    typeof formation.notes === 'string'
+      ? formation.notes
+      : `${formation.notes?.en ?? ''} ${formation.notes?.it ?? ''}`;
+  const kitSide = kitSideForScoutedFormation(teamId, scoutedLabel, scoutedNotes);
+  const colors = playerDotColor(teamId, kitSide);
+  const gkColors = playerDotColor(teamId, kitSide, true);
   const label = localize(formation.label, locale);
   const dateStr = extractShortDate(formation.notes, locale);
   const sys = formation.system.trim() ? withGoalkeeperInSystem(formation.system) : '';
@@ -283,9 +295,8 @@ function renderMiniFormationCard(
       const topStyle = p.top ? `top:${esc(p.top)};` : p.bottom ? `bottom:${esc(p.bottom)};` : 'top:50%;';
       const leftStyle = `left:${esc(clampMiniLeft(p.left))};`;
       const num = p.number != null && p.number > 0 ? esc(String(p.number)) : '';
-      const dotStyle = p.isGk
-        ? 'background:#f59e0b;border-color:#0f172a;color:#0f172a;'
-        : `background:${colors.fill};border-color:${colors.border};color:${colors.text};`;
+      const token = p.isGk ? gkColors : colors;
+      const dotStyle = `background:${token.fill};border-color:${token.border};color:${token.text};`;
       return `<div class="mini-player${p.isGk ? ' is-gk' : ''}" style="${topStyle}${leftStyle}">
         <div class="mini-dot" style="${dotStyle}">${num}</div>
         <div class="mini-name">${esc(p.name)}</div>

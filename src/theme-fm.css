@@ -791,6 +791,17 @@ textarea {
     color: #334155 !important;
   }
 
+  .pitch-player {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .pitch-player.is-suspended {
+    background: #b91c1c !important;
+    color: #ffffff !important;
+    border-color: #fecaca !important;
+  }
+
   .squad-depth-stack-item.is-suspended .squad-depth-stack-name,
   .squad-depth-stack-item.is-suspended .squad-depth-stack-name.primary,
   .squad-depth-stack-item.is-suspended .squad-depth-starts,

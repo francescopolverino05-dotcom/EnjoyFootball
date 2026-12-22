@@ -10,6 +10,7 @@ import { birthYearForDepthName, squadPlayerForDepthName } from '../utils/squadBi
 import { activeSuspension } from '../utils/availability';
 import { todayIsoDate } from '../data/opposition';
 import { DiffidaTag, SuspensionTag } from './AvailabilityTags';
+import { kitColorsFor, pitchKitStyle, type KitSide } from '../data/teamKits';
 
 interface SquadDepthPanelProps {
   depth: OppositionSquadDepth;
@@ -20,6 +21,8 @@ interface SquadDepthPanelProps {
   squad?: OppositionSquadPlayer[];
   /** Primavera 2: show Francesco's position-map number on the slot token. */
   showPositionShirts?: boolean;
+  /** Depth charts use the club Home kit as the iconic identity. */
+  kitSide?: KitSide;
 }
 
 export default function SquadDepthPanel({
@@ -28,6 +31,7 @@ export default function SquadDepthPanel({
   teamName,
   squad = [],
   showPositionShirts = false,
+  kitSide = 'home',
 }: SquadDepthPanelProps) {
   const { t, L, locale } = useLanguage();
   const today = todayIsoDate();
@@ -64,6 +68,7 @@ export default function SquadDepthPanel({
               <div
                 className={`pitch-player ${slot.role === 'GK' ? 'gk' : teamId}${primaryOut ? ' is-suspended' : ''}`}
                 title={slot.role}
+                style={pitchKitStyle(kitColorsFor(teamId, kitSide, slot.role === 'GK'))}
               >
                 {showPositionShirts
                   ? (slot.shirt ?? shirtNumberForPrimavera2Role(slot.role, depth.system, teamId) ?? '')
