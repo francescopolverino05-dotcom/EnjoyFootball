@@ -9,7 +9,6 @@ import {
   OPPOSITION_BASE_REFERENCE_MATCHES,
   OPPOSITION_MAX_REFERENCE_MATCHES,
 } from '../types/opposition';
-import { EMPTY_STRENGTHS_WEAKNESSES } from '../types/scoutNotes';
 import { getAllMatches } from './matches';
 import { manCitySetPiecesDraft } from './manCitySetPieces';
 import { perugiaSetPiecesDraft } from './perugiaSetPieces';
@@ -234,7 +233,6 @@ function club(
 export const EMPTY_FIXTURE_PACK: OppositionFixturePack = {
   referenceMatches: [],
   reportItems: [],
-  strengthsWeaknesses: EMPTY_STRENGTHS_WEAKNESSES,
 };
 
 export function getFixturePack(
@@ -244,11 +242,7 @@ export function getFixturePack(
   if (!matchSlug) return EMPTY_FIXTURE_PACK;
   const pack = opponent.fixturePacks[matchSlug];
   if (!pack) return EMPTY_FIXTURE_PACK;
-  return {
-    ...pack,
-    strengthsWeaknesses:
-      pack.strengthsWeaknesses ?? EMPTY_STRENGTHS_WEAKNESSES,
-  };
+  return pack;
 }
 
 export function oppositionClipSectionLabel(id: OppositionClipSectionId) {
@@ -4797,8 +4791,6 @@ function attachReferencePack(
     reportItems: reportItems.length
       ? reportItems
       : prev?.reportItems ?? [],
-    strengthsWeaknesses:
-      prev?.strengthsWeaknesses ?? EMPTY_STRENGTHS_WEAKNESSES,
     writtenReports: prev?.writtenReports ?? [],
   };
 }

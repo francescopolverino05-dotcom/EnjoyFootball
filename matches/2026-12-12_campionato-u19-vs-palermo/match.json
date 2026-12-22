@@ -515,7 +515,7 @@
         "it": "PPDA"
       },
       "homeValue": 10.16,
-      "awayValue": 21.0
+      "awayValue": 21
     }
   ],
   "teamStats": [
@@ -1160,9 +1160,9 @@
     "it": "Statistiche di squadra contate evento per evento dal video taggato (niente statistiche individuali: numeri non leggibili); gol, cartellini, cambi e angoli dalla distinta ufficiale."
   },
   "vimeo": {
-    "folderId": "31674596",
-    "folderUrl": "https://vimeo.com/user/170593333/folder/31674596",
-    "lastSyncedAt": "2026-12-12T19:15:34.505Z"
+    "folderId": "31794079",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31794079",
+    "lastSyncedAt": "2026-12-22T12:57:38.448Z"
   },
   "video": {
     "fullMatch": "https://vimeo.com/1254833658/c61b155c96",

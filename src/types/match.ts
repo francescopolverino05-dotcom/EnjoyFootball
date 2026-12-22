@@ -1,7 +1,5 @@
 import type { Localized } from '../i18n/translations';
 import type { ClipLabelId } from '../i18n/clipLabels';
-import type { MatchReflection } from './scoutNotes';
-
 export type { Localized };
 export type { ClipLabelId };
 
@@ -294,8 +292,6 @@ export interface MatchData {
   clipReferences?: MatchClipReferences;
   /** Per-match override of the Clips section tabs (replaces the default phase tabs). */
   clipTabs?: MatchClipTabs;
-  /** Post-match WWB/EBI (CAB/AMS) reflection notes. */
-  reflection?: MatchReflection;
 }
 
 export interface MatchSummary {

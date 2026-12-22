@@ -564,11 +564,11 @@
       "xP": 1.44,
       "xG": 0.75,
       "xGoT": 0.2,
-      "shots": 9.0,
-      "possessionPct": 50.0,
-      "fieldTiltPct": 62.0,
-      "touchesInOppBox": 17.0,
-      "passAccuracyPct": 79.0,
+      "shots": 9,
+      "possessionPct": 50,
+      "fieldTiltPct": 62,
+      "touchesInOppBox": 17,
+      "passAccuracyPct": 79,
       "ppda": 8.17,
       "medianTimeToReleaseSec": 3.81
     },
@@ -576,11 +576,11 @@
       "xP": 1.17,
       "xG": 0.6,
       "xGoT": 0.36,
-      "shots": 5.0,
-      "possessionPct": 50.0,
-      "fieldTiltPct": 38.0,
-      "touchesInOppBox": 5.0,
-      "passAccuracyPct": 79.0,
+      "shots": 5,
+      "possessionPct": 50,
+      "fieldTiltPct": 38,
+      "touchesInOppBox": 5,
+      "passAccuracyPct": 79,
       "ppda": 6.98,
       "medianTimeToReleaseSec": 3.58
     }
@@ -642,9 +642,9 @@
       "minute": 0,
       "second": 0,
       "videoFile": "https://vimeo.com/1242099722/67f05eed41",
-      "section": "other",
+      "section": "attacking-free-kicks",
       "labels": [
-        "other"
+        "attacking-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -791,9 +791,9 @@
       "minute": 6,
       "second": 35,
       "videoFile": "https://vimeo.com/1242097556/aa314e8a41",
-      "section": "other",
+      "section": "attacking-free-kicks",
       "labels": [
-        "other"
+        "attacking-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -812,9 +812,9 @@
       "minute": 1,
       "second": 34,
       "videoFile": "https://vimeo.com/1242097555/122388f2f9",
-      "section": "other",
+      "section": "attacking-free-kicks",
       "labels": [
-        "other"
+        "attacking-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -833,9 +833,9 @@
       "minute": 90,
       "second": 0,
       "videoFile": "https://vimeo.com/1242097558/e8a4f0f208",
-      "section": "other",
+      "section": "attacking-corners",
       "labels": [
-        "other"
+        "attacking-corners"
       ],
       "tags": [
         "vimeo"
@@ -854,9 +854,9 @@
       "minute": 68,
       "second": 58,
       "videoFile": "https://vimeo.com/1242097559/ed7add9344",
-      "section": "other",
+      "section": "attacking-corners",
       "labels": [
-        "other"
+        "attacking-corners"
       ],
       "tags": [
         "vimeo"
@@ -875,9 +875,9 @@
       "minute": 82,
       "second": 38,
       "videoFile": "https://vimeo.com/1242097420/c14aebf69d",
-      "section": "other",
+      "section": "defending-free-kicks",
       "labels": [
-        "other"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -896,9 +896,9 @@
       "minute": 77,
       "second": 1,
       "videoFile": "https://vimeo.com/1242097416/7d800daf7f",
-      "section": "other",
+      "section": "defending-free-kicks",
       "labels": [
-        "other"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -917,9 +917,9 @@
       "minute": 56,
       "second": 44,
       "videoFile": "https://vimeo.com/1242097400/8adcdf4b41",
-      "section": "other",
+      "section": "defending-free-kicks",
       "labels": [
-        "other"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -938,9 +938,9 @@
       "minute": 38,
       "second": 56,
       "videoFile": "https://vimeo.com/1242097396/9c293b0b0c",
-      "section": "other",
+      "section": "defending-free-kicks",
       "labels": [
-        "other"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -959,9 +959,9 @@
       "minute": 30,
       "second": 34,
       "videoFile": "https://vimeo.com/1242097393/4c6dadecbe",
-      "section": "other",
+      "section": "defending-free-kicks",
       "labels": [
-        "other"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -980,9 +980,9 @@
       "minute": 5,
       "second": 19,
       "videoFile": "https://vimeo.com/1242097345/e8fdfc68be",
-      "section": "other",
+      "section": "defending-free-kicks",
       "labels": [
-        "other"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -1001,9 +1001,9 @@
       "minute": 13,
       "second": 6,
       "videoFile": "https://vimeo.com/1242097346/bea82837b1",
-      "section": "other",
+      "section": "defending-corners",
       "labels": [
-        "other"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1022,9 +1022,9 @@
       "minute": 66,
       "second": 34,
       "videoFile": "https://vimeo.com/1242097343/d356e5926e",
-      "section": "other",
+      "section": "defending-corners",
       "labels": [
-        "other"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1043,9 +1043,9 @@
       "minute": 65,
       "second": 55,
       "videoFile": "https://vimeo.com/1242097344/62813c4a06",
-      "section": "other",
+      "section": "defending-corners",
       "labels": [
-        "other"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1223,9 +1223,9 @@
     }
   },
   "vimeo": {
-    "folderId": "31110523",
-    "folderUrl": "https://vimeo.com/user/170593333/folder/31110523",
-    "lastSyncedAt": "2026-11-02T12:31:10.582Z"
+    "folderId": "31794114",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31794114",
+    "lastSyncedAt": "2026-12-22T12:57:21.696Z"
   },
   "appearances": {
     "home": [

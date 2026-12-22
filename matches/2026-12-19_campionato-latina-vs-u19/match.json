@@ -501,12 +501,456 @@
     }
   ],
   "goalkeepers": [],
-  "clips": [],
+  "clips": [
+    {
+      "id": "vimeo-1257315678",
+      "title": {
+        "en": "Attacking corners 3:46",
+        "it": "Calci d’angolo offensivi 3:46"
+      },
+      "comments": {
+        "en": "Attacking corners 3:46",
+        "it": "Calci d’angolo offensivi 3:46"
+      },
+      "minute": 3,
+      "second": 46,
+      "videoFile": "https://vimeo.com/1257315678/9852fe65ea",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315669",
+      "title": {
+        "en": "Attacking corners 11:31",
+        "it": "Calci d’angolo offensivi 11:31"
+      },
+      "comments": {
+        "en": "Attacking corners 11:31",
+        "it": "Calci d’angolo offensivi 11:31"
+      },
+      "minute": 11,
+      "second": 31,
+      "videoFile": "https://vimeo.com/1257315669/ed7aeb9842",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315654",
+      "title": {
+        "en": "Attacking corners 48:46",
+        "it": "Calci d’angolo offensivi 48:46"
+      },
+      "comments": {
+        "en": "Attacking corners 48:46",
+        "it": "Calci d’angolo offensivi 48:46"
+      },
+      "minute": 48,
+      "second": 46,
+      "videoFile": "https://vimeo.com/1257315654/69594eb31e",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315649",
+      "title": {
+        "en": "Attacking corners 50:26",
+        "it": "Calci d’angolo offensivi 50:26"
+      },
+      "comments": {
+        "en": "Attacking corners 50:26",
+        "it": "Calci d’angolo offensivi 50:26"
+      },
+      "minute": 50,
+      "second": 26,
+      "videoFile": "https://vimeo.com/1257315649/7a8661d2ba",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315455",
+      "title": {
+        "en": "Set piece 38:57",
+        "it": "Palla inattiva 38:57"
+      },
+      "comments": {
+        "en": "Set piece 38:57",
+        "it": "Palla inattiva 38:57"
+      },
+      "minute": 38,
+      "second": 57,
+      "videoFile": "https://vimeo.com/1257315455/2e32014d52",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315456",
+      "title": {
+        "en": "Attacking corners 71:56",
+        "it": "Calci d’angolo offensivi 71:56"
+      },
+      "comments": {
+        "en": "Attacking corners 71:56",
+        "it": "Calci d’angolo offensivi 71:56"
+      },
+      "minute": 71,
+      "second": 56,
+      "videoFile": "https://vimeo.com/1257315456/18275c0a1d",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315457",
+      "title": {
+        "en": "Attacking corners 66:48",
+        "it": "Calci d’angolo offensivi 66:48"
+      },
+      "comments": {
+        "en": "Attacking corners 66:48",
+        "it": "Calci d’angolo offensivi 66:48"
+      },
+      "minute": 66,
+      "second": 48,
+      "videoFile": "https://vimeo.com/1257315457/1d5221fcc3",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315451",
+      "title": {
+        "en": "Set piece 33:49",
+        "it": "Palla inattiva 33:49"
+      },
+      "comments": {
+        "en": "Set piece 33:49",
+        "it": "Palla inattiva 33:49"
+      },
+      "minute": 33,
+      "second": 49,
+      "videoFile": "https://vimeo.com/1257315451/d2c698e3f9",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315384",
+      "title": {
+        "en": "Set piece 38:21",
+        "it": "Palla inattiva 38:21"
+      },
+      "comments": {
+        "en": "Set piece 38:21",
+        "it": "Palla inattiva 38:21"
+      },
+      "minute": 38,
+      "second": 21,
+      "videoFile": "https://vimeo.com/1257315384/fe05d19fa5",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315345",
+      "title": {
+        "en": "Set piece 29:05",
+        "it": "Palla inattiva 29:05"
+      },
+      "comments": {
+        "en": "Set piece 29:05",
+        "it": "Palla inattiva 29:05"
+      },
+      "minute": 29,
+      "second": 5,
+      "videoFile": "https://vimeo.com/1257315345/52bc23762c",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315333",
+      "title": {
+        "en": "Set piece 4:59",
+        "it": "Palla inattiva 4:59"
+      },
+      "comments": {
+        "en": "Set piece 4:59",
+        "it": "Palla inattiva 4:59"
+      },
+      "minute": 4,
+      "second": 59,
+      "videoFile": "https://vimeo.com/1257315333/842404dc2a",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315259",
+      "title": {
+        "en": "Set piece 32:09",
+        "it": "Palla inattiva 32:09"
+      },
+      "comments": {
+        "en": "Set piece 32:09",
+        "it": "Palla inattiva 32:09"
+      },
+      "minute": 32,
+      "second": 9,
+      "videoFile": "https://vimeo.com/1257315259/749aaf87c5",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315252",
+      "title": {
+        "en": "Set piece 53:23",
+        "it": "Palla inattiva 53:23"
+      },
+      "comments": {
+        "en": "Set piece 53:23",
+        "it": "Palla inattiva 53:23"
+      },
+      "minute": 53,
+      "second": 23,
+      "videoFile": "https://vimeo.com/1257315252/b9954ccd98",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315239",
+      "title": {
+        "en": "Set piece 60:45",
+        "it": "Palla inattiva 60:45"
+      },
+      "comments": {
+        "en": "Set piece 60:45",
+        "it": "Palla inattiva 60:45"
+      },
+      "minute": 60,
+      "second": 45,
+      "videoFile": "https://vimeo.com/1257315239/60d88db2e9",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315237",
+      "title": {
+        "en": "Set piece 65:29",
+        "it": "Palla inattiva 65:29"
+      },
+      "comments": {
+        "en": "Set piece 65:29",
+        "it": "Palla inattiva 65:29"
+      },
+      "minute": 65,
+      "second": 29,
+      "videoFile": "https://vimeo.com/1257315237/11f00cbe5b",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315109",
+      "title": {
+        "en": "Set piece 66:11",
+        "it": "Palla inattiva 66:11"
+      },
+      "comments": {
+        "en": "Set piece 66:11",
+        "it": "Palla inattiva 66:11"
+      },
+      "minute": 66,
+      "second": 11,
+      "videoFile": "https://vimeo.com/1257315109/d6cdeef3d8",
+      "section": "set-piece",
+      "labels": [
+        "set-piece"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315105",
+      "title": {
+        "en": "Attacking corners 21:23",
+        "it": "Calci d’angolo offensivi 21:23"
+      },
+      "comments": {
+        "en": "Attacking corners 21:23",
+        "it": "Calci d’angolo offensivi 21:23"
+      },
+      "minute": 21,
+      "second": 23,
+      "videoFile": "https://vimeo.com/1257315105/2e7a6347c2",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315031",
+      "title": {
+        "en": "Latina Kick off",
+        "it": "Latina Kick off"
+      },
+      "comments": {
+        "en": "Latina Kick off",
+        "it": "Latina Kick off"
+      },
+      "minute": 0,
+      "second": 0,
+      "videoFile": "https://vimeo.com/1257315031/8cc65c2281",
+      "section": "kickoffs",
+      "labels": [
+        "kickoffs"
+      ],
+      "tags": [
+        "vimeo",
+        "kickoffs"
+      ]
+    },
+    {
+      "id": "vimeo-1257315027",
+      "title": {
+        "en": "Attacking corners 21:41",
+        "it": "Calci d’angolo offensivi 21:41"
+      },
+      "comments": {
+        "en": "Attacking corners 21:41",
+        "it": "Calci d’angolo offensivi 21:41"
+      },
+      "minute": 21,
+      "second": 41,
+      "videoFile": "https://vimeo.com/1257315027/4a80b79360",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315028",
+      "title": {
+        "en": "Attacking corners 46:22",
+        "it": "Calci d’angolo offensivi 46:22"
+      },
+      "comments": {
+        "en": "Attacking corners 46:22",
+        "it": "Calci d’angolo offensivi 46:22"
+      },
+      "minute": 46,
+      "second": 22,
+      "videoFile": "https://vimeo.com/1257315028/58ee9c1599",
+      "section": "attacking-corners",
+      "labels": [
+        "attacking-corners"
+      ],
+      "tags": [
+        "vimeo"
+      ]
+    },
+    {
+      "id": "vimeo-1257315030",
+      "title": {
+        "en": "Napoli Kick off",
+        "it": "Napoli Kick off"
+      },
+      "comments": {
+        "en": "Napoli Kick off",
+        "it": "Napoli Kick off"
+      },
+      "minute": 0,
+      "second": 0,
+      "videoFile": "https://vimeo.com/1257315030/aa3a85a19e",
+      "section": "kickoffs",
+      "labels": [
+        "kickoffs"
+      ],
+      "tags": [
+        "vimeo",
+        "kickoffs"
+      ]
+    }
+  ],
   "analysisVideos": [],
   "vimeo": {
-    "folderId": "31767583",
-    "folderUrl": "https://vimeo.com/user/170593333/folder/31767583",
-    "lastSyncedAt": "2026-12-19T18:34:00.596Z"
+    "folderId": "31794077",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31794077",
+    "lastSyncedAt": "2026-12-22T12:57:42.565Z"
   },
   "video": {
     "fullMatch": "https://vimeo.com/1256742259/db384074a7",
@@ -586,7 +1030,7 @@
           "accelerationsOver3": 11,
           "decelerationsUnder3": 15,
           "maxSpeedKmh": 26.54,
-          "recoveryPct": 69.0
+          "recoveryPct": 69
         },
         {
           "player": "Lieto",
@@ -634,7 +1078,7 @@
           "distanceOver16KmhM": 864,
           "distance20to24KmhM": 289.16,
           "distanceOver24KmhM": 175.33,
-          "metabolicPowerWkg": 9.0,
+          "metabolicPowerWkg": 9,
           "accelerationsOver3": 17,
           "decelerationsUnder3": 29,
           "maxSpeedKmh": 30.01,
@@ -656,7 +1100,7 @@
       ],
       "teamAverage": {
         "totalDistanceM": 5332.9,
-        "distancePerMin": 107.0,
+        "distancePerMin": 107,
         "distanceOver16KmhM": 825.2,
         "distance20to24KmhM": 260.12,
         "distanceOver24KmhM": 77.99,
@@ -681,7 +1125,7 @@
           "distanceOver16KmhM": 1119,
           "distance20to24KmhM": 307.6,
           "distanceOver24KmhM": 56.5,
-          "metabolicPowerWkg": 9.0,
+          "metabolicPowerWkg": 9,
           "accelerationsOver3": 20,
           "decelerationsUnder3": 15,
           "maxSpeedKmh": 27.46,
@@ -874,7 +1318,7 @@
           "distancePerMin": 88,
           "distanceOver16KmhM": 1615,
           "distance20to24KmhM": 501.86,
-          "distanceOver24KmhM": 259.0,
+          "distanceOver24KmhM": 259,
           "metabolicPowerWkg": 7.9,
           "accelerationsOver3": 38,
           "decelerationsUnder3": 55,
@@ -888,7 +1332,7 @@
           "distanceOver16KmhM": 2112,
           "distance20to24KmhM": 549.4,
           "distanceOver24KmhM": 210.13,
-          "metabolicPowerWkg": 9.0,
+          "metabolicPowerWkg": 9,
           "accelerationsOver3": 30,
           "decelerationsUnder3": 41,
           "maxSpeedKmh": 29.53,
@@ -901,7 +1345,7 @@
           "distanceOver16KmhM": 1467,
           "distance20to24KmhM": 424.37,
           "distanceOver24KmhM": 87.7,
-          "metabolicPowerWkg": 8.0,
+          "metabolicPowerWkg": 8,
           "accelerationsOver3": 25,
           "decelerationsUnder3": 30,
           "maxSpeedKmh": 29.39,
@@ -925,7 +1369,7 @@
           "totalDistanceM": 7502,
           "distancePerMin": 80,
           "distanceOver16KmhM": 1158,
-          "distance20to24KmhM": 426.0,
+          "distance20to24KmhM": 426,
           "distanceOver24KmhM": 152.96,
           "metabolicPowerWkg": 7.4,
           "accelerationsOver3": 27,

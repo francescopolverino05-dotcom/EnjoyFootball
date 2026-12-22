@@ -670,11 +670,11 @@
       "xP": 0.97,
       "xG": 1.5,
       "xGoT": 1.16,
-      "shots": 12.0,
-      "possessionPct": 57.0,
-      "fieldTiltPct": 38.0,
-      "touchesInOppBox": 14.0,
-      "passAccuracyPct": 85.0,
+      "shots": 12,
+      "possessionPct": 57,
+      "fieldTiltPct": 38,
+      "touchesInOppBox": 14,
+      "passAccuracyPct": 85,
       "ppda": 8.62,
       "medianTimeToReleaseSec": 4.02
     },
@@ -682,11 +682,11 @@
       "xP": 1.82,
       "xG": 2.23,
       "xGoT": 2.36,
-      "shots": 16.0,
-      "possessionPct": 43.0,
-      "fieldTiltPct": 62.0,
-      "touchesInOppBox": 31.0,
-      "passAccuracyPct": 81.0,
+      "shots": 16,
+      "possessionPct": 43,
+      "fieldTiltPct": 62,
+      "touchesInOppBox": 31,
+      "passAccuracyPct": 81,
       "ppda": 8.29,
       "medianTimeToReleaseSec": 3.55
     }
@@ -734,9 +734,9 @@
   "clips": [],
   "analysisVideos": [],
   "vimeo": {
-    "folderId": "30607100",
-    "folderUrl": "https://vimeo.com/user/170593333/folder/30607100",
-    "lastSyncedAt": "2026-10-27T16:28:47.938Z"
+    "folderId": "31793979",
+    "folderUrl": "https://vimeo.com/user/170593333/folder/31793979",
+    "lastSyncedAt": "2026-12-22T12:57:09.181Z"
   },
   "video": {
     "fullMatch": "https://vimeo.com/1228616794/c09474bdce",

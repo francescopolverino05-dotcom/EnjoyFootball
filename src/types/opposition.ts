@@ -3,8 +3,6 @@ import type { OppositionClipSectionId } from '../i18n/oppositionClipSections';
 import type { Localized } from '../i18n/translations';
 import type { AnalysisVideo, PitchPlayer } from './match';
 import type { MatchCompetitionId } from './match';
-import type { StrengthsWeaknesses } from './scoutNotes';
-
 /** Competitions that have an Opposition directory (no Friendlies). */
 export type OppositionCompetitionId = Extract<
   MatchCompetitionId,
@@ -159,8 +157,6 @@ export interface OppositionFixturePack {
   reportItems: AnalysisVideo[];
   /** Staff written report (PDF) for this fixture. */
   writtenReports?: AnalysisVideo[];
-  /** Scout strengths / weaknesses for this fixture. */
-  strengthsWeaknesses?: StrengthsWeaknesses;
 }
 
 /** One player on a raw match sheet, keyed by shirt number (role mapping pending). */

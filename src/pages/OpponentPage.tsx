@@ -14,7 +14,6 @@ import MatchMedia from '../components/MatchMedia';
 import ReportHeader from '../components/ReportHeader';
 import OppositionSquadTable from '../components/OppositionSquadTable';
 import SquadDepthPanel from '../components/SquadDepthPanel';
-import { strikersForGkTab } from '../data/gkStrikerSample';
 import { getMatchBySlug } from '../data/matches';
 import { teamCrestUrl } from '../data/teamLogos';
 import {
@@ -179,9 +178,11 @@ export default function OpponentPage() {
   const emptySlots = Math.max(0, refCap - refs.length);
   const reports = pack.reportItems;
   const writtenReports = pack.writtenReports ?? [];
-  const gkStrikers = strikersForGkTab(opponent.gkStrikers, opponent.shortName);
+  const gkStrikers = opponent.gkStrikers ?? [];
   const selectedGkStriker =
     gkStrikers.find((s) => s.id === gkStrikerId) ?? gkStrikers[0] ?? null;
+  const activeTab: OpponentTab =
+    tab === 'gk' && gkStrikers.length === 0 ? 'formation' : tab;
   const clipsBySection = OPPOSITION_CLIP_SECTION_ORDER.filter((id) =>
     activeGroups.has(oppositionClipGroupFor(id))
   ).map((id) => ({
@@ -209,7 +210,12 @@ export default function OpponentPage() {
     ['clips', 'tabOppositionClips'],
     ['matches', 'tabOppositionMatches'],
     ['report', 'tabOppositionReport'],
-    ['gk', 'tabOppositionGk'],
+    ...(gkStrikers.length > 0
+      ? ([['gk', 'tabOppositionGk']] as [
+          OpponentTab,
+          'tabOppositionGk',
+        ][])
+      : []),
     ['setPieces', 'tabOppositionSetPieces'],
   ];
 
@@ -292,8 +298,8 @@ export default function OpponentPage() {
               key={id}
               type="button"
               role="tab"
-              aria-selected={tab === id}
-              className={`tab-button ${tab === id ? 'active' : ''}`}
+              aria-selected={activeTab === id}
+              className={`tab-button ${activeTab === id ? 'active' : ''}`}
               onClick={() => setTab(id)}
             >
               {t(labelKey)}
@@ -301,7 +307,7 @@ export default function OpponentPage() {
           ))}
         </div>
 
-        {tab === 'formation' ? (
+        {activeTab === 'formation' ? (
           <div className="tab-content active" role="tabpanel">
             {opponent.formationPending ? null : (
               <Formations formations={formations} />
@@ -373,7 +379,7 @@ export default function OpponentPage() {
           </div>
         ) : null}
 
-        {tab === 'clips' ? (
+        {activeTab === 'clips' ? (
           <div className="tab-content active" role="tabpanel">
             {fixtureClipTabs && selectedSlug ? (
               <div className="match-clip-tabs">
@@ -445,7 +451,7 @@ export default function OpponentPage() {
           </div>
         ) : null}
 
-        {tab === 'gk' ? (
+        {activeTab === 'gk' ? (
           <div className="tab-content active" role="tabpanel">
             <div
               className="gk-striker-picker"
@@ -479,7 +485,7 @@ export default function OpponentPage() {
           </div>
         ) : null}
 
-        {tab === 'matches' ? (
+        {activeTab === 'matches' ? (
           <div className="tab-content active" role="tabpanel">
             <div className="match-grid">
               {refs.map((item) => (
@@ -526,13 +532,13 @@ export default function OpponentPage() {
           </div>
         ) : null}
 
-        {tab === 'setPieces' ? (
+        {activeTab === 'setPieces' ? (
           <div className="tab-content active" role="tabpanel">
             <SetPiecesPanel data={opponent.setPieces} />
           </div>
         ) : null}
 
-        {tab === 'report' ? (
+        {activeTab === 'report' ? (
           <div className="tab-content active" role="tabpanel">
             <div className="opposition-report-shell">
               <div className="section-title">{t('oppositionReportWritten')}</div>
