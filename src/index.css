@@ -1295,7 +1295,7 @@ button {
 .gps-table tfoot td {
   background: var(--fm-navy-3);
   font-weight: 800;
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
   border-top: 2px solid var(--napoli-blue-dark);
 }
 
@@ -1330,7 +1330,7 @@ button {
 
 .stats-val-home {
   font-weight: 700;
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
   width: 100px;
   flex: 0 0 auto;
   text-align: left;
@@ -1361,7 +1361,7 @@ button {
 }
 
 .gk-val-blue {
-  color: var(--napoli-blue-dark) !important;
+  color: var(--title-ink) !important;
 }
 
 .gk-val-green {
@@ -2109,7 +2109,7 @@ button {
   display: block;
   font-size: 24px;
   font-weight: 800;
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
   font-variant-numeric: tabular-nums;
 }
 
@@ -3591,7 +3591,7 @@ button {
 .match-card-score {
   font-size: 24px;
   font-weight: 800;
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
   flex-shrink: 0;
 }
 
@@ -3857,7 +3857,7 @@ button {
 .rpe-kpi-value {
   font-size: 22px;
   font-weight: 800;
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
 }
 
 .rpe-chart-block,
@@ -4352,7 +4352,7 @@ a.tqr-ind-row:hover {
   font-weight: 800;
   font-variant-numeric: tabular-nums;
   text-align: right;
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
 }
 
 .tqr-dual-track {
@@ -4809,7 +4809,7 @@ a.gacon-ind-row:hover {
 .clips-sidebar-section-count {
   font-size: 10px;
   font-weight: 800;
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
   background: var(--fm-navy-2);
   border: 1px solid #bfdbfe;
   border-radius: 999px;
@@ -4955,7 +4955,7 @@ a.gacon-ind-row:hover {
 .analysis-section-count {
   font-size: 11px;
   font-weight: 800;
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
   background: var(--fm-navy-3);
   border: 1px solid #bfdbfe;
   border-radius: 999px;
@@ -5855,7 +5855,7 @@ a.gacon-ind-row:hover {
 }
 
 .cup-bracket-team--us .cup-bracket-team-score {
-  color: var(--napoli-blue-dark);
+  color: var(--title-ink);
 }
 
 @media (max-width: 640px) {
@@ -6298,6 +6298,7 @@ a.gacon-ind-row:hover {
   margin-top: 4px;
   font-size: 18px;
   font-weight: 700;
+  color: var(--title-ink);
 }
 .physical-summary-note {
   margin-top: 4px;
@@ -6427,7 +6428,7 @@ a.gacon-ind-row:hover {
 }
 .readiness-upcoming-link:hover { background: var(--fm-navy-3); }
 .readiness-mini { display: flex; gap: 4px; }
-.readiness-upcoming-count { font-weight: 700; color: var(--napoli-blue-dark); }
+.readiness-upcoming-count { font-weight: 700; color: var(--title-ink); }
 .discipline-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));

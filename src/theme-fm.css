@@ -136,6 +136,17 @@ body,
   color: var(--fm-muted);
 }
 
+.home-stat-value,
+.stats-val-home,
+.gk-val-blue,
+.rpe-kpi-value,
+.tqr-ind-value,
+.physical-summary-value,
+.readiness-upcoming-count,
+.match-card-score,
+.clips-sidebar-section-count,
+.analysis-section-count,
+.cup-bracket-team--us .cup-bracket-team-score,
 .home-pulse-headline,
 .calendar-view-title,
 .calendar-agenda-title,
@@ -700,7 +711,20 @@ textarea {
   .home-analyst-credit,
   .clips-sidebar-section-title,
   .clips-list-time,
-  .clip-card-time {
+  .clip-card-time,
+  .home-stat-value,
+  .stats-val-home,
+  .gk-val-blue,
+  .rpe-kpi-value,
+  .tqr-ind-value,
+  .physical-summary-value,
+  .readiness-upcoming-count,
+  .match-card-score,
+  .clips-sidebar-section-count,
+  .analysis-section-count,
+  .cup-bracket-team--us .cup-bracket-team-score,
+  .gps-table tfoot td,
+  .gps-table tfoot th {
     color: #0f172a !important;
   }
 }
