@@ -6,13 +6,13 @@ const W = { fill: 'none', stroke: '#fff', strokeWidth: 2 };
 
 /** Arrow colour per outcome (no outcome / cleared = black, as before). */
 export const SP_OUTCOME_COLOR: Record<SpOutcome, string> = {
-  goal: '#d6001c',
-  woodwork: '#ff8c00',
-  save: '#0050ff',
-  cleared: '#000000',
-  offTarget: '#6b6b6b',
+  goal: '#EF4444',
+  woodwork: '#F59E0B',
+  save: '#38BDF8',
+  cleared: '#E2E8F0',
+  offTarget: '#94A3B8',
 };
-const SHORT_COLOR = '#00796b';
+const SHORT_COLOR = '#38BDF8';
 const GOAL_CENTRE = { x: 160, y: 6 };
 
 /** Quadratic path: an inswinger ends heading towards the goal, so its bulge is on the side away from the goal centre; an outswinger bulges towards it. */
@@ -56,17 +56,17 @@ export default function SetPiecePitch({ panel, label }: { panel?: SpPanel; label
   return (
     <svg viewBox="0 0 320 190" role="img" aria-label={label} style={{ width: '100%', display: 'block', borderRadius: 8 }}>
       <defs>
-        {[['', '#000'], ...Object.entries(SP_OUTCOME_COLOR), ['short', SHORT_COLOR]].map(([k, c]) => (
+        {[['', '#F8FAFC'], ...Object.entries(SP_OUTCOME_COLOR), ['short', SHORT_COLOR]].map(([k, c]) => (
           <marker key={k} id={`${mid}${k}`} markerWidth={6} markerHeight={6} refX={5} refY={3} orient="auto">
             <path d="M0 0L6 3L0 6Z" fill={c} />
           </marker>
         ))}
       </defs>
       {[0, 1, 2, 3, 4, 5].map((i) => (
-        <rect key={i} x={0} y={i * 32} width={320} height={32} fill={i % 2 ? '#7cc48a' : '#86cc93'} />
+        <rect key={i} x={0} y={i * 32} width={320} height={32} fill={i % 2 ? '#0F3D32' : '#145C45'} />
       ))}
       {panel?.zones?.map((z, i) => (
-        <rect key={i} x={z.x} y={z.y} width={z.width} height={z.height} fill="#2f4a36" opacity={z.opacity ?? 0.85} />
+        <rect key={i} x={z.x} y={z.y} width={z.width} height={z.height} fill="#0A2A22" opacity={z.opacity ?? 0.85} />
       ))}
       <rect x={10} y={6} width={300} height={170} {...W} />
       <rect x={70} y={6} width={180} height={70} {...W} />
@@ -76,7 +76,7 @@ export default function SetPiecePitch({ panel, label }: { panel?: SpPanel; label
       <line x1={10} y1={176} x2={310} y2={176} stroke="#fff" strokeDasharray="8 5" strokeWidth={2} />
       <text x={160} y={187} fill="#fff" fontSize={8} textAnchor="middle" fontWeight="bold">{t('spFinalThird')}</text>
       {panel?.arrows?.map((a, i) => {
-        const color = a.swing === 'short' ? SHORT_COLOR : a.outcome ? SP_OUTCOME_COLOR[a.outcome] : '#000';
+        const color = a.swing === 'short' ? SHORT_COLOR : a.outcome ? SP_OUTCOME_COLOR[a.outcome] : '#F8FAFC';
         const markerKey = a.swing === 'short' ? 'short' : a.outcome && a.outcome !== 'cleared' ? a.outcome : '';
         const nx = a.nAt === 'end' ? a.x2 : a.x1;
         const ny = a.nAt === 'end' ? a.y2 : a.y1;
@@ -98,7 +98,7 @@ export default function SetPiecePitch({ panel, label }: { panel?: SpPanel; label
             )}
             {a.n != null && (
               <>
-                <circle cx={nx} cy={ny} r={6} fill={a.headerWon && a.nAt === 'end' ? '#ffe9a0' : '#ffd34d'} stroke="#000" />
+                <circle cx={nx} cy={ny} r={6} fill={a.headerWon && a.nAt === 'end' ? '#ffe9a0' : '#ffd34d'} stroke="#071226" />
                 <text x={nx} y={ny + 3} fontSize={8} textAnchor="middle" fontWeight="bold">{a.n}</text>
               </>
             )}
@@ -109,7 +109,7 @@ export default function SetPiecePitch({ panel, label }: { panel?: SpPanel; label
         );
       })}
       {!panel && (
-        <text x={160} y={120} fill="#1d3324" fontSize={11} textAnchor="middle" fontWeight="bold">{t('spNotFilled')}</text>
+        <text x={160} y={120} fill="#E2E8F0" fontSize={11} textAnchor="middle" fontWeight="bold">{t('spNotFilled')}</text>
       )}
     </svg>
   );

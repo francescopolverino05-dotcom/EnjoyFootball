@@ -7,6 +7,7 @@ export type PlayerPositionGroup =
   | 'gk'
   | 'defenders'
   | 'midfielders'
+  | 'wingers'
   | 'forwards'
   | 'tbd';
 
@@ -14,23 +15,48 @@ export const PLAYER_POSITION_GROUP_ORDER: PlayerPositionGroup[] = [
   'gk',
   'defenders',
   'midfielders',
+  'wingers',
   'forwards',
   'tbd',
 ];
 
 const GK = new Set(['GK']);
 const DEFENDERS = new Set(['CB', 'LB', 'RB', 'LWB', 'RWB', 'DF']);
-const MIDFIELDERS = new Set(['CM', 'DM', 'AM', 'RM', 'LM', 'WM', 'MF']);
-const FORWARDS = new Set(['CF', 'ST', 'LW', 'RW', 'SS', 'FW']);
+const MIDFIELDERS = new Set(['CM', 'CDM', 'DM', 'CAM', 'AM', 'MF']);
+const WINGERS = new Set(['LW', 'RW', 'LM', 'RM', 'WM']);
+const FORWARDS = new Set(['CF', 'ST', 'SS', 'FW']);
 
 /** Preferred order within each category so same roles stay contiguous. */
 const POSITION_SHORT_ORDER: Record<PlayerPositionGroup, string[]> = {
   gk: ['GK'],
   defenders: ['CB', 'LB', 'RB', 'LWB', 'RWB', 'DF'],
-  midfielders: ['DM', 'CM', 'AM', 'RM', 'LM', 'WM', 'MF'],
-  forwards: ['CF', 'ST', 'SS', 'LW', 'RW', 'FW'],
+  midfielders: ['CDM', 'DM', 'CM', 'CAM', 'AM', 'MF'],
+  wingers: ['LW', 'RW', 'LM', 'RM', 'WM'],
+  forwards: ['CF', 'ST', 'SS', 'FW'],
   tbd: [],
 };
+
+export function playerRoleCodes(player: Player): string[] {
+  const codes = [player.positionShort, ...(player.secondaryPositions ?? [])]
+    .map((code) => (code ?? '').trim().toUpperCase())
+    .filter(Boolean);
+  return [...new Set(codes)];
+}
+
+export function playerMatchesGroup(
+  player: Player,
+  group: PlayerPositionGroup
+): boolean {
+  return playerRoleCodes(player).some(
+    (code) => getPlayerPositionGroup(code) === group
+  );
+}
+
+export function playerMatchesRole(player: Player, role: string): boolean {
+  const needle = role.trim().toUpperCase();
+  if (!needle) return true;
+  return playerRoleCodes(player).includes(needle);
+}
 
 function positionShortRank(
   group: PlayerPositionGroup,
@@ -66,23 +92,32 @@ export function getPlayerPositionGroup(
   if (GK.has(code)) return 'gk';
   if (DEFENDERS.has(code) || code.startsWith('DF')) return 'defenders';
   if (MIDFIELDERS.has(code)) return 'midfielders';
+  if (WINGERS.has(code)) return 'wingers';
   if (FORWARDS.has(code)) return 'forwards';
   return 'tbd';
 }
 
 export function groupPlayersByPosition(
-  players: Player[]
+  players: Player[],
+  options?: { includeSecondary?: boolean }
 ): { group: PlayerPositionGroup; players: Player[] }[] {
   const buckets: Record<PlayerPositionGroup, Player[]> = {
     gk: [],
     defenders: [],
     midfielders: [],
+    wingers: [],
     forwards: [],
     tbd: [],
   };
 
   for (const player of players) {
-    buckets[getPlayerPositionGroup(player.positionShort)].push(player);
+    if (options?.includeSecondary) {
+      for (const group of PLAYER_POSITION_GROUP_ORDER) {
+        if (playerMatchesGroup(player, group)) buckets[group].push(player);
+      }
+    } else {
+      buckets[getPlayerPositionGroup(player.positionShort)].push(player);
+    }
   }
 
   return PLAYER_POSITION_GROUP_ORDER.filter((group) => buckets[group].length > 0).map(

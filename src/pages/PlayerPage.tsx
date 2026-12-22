@@ -90,6 +90,9 @@ export default function PlayerPage() {
               : player.squad;
   const squadClass = playerSquadClass(player.squad);
   const positionLabel = localizePdfPosition(player.positionShort, locale);
+  const secondaryLabels = (player.secondaryPositions ?? []).map((code) =>
+    localizePdfPosition(code, locale)
+  );
 
   return (
     <div className="app-shell">
@@ -131,6 +134,15 @@ export default function PlayerPage() {
               >
                 {positionLabel}
               </span>
+              {secondaryLabels.map((role) => (
+                <span
+                  key={role}
+                  className="player-role-pill is-secondary notranslate"
+                  translate="no"
+                >
+                  {role}
+                </span>
+              ))}
               <span className={`squad-badge ${squadClass}`}>{squadLabel}</span>
             </div>
             {player.notes ? (

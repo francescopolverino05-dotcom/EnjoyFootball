@@ -171,7 +171,7 @@ export default function GlobalSearch() {
       title: p.displayName,
       subtitle: p.positionShort || t('players'),
       path: `/players/${p.slug}`,
-      haystack: `${p.displayName} ${p.slug} ${p.positionShort ?? ''}`,
+      haystack: `${p.displayName} ${p.slug} ${p.positionShort ?? ''} ${(p.secondaryPositions ?? []).join(' ')}`,
     }));
 
     const trainings = getAllTrainings().map((s) => {

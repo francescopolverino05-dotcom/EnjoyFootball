@@ -1,0 +1,619 @@
+/* Football Manager / Napoli command-hub overlay. Loaded after index.css. */
+
+html,
+body,
+#root {
+  background: var(--fm-navy-0);
+  color: var(--fm-ink);
+}
+
+.app-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  max-width: none;
+  margin: 0;
+  padding: calc(10px + var(--safe-top)) calc(20px + var(--safe-right)) 10px
+    calc(20px + var(--safe-left));
+  background: linear-gradient(180deg, #0a1f44 0%, #071226 100%);
+  border-bottom: 1px solid var(--fm-line);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+}
+
+.app-nav-link {
+  color: var(--fm-muted);
+  border: 1px solid transparent;
+}
+
+.app-nav-link:hover {
+  color: #f8fafc;
+  background: rgba(0, 163, 255, 0.12);
+  border-color: var(--fm-line);
+}
+
+.app-nav-link.active {
+  color: #f8fafc;
+  background: linear-gradient(180deg, #00a3ff 0%, #007bff 100%);
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.45), 0 0 18px rgba(0, 163, 255, 0.45);
+}
+
+.app-external-link,
+.app-search-btn,
+.lang-toggle,
+.lang-btn {
+  background: var(--fm-navy-2);
+  color: var(--fm-muted);
+  border-color: var(--fm-line);
+}
+
+.app-search-btn:hover,
+.app-external-link:hover,
+.lang-btn:hover {
+  color: #f8fafc;
+  border-color: #38bdf8;
+}
+
+.lang-btn.active {
+  background: #007bff;
+  color: #f8fafc;
+}
+
+.app-search-dialog,
+.app-search-hit:hover,
+.app-search-hit.active {
+  background: var(--fm-navy-2);
+  color: var(--fm-ink);
+  border-color: var(--fm-line);
+}
+
+.app-search-input,
+.app-search-hit-title {
+  color: var(--fm-ink);
+}
+
+.app-search-kbd,
+.app-search-close {
+  background: var(--fm-navy-3);
+  color: var(--fm-muted);
+  border-color: var(--fm-line);
+}
+
+.app-shell {
+  max-width: 1180px;
+}
+
+.report-page,
+.home-section,
+.match-card,
+.player-card,
+.tactical-pitch-card,
+.analysis-card,
+.home-empty,
+.auth-card,
+.standings-table-wrap,
+.stats-table-wrap,
+.physical-load-table-wrap,
+.appearance-team,
+.opponent-card,
+.set-piece-opponent-pack,
+.sp-panel-card {
+  background: linear-gradient(180deg, var(--fm-navy-2) 0%, var(--fm-navy-1) 100%);
+  border: 1px solid var(--fm-line);
+  color: var(--fm-ink);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+}
+
+.report-page {
+  background:
+    radial-gradient(ellipse at top right, rgba(0, 163, 255, 0.16), transparent 42%),
+    linear-gradient(180deg, #0f274f 0%, #0a1f44 100%);
+  border-radius: 12px;
+}
+
+.header-container {
+  border-bottom-color: #00a3ff;
+}
+
+.brand-title-text,
+.report-title,
+.home-hero h1,
+.home-hero .home-credit-name,
+.player-group-title,
+.section-title,
+.match-card-score,
+.standings-row--us td {
+  color: #f8fafc;
+}
+
+.brand-sub-text,
+.report-subtitle,
+.match-meta-block,
+.home-hero p,
+.home-section-hint,
+.player-card-position,
+.match-card-meta,
+.match-card-date {
+  color: var(--fm-muted);
+}
+
+.back-link,
+.upcoming-fixture-last,
+.section-title-link:hover {
+  color: #38bdf8;
+}
+
+.napoli-logo,
+.team-badge-crest,
+.match-card-crest,
+.upcoming-fixture-crest,
+.appearance-team-logo,
+.opponent-card-logo,
+.standings-team img,
+.stats-team-crest {
+  background: rgba(248, 250, 252, 0.08);
+  border-radius: 8px;
+  padding: 3px;
+}
+
+.team-badge-circle,
+.team-badge-circle.opponent {
+  background: rgba(15, 39, 79, 0.92);
+  border: 1px solid var(--fm-line);
+  box-shadow: inset 0 0 0 1px rgba(248, 250, 252, 0.06);
+}
+
+.pitch-canvas,
+.pitch-canvas-depth {
+  background-color: #0f3d32;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    repeating-linear-gradient(
+      90deg,
+      #0f3d32 0 28px,
+      #145c45 28px 56px
+    );
+  border-color: rgba(56, 189, 248, 0.22);
+}
+
+.pitch-player {
+  background: #007bff;
+  color: #f8fafc;
+  border-color: #e0f2fe;
+}
+
+.timeline-event-marker {
+  background: #38bdf8;
+  border-color: #071226;
+}
+
+.timeline-event-label {
+  background: #0a1f44;
+  color: #f8fafc;
+  border: 1px solid var(--fm-line);
+}
+
+.gk-sample-badge {
+  background: #132e5c;
+  color: #f8fafc;
+}
+
+.player-card {
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.player-avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  border: 1px solid var(--fm-line);
+  background: var(--fm-navy-3);
+}
+
+.player-role-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.player-role-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  border: 1px solid var(--fm-line);
+}
+
+.player-role-pill.is-primary {
+  background: rgba(0, 123, 255, 0.22);
+  color: #e0f2fe;
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+.player-role-pill.is-secondary {
+  background: rgba(19, 46, 92, 0.9);
+  color: #cbd5e1;
+}
+
+.player-card-kpis {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0 0 12px;
+}
+
+.player-card-kpis dt,
+.player-card-kpis dd {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.player-card-kpis div {
+  background: rgba(7, 18, 38, 0.55);
+  border: 1px solid var(--fm-line);
+  border-radius: 8px;
+  padding: 6px 4px;
+  text-align: center;
+}
+
+.player-card-kpis dt {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--fm-muted);
+}
+
+.player-card-kpis dd {
+  margin: 2px 0 0;
+  font-size: 13px;
+  font-weight: 800;
+  color: #f8fafc;
+  font-variant-numeric: tabular-nums;
+}
+
+.players-role-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+}
+
+.players-role-filter {
+  min-height: 36px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--fm-line);
+  background: var(--fm-navy-2);
+  color: var(--fm-muted);
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.players-role-filter.active,
+.players-role-filter:hover {
+  color: #f8fafc;
+  background: #007bff;
+  border-color: #38bdf8;
+  box-shadow: 0 0 14px rgba(0, 163, 255, 0.35);
+}
+
+.squad-badge,
+.status-badge,
+.training-type-badge,
+.microcycle-day-badge,
+.appearance-chip {
+  border-radius: 999px;
+}
+
+.squad-badge.primavera,
+.status-badge.in-review,
+.training-type-badge--metabolic,
+.microcycle-day-badge {
+  background: rgba(0, 123, 255, 0.2);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+.squad-badge.u18,
+.status-badge.published,
+.training-type-badge--activation,
+.appearance-chip-goal {
+  background: rgba(16, 185, 129, 0.18);
+  color: #6ee7b7;
+  border: 1px solid rgba(16, 185, 129, 0.4);
+}
+
+.squad-badge.prima-squadra,
+.appearance-chip-red {
+  background: rgba(239, 68, 68, 0.18);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.4);
+}
+
+.squad-badge.trialist,
+.status-badge.draft,
+.training-type-badge--strength,
+.appearance-chip-yellow {
+  background: rgba(245, 158, 11, 0.18);
+  color: #fcd34d;
+  border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.training-type-badge--match-practice {
+  background: rgba(0, 163, 255, 0.18);
+  color: #7dd3fc;
+  border: 1px solid rgba(56, 189, 248, 0.35);
+}
+
+table,
+.standings-table,
+.stats-table,
+.appearance-table,
+.physical-load-table,
+.sp-takers-table,
+.player-tech-table {
+  color: var(--fm-ink);
+  font-variant-numeric: tabular-nums;
+}
+
+.standings-table-wrap,
+.stats-table-wrap,
+.physical-load-table-wrap,
+.appearance-table-wrap,
+.sp-takers-wrap {
+  overflow-x: auto;
+}
+
+th {
+  position: sticky;
+  top: 0;
+  background: var(--fm-navy-3) !important;
+  color: #e0f2fe !important;
+  font-weight: 800;
+}
+
+td {
+  color: var(--fm-ink);
+  border-color: var(--fm-line) !important;
+}
+
+tbody tr:nth-child(odd) td {
+  background: rgba(10, 31, 68, 0.72);
+}
+
+tbody tr:nth-child(even) td {
+  background: rgba(15, 39, 79, 0.72);
+}
+
+.standings-row--us td,
+.stats-row--us td,
+tr.is-napoli td {
+  background: rgba(0, 123, 255, 0.28) !important;
+  color: #f8fafc;
+  box-shadow: inset 3px 0 0 #38bdf8;
+}
+
+.tab-button,
+.calendar-view-btn,
+.stats-tab,
+button.tab-button {
+  background: var(--fm-navy-2);
+  color: var(--fm-muted);
+  border-color: var(--fm-line);
+}
+
+.tab-button.active,
+.calendar-view-btn.active {
+  background: #007bff;
+  color: #f8fafc;
+}
+
+input,
+select,
+textarea {
+  background: var(--fm-navy-3);
+  color: var(--fm-ink);
+  border: 1px solid var(--fm-line);
+}
+
+.auth-gate {
+  background:
+    radial-gradient(ellipse at top, rgba(0, 163, 255, 0.2), transparent 55%),
+    var(--fm-navy-0);
+}
+
+.auth-brand,
+.auth-title {
+  color: #f8fafc;
+}
+
+.auth-submit {
+  background: #007bff;
+  color: #f8fafc;
+}
+
+.set-pieces-panel,
+.sp-section,
+.sp-key-facts {
+  color: var(--fm-ink);
+}
+
+.sp-panel-grid {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sp-panel-card {
+  flex: 1;
+  min-width: 300px;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.sp-panel-title {
+  margin: 0 0 8px;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7dd3fc;
+}
+
+.sp-fact-chips,
+.sp-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.sp-fact-chip,
+.sp-legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: rgba(0, 123, 255, 0.14);
+  border: 1px solid var(--fm-line);
+  color: #e0f2fe;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.sp-fact-chip b,
+.sp-legend-label {
+  color: #7dd3fc;
+  font-weight: 800;
+}
+
+.sp-legend-swatch {
+  width: 18px;
+  height: 0;
+  display: inline-block;
+}
+
+.sp-legend-header {
+  width: 12px;
+  height: 12px;
+  border-radius: 99px;
+  display: inline-block;
+}
+
+.sp-legend-header.is-confirmed {
+  background: #ffd34d;
+  border: 2px solid #8a6d00;
+}
+
+.sp-legend-header.is-possible {
+  background: transparent;
+  border: 2px dashed #ffd34d;
+}
+
+.sp-takers-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.sp-takers-table th,
+.sp-takers-table td {
+  padding: 8px 10px;
+  text-align: right;
+}
+
+.sp-takers-table th:first-child,
+.sp-takers-table td:first-child {
+  text-align: left;
+}
+
+.sp-empty {
+  opacity: 0.7;
+}
+
+.home-dashboard-card,
+.home-pulse,
+.home-next,
+.home-load,
+.upcoming-fixture-card,
+.readiness-panel,
+.discipline-panel,
+.physical-load-card {
+  background: linear-gradient(180deg, var(--fm-navy-2), var(--fm-navy-1));
+  border: 1px solid var(--fm-line);
+  color: var(--fm-ink);
+}
+
+.readiness-item.is-ready strong,
+.discipline-risk-label {
+  color: #6ee7b7;
+}
+
+.readiness-item.is-missing strong {
+  color: #fca5a5;
+}
+
+.discipline-risk-row,
+.readiness-upcoming-link:hover {
+  background: rgba(239, 68, 68, 0.12);
+}
+
+/* Remaining light leftovers from the previous white template. */
+.appearance-chip-assist,
+.calendar-event,
+.clip-card-body,
+.home-table-card,
+.stats-rank-card,
+.physical-load-summary,
+.training-card,
+.match-competition,
+.tab-content,
+.opposition-report-shell,
+.player-tech-panel,
+.gps-stats-panel,
+.team-stats-panel {
+  background: transparent;
+  color: var(--fm-ink);
+}
+
+@media (max-width: 720px) {
+  .player-card-kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media print {
+  html,
+  body,
+  #root,
+  .app-shell,
+  .report-page,
+  .match-card,
+  .player-card,
+  table,
+  th,
+  td {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+  }
+
+  .app-topbar,
+  .back-link,
+  .players-role-filters {
+    display: none !important;
+  }
+
+  a {
+    color: #0f172a !important;
+  }
+}
