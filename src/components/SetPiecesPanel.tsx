@@ -98,8 +98,17 @@ function Section({ kind, data }: { kind: 'corners' | 'freeKicks'; data?: SpSecti
   );
 }
 
-export default function SetPiecesPanel({ data }: { data?: OppositionSetPieces }) {
+export default function SetPiecesPanel({
+  data,
+  hideMissingSections = false,
+}: {
+  data?: OppositionSetPieces;
+  /** Library filters pass one section as undefined and should not draw the empty counterpart. */
+  hideMissingSections?: boolean;
+}) {
   const { L } = useLanguage();
+  const showCorners = !hideMissingSections || Boolean(data?.corners);
+  const showFreeKicks = !hideMissingSections || Boolean(data?.freeKicks);
   return (
     <div className="set-pieces-panel">
       {data?.source ? <p className="video-hint">{L(data.source)}</p> : null}
@@ -109,8 +118,8 @@ export default function SetPiecesPanel({ data }: { data?: OppositionSetPieces })
           {data.keyNotes.map((n, i) => <div key={i} style={noteStyle}>{L(n)}</div>)}
         </section>
       ) : null}
-      <Section kind="corners" data={data?.corners} />
-      <Section kind="freeKicks" data={data?.freeKicks} />
+      {showCorners ? <Section kind="corners" data={data?.corners} /> : null}
+      {showFreeKicks ? <Section kind="freeKicks" data={data?.freeKicks} /> : null}
     </div>
   );
 }

@@ -196,6 +196,8 @@ const PDF_ROLE_IT: Record<string, string> = {
   LCM: 'Mezzala sinistra',
   RCM: 'Mezzala destra',
   CAM: 'Trequartista',
+  LAM: 'Trequartista sinistro',
+  RAM: 'Trequartista destro',
   RW: 'Ala destra',
   LW: 'Ala sinistra',
   ST: 'Attaccante',

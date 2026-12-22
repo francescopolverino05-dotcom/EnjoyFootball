@@ -86,15 +86,12 @@ export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) 
   const missingList = coverage.missing
     .map((m) => `${m.label} (${t(MATCH_COMPETITION_TAB_KEYS[m.competitionId])})`)
     .join(', ');
-  const coverageText = t('techStatsCoverage')
-    .replace(
-      '{with}',
-      String(TECH_STATS_COMPETITIONS.reduce((n, c) => n + coverage.withLineups[c], 0))
-    )
-    .replace(
-      '{played}',
-      String(TECH_STATS_COMPETITIONS.reduce((n, c) => n + coverage.played[c], 0))
-    );
+  const coverageWith = String(
+    TECH_STATS_COMPETITIONS.reduce((n, c) => n + coverage.withLineups[c], 0)
+  );
+  const coveragePlayed = String(
+    TECH_STATS_COMPETITIONS.reduce((n, c) => n + coverage.played[c], 0)
+  );
   const absentCount = stats.matchLog.filter((e) => e.status === 'notCalledUp').length;
 
   return (
@@ -273,17 +270,9 @@ export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) 
           </>
         )}
         {t('techStatsMinutesCover')
-          .replace(
-            '{with}',
-            String(TECH_STATS_COMPETITIONS.reduce((n, c) => n + coverage.withLineups[c], 0))
-          )
-          .replace(
-            '{played}',
-            String(TECH_STATS_COMPETITIONS.reduce((n, c) => n + coverage.played[c], 0))
-          )}
-        <br />
-        {coverageText}
-        {missingList && ` ${t('techStatsMissing').replace('{matches}', missingList)}`}
+          .replace('{with}', coverageWith)
+          .replace('{played}', coveragePlayed)}
+        {missingList ? ` ${t('techStatsMissing').replace('{matches}', missingList)}` : ''}
         <br />
         {t('techStatsMethod')}
         <br />

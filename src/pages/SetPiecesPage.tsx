@@ -7,9 +7,11 @@ import {
   listNapoliSetPieceClips,
   listOpponentSetPiecePacks,
   setPieceClipLabel,
+  type OpponentSetPiecePack,
   type SetPieceKind,
   type SetPieceSide,
 } from '../data/setPieceLibrary';
+import type { OppositionSetPieces } from '../data/setPieces';
 import { useLanguage } from '../i18n/LanguageContext';
 
 type TeamFilter = 'all' | 'napoli' | 'opponents';
@@ -54,6 +56,9 @@ export default function SetPiecesPage() {
 
   const visiblePacks = packs.filter((pack) => {
     if (team === 'napoli') return false;
+    if (side === 'defensive') return false;
+    if (kind === 'corner' && !pack.data.corners) return false;
+    if (kind === 'freeKick' && !pack.data.freeKicks) return false;
     if (opponent && pack.name !== opponent) return false;
     if (match) {
       const matchItem = clips.find((item) => item.matchSlug === match);
@@ -69,6 +74,15 @@ export default function SetPiecesPage() {
       else merged.set(key, value);
     }
     setParams(merged, { replace: true });
+  }
+
+  function opponentPackData(
+    pack: OpponentSetPiecePack,
+    kind: KindFilter
+  ): OppositionSetPieces {
+    if (kind === 'corner') return { ...pack.data, freeKicks: undefined };
+    if (kind === 'freeKick') return { ...pack.data, corners: undefined };
+    return pack.data;
   }
 
   return (
@@ -181,10 +195,10 @@ export default function SetPiecesPage() {
         </section>
       ) : null}
 
-      {team !== 'napoli' && kind === 'all' && side === 'all' ? (
+      {team !== 'napoli' ? (
         <section className="home-section">
           <div className="section-title">{t('setPiecesOpponentDiagrams')}</div>
-          {visiblePacks.length === 0 ? (
+          {side === 'defensive' || visiblePacks.length === 0 ? (
             <p className="home-empty">{t('setPiecesEmpty')}</p>
           ) : (
             visiblePacks.map((pack) => (
@@ -192,7 +206,10 @@ export default function SetPiecesPage() {
                 <div className="section-title">
                   <Link to={`/opposition/${pack.slug}`}>{pack.name}</Link>
                 </div>
-                <SetPiecesPanel data={pack.data} />
+                <SetPiecesPanel
+                  data={opponentPackData(pack, kind)}
+                  hideMissingSections={kind !== 'all'}
+                />
               </article>
             ))
           )}
