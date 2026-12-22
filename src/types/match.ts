@@ -149,8 +149,8 @@ export interface PlayerAppearance {
   assists?: number[];
   /** Yellow card minutes. `null` is a card whose minute was not published. */
   yellowCards?: Array<number | null>;
-  /** Red card minutes. */
-  redCards?: number[];
+  /** Red card minutes. `null` is a card whose minute was not published. */
+  redCards?: Array<number | null>;
   notes?: Localized;
 }
 

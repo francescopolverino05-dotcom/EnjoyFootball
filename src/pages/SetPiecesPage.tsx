@@ -5,9 +5,12 @@ import ReportHeader from '../components/ReportHeader';
 import SetPiecesPanel from '../components/SetPiecesPanel';
 import {
   listNapoliSetPieceClips,
+  listOpponentSetPieceClips,
   listOpponentSetPiecePacks,
+  numberSetPieceClips,
   setPieceClipLabel,
   type OpponentSetPiecePack,
+  type SetPieceClipItem,
   type SetPieceKind,
   type SetPieceSide,
 } from '../data/setPieceLibrary';
@@ -18,6 +21,10 @@ type TeamFilter = 'all' | 'napoli' | 'opponents';
 type KindFilter = 'all' | SetPieceKind;
 type SideFilter = 'all' | SetPieceSide;
 
+function opponentSide(item: SetPieceClipItem): SetPieceSide {
+  return item.napoliSide === 'offensive' ? 'defensive' : 'offensive';
+}
+
 export default function SetPiecesPage() {
   const { t, L, locale } = useLanguage();
   const [params, setParams] = useSearchParams();
@@ -27,32 +34,71 @@ export default function SetPiecesPage() {
   const match = params.get('match') || '';
   const opponent = params.get('opponent') || '';
 
-  const clips = useMemo(() => listNapoliSetPieceClips(), []);
+  const napoliClips = useMemo(() => listNapoliSetPieceClips(), []);
+  const opponentClips = useMemo(() => listOpponentSetPieceClips(), []);
   const packs = useMemo(() => listOpponentSetPiecePacks(), []);
 
   const matchOptions = useMemo(() => {
     const seen = new Map<string, string>();
-    for (const item of clips) {
+    for (const item of napoliClips) {
       if (!seen.has(item.matchSlug)) seen.set(item.matchSlug, `${item.date} · ${item.matchLabel}`);
     }
     return [...seen.entries()];
-  }, [clips]);
+  }, [napoliClips]);
 
   const opponentOptions = useMemo(() => {
     const names = new Set<string>();
-    for (const item of clips) names.add(item.opponent);
+    for (const item of napoliClips) names.add(item.opponent);
+    for (const item of opponentClips) names.add(item.opponent);
     for (const pack of packs) names.add(pack.name);
     return [...names].sort((a, b) => a.localeCompare(b, 'it'));
-  }, [clips, packs]);
+  }, [napoliClips, opponentClips, packs]);
 
-  const visibleClips = clips.filter((item) => {
-    if (team === 'opponents') return false;
-    if (kind !== 'all' && item.kind !== kind) return false;
-    if (side !== 'all' && item.side !== side) return false;
-    if (match && item.matchSlug !== match) return false;
-    if (opponent && item.opponent !== opponent) return false;
-    return true;
-  });
+  const visibleNapoliClips = useMemo(() => {
+    const filtered = napoliClips.filter((item) => {
+      if (team === 'opponents') return false;
+      if (kind !== 'all' && item.kind !== kind) return false;
+      if (side !== 'all' && item.napoliSide !== side) return false;
+      if (match && item.matchSlug !== match) return false;
+      if (opponent && item.opponent !== opponent) return false;
+      return true;
+    });
+    return numberSetPieceClips(
+      filtered.map((item) => ({ ...item })),
+      (item) => item.napoliSide
+    ).sort(
+      (a, b) =>
+        b.date.localeCompare(a.date) ||
+        (a.clip.minute - b.clip.minute) ||
+        ((a.clip.second ?? 0) - (b.clip.second ?? 0))
+    );
+  }, [napoliClips, team, kind, side, match, opponent]);
+
+  const visibleOpponentClips = useMemo(() => {
+    const filtered = opponentClips.filter((item) => {
+      if (team === 'napoli') return false;
+      if (kind !== 'all' && item.kind !== kind) return false;
+      if (side !== 'all' && opponentSide(item) !== side) return false;
+      if (opponent && item.opponent !== opponent) return false;
+      if (match && item.source === 'match' && item.matchSlug !== match) return false;
+      if (match && item.source === 'scouting') {
+        const matchItem = napoliClips.find((clip) => clip.matchSlug === match);
+        if (matchItem && item.opponent !== matchItem.opponent) return false;
+      }
+      return true;
+    });
+    return numberSetPieceClips(
+      filtered.map((item) => ({ ...item })),
+      opponentSide
+    ).sort((a, b) => {
+      if (a.source !== b.source) return a.source === 'match' ? -1 : 1;
+      return (
+        b.date.localeCompare(a.date) ||
+        (a.clip.minute - b.clip.minute) ||
+        ((a.clip.second ?? 0) - (b.clip.second ?? 0))
+      );
+    });
+  }, [opponentClips, napoliClips, team, kind, side, match, opponent]);
 
   const visiblePacks = packs.filter((pack) => {
     if (team === 'napoli') return false;
@@ -61,7 +107,7 @@ export default function SetPiecesPage() {
     if (kind === 'freeKick' && !pack.data.freeKicks) return false;
     if (opponent && pack.name !== opponent) return false;
     if (match) {
-      const matchItem = clips.find((item) => item.matchSlug === match);
+      const matchItem = napoliClips.find((item) => item.matchSlug === match);
       if (matchItem && pack.name !== matchItem.opponent) return false;
     }
     return true;
@@ -78,11 +124,53 @@ export default function SetPiecesPage() {
 
   function opponentPackData(
     pack: OpponentSetPiecePack,
-    kind: KindFilter
+    kindFilter: KindFilter
   ): OppositionSetPieces {
-    if (kind === 'corner') return { ...pack.data, freeKicks: undefined };
-    if (kind === 'freeKick') return { ...pack.data, corners: undefined };
+    if (kindFilter === 'corner') return { ...pack.data, freeKicks: undefined };
+    if (kindFilter === 'freeKick') return { ...pack.data, corners: undefined };
     return pack.data;
+  }
+
+  function renderClipCard(item: SetPieceClipItem, perspective: 'napoli' | 'opponent') {
+    const original = L(item.clip.title);
+    const label = setPieceClipLabel(item, locale, original);
+    const sideLabel =
+      (perspective === 'napoli' ? item.napoliSide : opponentSide(item)) === 'offensive'
+        ? t('setPiecesOffensive')
+        : t('setPiecesDefensive');
+    const sourceLabel =
+      item.source === 'scouting' ? t('setPiecesSourceScouting') : t('setPiecesSourceMatch');
+    return (
+      <article className="analysis-card" key={item.id}>
+        <MatchMedia
+          library="matches"
+          slug={item.matchSlug}
+          src={item.clip.videoFile}
+          kind="clips"
+          unsupportedLabel={t('videoUnsupported')}
+          playLabel={t('playVideo')}
+          title={label}
+        />
+        <div className="clip-card-body">
+          <div className="clip-card-title">{label}</div>
+          <div className="clip-card-desc">
+            {item.source === 'match' ? item.matchLabel : item.opponent}
+            {` · ${sideLabel}`}
+            {` · ${sourceLabel}`}
+            {original !== label ? ` · ${original}` : ''}
+          </div>
+          {item.source === 'match' ? (
+            <Link to={`/match/${item.matchSlug}`} className="player-tech-log-link">
+              {t('setPiecesOpenMatch')}
+            </Link>
+          ) : (
+            <Link to={`/opposition/${item.opponentSlug}`} className="player-tech-log-link">
+              {t('setPiecesOpenOpponent')}
+            </Link>
+          )}
+        </div>
+      </article>
+    );
   }
 
   return (
@@ -152,44 +240,13 @@ export default function SetPiecesPage() {
       {team !== 'opponents' ? (
         <section className="home-section">
           <div className="section-title">
-            {t('setPiecesNapoliClips')} ({visibleClips.length})
+            {t('setPiecesNapoliClips')} ({visibleNapoliClips.length})
           </div>
-          {visibleClips.length === 0 ? (
+          {visibleNapoliClips.length === 0 ? (
             <p className="home-empty">{t('setPiecesEmpty')}</p>
           ) : (
             <div className="analysis-grid">
-              {visibleClips.map((item) => {
-                const original = L(item.clip.title);
-                const label = setPieceClipLabel(item, locale, original);
-                return (
-                  <article className="analysis-card" key={item.id}>
-                    <MatchMedia
-                      library="matches"
-                      slug={item.matchSlug}
-                      src={item.clip.videoFile}
-                      kind="clips"
-                      unsupportedLabel={t('videoUnsupported')}
-                      playLabel={t('playVideo')}
-                      title={label}
-                    />
-                    <div className="clip-card-body">
-                      <div className="clip-card-title">{label}</div>
-                      <div className="clip-card-desc">
-                        {item.matchLabel}
-                        {item.side === 'offensive'
-                          ? ` · ${t('setPiecesOffensive')}`
-                          : item.side === 'defensive'
-                            ? ` · ${t('setPiecesDefensive')}`
-                            : ''}
-                        {original !== label ? ` · ${original}` : ''}
-                      </div>
-                      <Link to={`/match/${item.matchSlug}`} className="player-tech-log-link">
-                        {t('setPiecesOpenMatch')}
-                      </Link>
-                    </div>
-                  </article>
-                );
-              })}
+              {visibleNapoliClips.map((item) => renderClipCard(item, 'napoli'))}
             </div>
           )}
         </section>
@@ -197,22 +254,33 @@ export default function SetPiecesPage() {
 
       {team !== 'napoli' ? (
         <section className="home-section">
-          <div className="section-title">{t('setPiecesOpponentDiagrams')}</div>
-          {side === 'defensive' || visiblePacks.length === 0 ? (
+          <div className="section-title">
+            {t('setPiecesOpponentClips')} ({visibleOpponentClips.length})
+          </div>
+          {visibleOpponentClips.length === 0 ? (
             <p className="home-empty">{t('setPiecesEmpty')}</p>
           ) : (
-            visiblePacks.map((pack) => (
-              <article className="set-piece-opponent-pack" key={pack.slug}>
-                <div className="section-title">
-                  <Link to={`/opposition/${pack.slug}`}>{pack.name}</Link>
-                </div>
-                <SetPiecesPanel
-                  data={opponentPackData(pack, kind)}
-                  hideMissingSections={kind !== 'all'}
-                />
-              </article>
-            ))
+            <div className="analysis-grid">
+              {visibleOpponentClips.map((item) => renderClipCard(item, 'opponent'))}
+            </div>
           )}
+
+          {side !== 'defensive' && visiblePacks.length > 0 ? (
+            <>
+              <div className="section-title">{t('setPiecesOpponentDiagrams')}</div>
+              {visiblePacks.map((pack) => (
+                <article className="set-piece-opponent-pack" key={pack.slug}>
+                  <div className="section-title">
+                    <Link to={`/opposition/${pack.slug}`}>{pack.name}</Link>
+                  </div>
+                  <SetPiecesPanel
+                    data={opponentPackData(pack, kind)}
+                    hideMissingSections={kind !== 'all'}
+                  />
+                </article>
+              ))}
+            </>
+          ) : null}
         </section>
       ) : null}
     </div>

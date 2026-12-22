@@ -710,19 +710,19 @@
     {
       "id": "vimeo-1243938252",
       "title": {
-        "en": "Defending corners 50:15",
-        "it": "Calci d’angolo difensivi 50:15"
+        "en": "Attacking corners 50:15",
+        "it": "Calci d’angolo offensivi 50:15"
       },
       "comments": {
-        "en": "Defending corners 50:15",
-        "it": "Calci d’angolo difensivi 50:15"
+        "en": "Attacking corners 50:15",
+        "it": "Calci d’angolo offensivi 50:15"
       },
       "minute": 50,
       "second": 15,
       "videoFile": "https://vimeo.com/1243938252/867798cd6f",
-      "section": "defending-corners",
+      "section": "attacking-corners",
       "labels": [
-        "defending-corners"
+        "attacking-corners"
       ],
       "tags": [
         "vimeo"
@@ -752,19 +752,19 @@
     {
       "id": "vimeo-1243938176",
       "title": {
-        "en": "Defending corners 32:11",
-        "it": "Calci d’angolo difensivi 32:11"
+        "en": "Attacking corners 32:11",
+        "it": "Calci d’angolo offensivi 32:11"
       },
       "comments": {
-        "en": "Defending corners 32:11",
-        "it": "Calci d’angolo difensivi 32:11"
+        "en": "Attacking corners 32:11",
+        "it": "Calci d’angolo offensivi 32:11"
       },
       "minute": 32,
       "second": 11,
       "videoFile": "https://vimeo.com/1243938176/48a1acc074",
-      "section": "defending-corners",
+      "section": "attacking-corners",
       "labels": [
-        "defending-corners"
+        "attacking-corners"
       ],
       "tags": [
         "vimeo"
@@ -773,19 +773,19 @@
     {
       "id": "vimeo-1243938139",
       "title": {
-        "en": "Defending free kicks 25:50",
-        "it": "Punizioni difensive 25:50"
+        "en": "Attacking free kicks 25:50",
+        "it": "Punizioni offensive 25:50"
       },
       "comments": {
-        "en": "Defending free kicks 25:50",
-        "it": "Punizioni difensive 25:50"
+        "en": "Attacking free kicks 25:50",
+        "it": "Punizioni offensive 25:50"
       },
       "minute": 25,
       "second": 50,
       "videoFile": "https://vimeo.com/1243938139/cb7e0e8c08",
-      "section": "defending-free-kicks",
+      "section": "attacking-free-kicks",
       "labels": [
-        "defending-free-kicks"
+        "attacking-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -1214,19 +1214,19 @@
     {
       "id": "vimeo-1243938542",
       "title": {
-        "en": "Attacking free kicks 92:50",
-        "it": "Punizioni offensive 92:50"
+        "en": "Defending free kicks 92:50",
+        "it": "Punizioni difensive 92:50"
       },
       "comments": {
-        "en": "Attacking free kicks 92:50",
-        "it": "Punizioni offensive 92:50"
+        "en": "Defending free kicks 92:50",
+        "it": "Punizioni difensive 92:50"
       },
       "minute": 92,
       "second": 50,
       "videoFile": "https://vimeo.com/1243938542/e0262b745f",
-      "section": "attacking-free-kicks",
+      "section": "defending-free-kicks",
       "labels": [
-        "attacking-free-kicks"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -1235,19 +1235,19 @@
     {
       "id": "vimeo-1243938534",
       "title": {
-        "en": "Attacking corners 90:40",
-        "it": "Calci d’angolo offensivi 90:40"
+        "en": "Defending corners 90:40",
+        "it": "Calci d’angolo difensivi 90:40"
       },
       "comments": {
-        "en": "Attacking corners 90:40",
-        "it": "Calci d’angolo offensivi 90:40"
+        "en": "Defending corners 90:40",
+        "it": "Calci d’angolo difensivi 90:40"
       },
       "minute": 90,
       "second": 40,
       "videoFile": "https://vimeo.com/1243938534/3cfc35ce97",
-      "section": "attacking-corners",
+      "section": "defending-corners",
       "labels": [
-        "attacking-corners"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1256,19 +1256,19 @@
     {
       "id": "vimeo-1243938521",
       "title": {
-        "en": "Attacking corners 87:45",
-        "it": "Calci d’angolo offensivi 87:45"
+        "en": "Defending corners 87:45",
+        "it": "Calci d’angolo difensivi 87:45"
       },
       "comments": {
-        "en": "Attacking corners 87:45",
-        "it": "Calci d’angolo offensivi 87:45"
+        "en": "Defending corners 87:45",
+        "it": "Calci d’angolo difensivi 87:45"
       },
       "minute": 87,
       "second": 45,
       "videoFile": "https://vimeo.com/1243938521/ff1756c973",
-      "section": "attacking-corners",
+      "section": "defending-corners",
       "labels": [
-        "attacking-corners"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1277,19 +1277,19 @@
     {
       "id": "vimeo-1243938508",
       "title": {
-        "en": "Attacking corners 72:56",
-        "it": "Calci d’angolo offensivi 72:56"
+        "en": "Defending corners 72:56",
+        "it": "Calci d’angolo difensivi 72:56"
       },
       "comments": {
-        "en": "Attacking corners 72:56",
-        "it": "Calci d’angolo offensivi 72:56"
+        "en": "Defending corners 72:56",
+        "it": "Calci d’angolo difensivi 72:56"
       },
       "minute": 72,
       "second": 56,
       "videoFile": "https://vimeo.com/1243938508/2e9439539c",
-      "section": "attacking-corners",
+      "section": "defending-corners",
       "labels": [
-        "attacking-corners"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1298,19 +1298,19 @@
     {
       "id": "vimeo-1243938456",
       "title": {
-        "en": "Attacking corners 72:10",
-        "it": "Calci d’angolo offensivi 72:10"
+        "en": "Defending corners 72:10",
+        "it": "Calci d’angolo difensivi 72:10"
       },
       "comments": {
-        "en": "Attacking corners 72:10",
-        "it": "Calci d’angolo offensivi 72:10"
+        "en": "Defending corners 72:10",
+        "it": "Calci d’angolo difensivi 72:10"
       },
       "minute": 72,
       "second": 10,
       "videoFile": "https://vimeo.com/1243938456/4af6097fd1",
-      "section": "attacking-corners",
+      "section": "defending-corners",
       "labels": [
-        "attacking-corners"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1319,19 +1319,19 @@
     {
       "id": "vimeo-1243938234",
       "title": {
-        "en": "Attacking free kicks 44:30",
-        "it": "Punizioni offensive 44:30"
+        "en": "Defending free kicks 44:30",
+        "it": "Punizioni difensive 44:30"
       },
       "comments": {
-        "en": "Attacking free kicks 44:30",
-        "it": "Punizioni offensive 44:30"
+        "en": "Defending free kicks 44:30",
+        "it": "Punizioni difensive 44:30"
       },
       "minute": 44,
       "second": 30,
       "videoFile": "https://vimeo.com/1243938234/1a7da6b1bf",
-      "section": "attacking-free-kicks",
+      "section": "defending-free-kicks",
       "labels": [
-        "attacking-free-kicks"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -1340,19 +1340,19 @@
     {
       "id": "vimeo-1243938140",
       "title": {
-        "en": "Attacking free kicks 21:35",
-        "it": "Punizioni offensive 21:35"
+        "en": "Defending free kicks 21:35",
+        "it": "Punizioni difensive 21:35"
       },
       "comments": {
-        "en": "Attacking free kicks 21:35",
-        "it": "Punizioni offensive 21:35"
+        "en": "Defending free kicks 21:35",
+        "it": "Punizioni difensive 21:35"
       },
       "minute": 21,
       "second": 35,
       "videoFile": "https://vimeo.com/1243938140/1fea554057",
-      "section": "attacking-free-kicks",
+      "section": "defending-free-kicks",
       "labels": [
-        "attacking-free-kicks"
+        "defending-free-kicks"
       ],
       "tags": [
         "vimeo"
@@ -1361,19 +1361,19 @@
     {
       "id": "vimeo-1243938069",
       "title": {
-        "en": "Attacking corners 13:48",
-        "it": "Calci d’angolo offensivi 13:48"
+        "en": "Defending corners 13:48",
+        "it": "Calci d’angolo difensivi 13:48"
       },
       "comments": {
-        "en": "Attacking corners 13:48",
-        "it": "Calci d’angolo offensivi 13:48"
+        "en": "Defending corners 13:48",
+        "it": "Calci d’angolo difensivi 13:48"
       },
       "minute": 13,
       "second": 48,
       "videoFile": "https://vimeo.com/1243938069/f15d5d75bc",
-      "section": "attacking-corners",
+      "section": "defending-corners",
       "labels": [
-        "attacking-corners"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1382,19 +1382,19 @@
     {
       "id": "vimeo-1243938071",
       "title": {
-        "en": "Attacking corners 12:10",
-        "it": "Calci d’angolo offensivi 12:10"
+        "en": "Defending corners 12:10",
+        "it": "Calci d’angolo difensivi 12:10"
       },
       "comments": {
-        "en": "Attacking corners 12:10",
-        "it": "Calci d’angolo offensivi 12:10"
+        "en": "Defending corners 12:10",
+        "it": "Calci d’angolo difensivi 12:10"
       },
       "minute": 12,
       "second": 10,
       "videoFile": "https://vimeo.com/1243938071/a3c9112985",
-      "section": "attacking-corners",
+      "section": "defending-corners",
       "labels": [
-        "attacking-corners"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"
@@ -1485,18 +1485,18 @@
     {
       "id": "match-vimeo-1243938071",
       "title": {
-        "en": "Attacking corners 12:10",
-        "it": "Calci d’angolo offensivi 12:10"
+        "en": "Defending corners 12:10",
+        "it": "Calci d’angolo difensivi 12:10"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938071/a3c9112985",
       "kind": "video",
       "group": {
-        "en": "Offensive corners — match",
-        "it": "Calci d’angolo offensivi — partita"
+        "en": "Defensive corners — match",
+        "it": "Calci d’angolo difensivi — partita"
       },
       "tags": [
         "match"
@@ -1505,18 +1505,18 @@
     {
       "id": "match-vimeo-1243938069",
       "title": {
-        "en": "Attacking corners 13:48",
-        "it": "Calci d’angolo offensivi 13:48"
+        "en": "Defending corners 13:48",
+        "it": "Calci d’angolo difensivi 13:48"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938069/f15d5d75bc",
       "kind": "video",
       "group": {
-        "en": "Offensive corners — match",
-        "it": "Calci d’angolo offensivi — partita"
+        "en": "Defensive corners — match",
+        "it": "Calci d’angolo difensivi — partita"
       },
       "tags": [
         "match"
@@ -1525,18 +1525,18 @@
     {
       "id": "match-vimeo-1243938456",
       "title": {
-        "en": "Attacking corners 72:10",
-        "it": "Calci d’angolo offensivi 72:10"
+        "en": "Defending corners 72:10",
+        "it": "Calci d’angolo difensivi 72:10"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938456/4af6097fd1",
       "kind": "video",
       "group": {
-        "en": "Offensive corners — match",
-        "it": "Calci d’angolo offensivi — partita"
+        "en": "Defensive corners — match",
+        "it": "Calci d’angolo difensivi — partita"
       },
       "tags": [
         "match"
@@ -1545,18 +1545,18 @@
     {
       "id": "match-vimeo-1243938508",
       "title": {
-        "en": "Attacking corners 72:56",
-        "it": "Calci d’angolo offensivi 72:56"
+        "en": "Defending corners 72:56",
+        "it": "Calci d’angolo difensivi 72:56"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938508/2e9439539c",
       "kind": "video",
       "group": {
-        "en": "Offensive corners — match",
-        "it": "Calci d’angolo offensivi — partita"
+        "en": "Defensive corners — match",
+        "it": "Calci d’angolo difensivi — partita"
       },
       "tags": [
         "match"
@@ -1565,18 +1565,18 @@
     {
       "id": "match-vimeo-1243938521",
       "title": {
-        "en": "Attacking corners 87:45",
-        "it": "Calci d’angolo offensivi 87:45"
+        "en": "Defending corners 87:45",
+        "it": "Calci d’angolo difensivi 87:45"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938521/ff1756c973",
       "kind": "video",
       "group": {
-        "en": "Offensive corners — match",
-        "it": "Calci d’angolo offensivi — partita"
+        "en": "Defensive corners — match",
+        "it": "Calci d’angolo difensivi — partita"
       },
       "tags": [
         "match"
@@ -1585,18 +1585,18 @@
     {
       "id": "match-vimeo-1243938534",
       "title": {
-        "en": "Attacking corners 90:40",
-        "it": "Calci d’angolo offensivi 90:40"
+        "en": "Defending corners 90:40",
+        "it": "Calci d’angolo difensivi 90:40"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938534/3cfc35ce97",
       "kind": "video",
       "group": {
-        "en": "Offensive corners — match",
-        "it": "Calci d’angolo offensivi — partita"
+        "en": "Defensive corners — match",
+        "it": "Calci d’angolo difensivi — partita"
       },
       "tags": [
         "match"
@@ -1685,18 +1685,18 @@
     {
       "id": "match-vimeo-1243938140",
       "title": {
-        "en": "Attacking free kicks 21:35",
-        "it": "Punizioni offensive 21:35"
+        "en": "Defending free kicks 21:35",
+        "it": "Punizioni difensive 21:35"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938140/1fea554057",
       "kind": "video",
       "group": {
-        "en": "Offensive free kicks — match",
-        "it": "Punizioni offensive — partita"
+        "en": "Defensive free kicks — match",
+        "it": "Punizioni difensive — partita"
       },
       "tags": [
         "match"
@@ -1705,18 +1705,18 @@
     {
       "id": "match-vimeo-1243938234",
       "title": {
-        "en": "Attacking free kicks 44:30",
-        "it": "Punizioni offensive 44:30"
+        "en": "Defending free kicks 44:30",
+        "it": "Punizioni difensive 44:30"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938234/1a7da6b1bf",
       "kind": "video",
       "group": {
-        "en": "Offensive free kicks — match",
-        "it": "Punizioni offensive — partita"
+        "en": "Defensive free kicks — match",
+        "it": "Punizioni difensive — partita"
       },
       "tags": [
         "match"
@@ -1725,18 +1725,18 @@
     {
       "id": "match-vimeo-1243938542",
       "title": {
-        "en": "Attacking free kicks 92:50",
-        "it": "Punizioni offensive 92:50"
+        "en": "Defending free kicks 92:50",
+        "it": "Punizioni difensive 92:50"
       },
       "description": {
-        "en": "Offensive set piece from Porto vs Napoli.",
-        "it": "Piazzato offensivo di Porto–Napoli."
+        "en": "Defensive set piece from Porto vs Napoli.",
+        "it": "Piazzato difensivo di Porto–Napoli."
       },
       "videoFile": "https://vimeo.com/1243938542/e0262b745f",
       "kind": "video",
       "group": {
-        "en": "Offensive free kicks — match",
-        "it": "Punizioni offensive — partita"
+        "en": "Defensive free kicks — match",
+        "it": "Punizioni difensive — partita"
       },
       "tags": [
         "match"

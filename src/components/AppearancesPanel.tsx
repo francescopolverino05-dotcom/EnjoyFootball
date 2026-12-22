@@ -74,10 +74,10 @@ function EventChips({ player }: { player: PlayerAppearance }) {
   }
 
   const reds = formatMinuteList(player.redCards);
-  if (reds) {
+  if (reds != null) {
     chips.push({
       key: 'r',
-      label: `${t('appearanceRed')} ${reds}`,
+      label: reds ? `${t('appearanceRed')} ${reds}` : t('appearanceRed'),
       className: 'appearance-chip appearance-chip-red',
     });
   }

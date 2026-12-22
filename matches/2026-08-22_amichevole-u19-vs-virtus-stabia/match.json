@@ -926,19 +926,19 @@
     {
       "id": "vimeo-1220628269",
       "title": {
-        "en": "`Corner Avversario 1 Tempo",
-        "it": "`Corner Avversario 1 Tempo"
+        "en": "Defending corners",
+        "it": "Calci d’angolo difensivi"
       },
       "comments": {
-        "en": "`Corner Avversario 1 Tempo",
-        "it": "`Corner Avversario 1 Tempo"
+        "en": "Opponent corner, first half",
+        "it": "Calcio d’angolo avversario, primo tempo"
       },
       "minute": 0,
       "second": 0,
       "videoFile": "https://vimeo.com/1220628269/e38a23b0aa",
-      "section": "other",
+      "section": "defending-corners",
       "labels": [
-        "other"
+        "defending-corners"
       ],
       "tags": [
         "vimeo"

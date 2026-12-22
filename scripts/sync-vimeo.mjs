@@ -295,7 +295,37 @@ function isGoalkeeperMatchAnalysis(name, duration = 0) {
   return /\b(spinelli|merone|magliano|maiano|pugliese|napoletano)\b/i.test(n);
 }
 
-function classifyVideo(name, parentFolderName, duration = 0) {
+function isNapoliSide(team) {
+  const id = String(team?.id || '').toLowerCase();
+  const name = String(team?.shortName || team?.name?.en || team?.name || '');
+  return id === 'u19' || id === 'napoli' || /napoli/i.test(name);
+}
+
+/** Nacsport tags: Squadra di casa / trasferta follow the fixture, not Napoli. */
+function applyHomeAwaySetPieceSide(section, name, match) {
+  if (!match?.homeTeam || !match?.awayTeam) return section;
+  const n = String(name || '').toLowerCase();
+  const homeTook = /squadra di casa/.test(n);
+  const awayTook = /squadra di trasferta/.test(n);
+  if (homeTook === awayTook) return section;
+  const napoliTook = homeTook
+    ? isNapoliSide(match.homeTeam)
+    : isNapoliSide(match.awayTeam);
+  const isCorner =
+    /angol|corner/.test(n) ||
+    section === 'attacking-corners' ||
+    section === 'defending-corners';
+  const isFk =
+    /punizion|free[\s_-]*kick/.test(n) ||
+    section === 'set-piece' ||
+    section === 'attacking-free-kicks' ||
+    section === 'defending-free-kicks';
+  if (isCorner) return napoliTook ? 'attacking-corners' : 'defending-corners';
+  if (isFk) return napoliTook ? 'attacking-free-kicks' : 'defending-free-kicks';
+  return section;
+}
+
+function classifyVideo(name, parentFolderName, duration = 0, match = null) {
   const n = (name || '').toLowerCase();
   if (/full\s*match|partita\s*intera|partita\s*completa/.test(n)) {
     return { kind: 'full' };
@@ -365,6 +395,7 @@ function classifyVideo(name, parentFolderName, duration = 0) {
   }
 
   section = applySetPieceSide(section, name, parentFolderName);
+  section = applyHomeAwaySetPieceSide(section, name, match);
 
   // Skip half markers / unused "other" export buckets — keep goal clips.
   if (section === 'other') {
@@ -604,7 +635,7 @@ Upload videos into the Vimeo folder, then re-run:
     const name = video.name || 'Untitled';
     const link = videoLink(video);
     const id = videoNumericId(video);
-    const kind = classifyVideo(name, parentFolderName, Number(video.duration) || 0);
+    const kind = classifyVideo(name, parentFolderName, Number(video.duration) || 0, match);
 
     if (kind.kind === 'full') {
       const dur = Number(video.duration) || 0;
