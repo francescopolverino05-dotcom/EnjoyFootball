@@ -40,6 +40,12 @@ import {
 } from '../i18n/oppositionClipSections';
 import { useLanguage } from '../i18n/LanguageContext';
 import type { Formation } from '../types/match';
+import type { KitSide } from '../data/teamKits';
+import { isProbableXiLabel } from '../data/teamKits';
+import {
+  kitSideForScoutedFormation,
+  opponentKitSideForFixture,
+} from '../utils/pitchKits';
 
 type OpponentTab =
   | 'formation'
@@ -173,6 +179,33 @@ export default function OpponentPage() {
             ...(useScoutedStarters ? { unavailable } : {}),
           };
         });
+  const opponentFixtureSide = opponentKitSideForFixture(
+    selectedMatch ? isNapoliHomeVsOpponent(selectedMatch, opponent) : null
+  );
+  const kitSideByFormationId: Record<string, KitSide> = {};
+  if (scoutedPitches.length > 0) {
+    if (prependMostLikely) {
+      kitSideByFormationId[`${opponent.id}-most-likely`] = opponentFixtureSide;
+    }
+    for (const scouted of opponent.scoutedFormations ?? []) {
+      const formationId = `${opponent.id}-${scouted.id}`;
+      const label =
+        typeof scouted.label === 'string'
+          ? scouted.label
+          : `${scouted.label.en} ${scouted.label.it}`;
+      const notes =
+        typeof scouted.notes === 'string'
+          ? scouted.notes
+          : `${scouted.notes?.en ?? ''} ${scouted.notes?.it ?? ''}`;
+      kitSideByFormationId[formationId] = isProbableXiLabel(label)
+        ? opponentFixtureSide
+        : kitSideForScoutedFormation(opponent.id, label, notes);
+    }
+  } else {
+    for (const formation of formations) {
+      kitSideByFormationId[formation.teamId] = opponentFixtureSide;
+    }
+  }
   const firstLeg = selectedMatch ? getPreviousMeeting(selectedMatch) : undefined;
   const reserveFourth =
     Boolean(firstLeg) && refSlotLimit >= OPPOSITION_MAX_REFERENCE_MATCHES;
@@ -316,7 +349,11 @@ export default function OpponentPage() {
         {activeTab === 'formation' ? (
           <div className="tab-content active" role="tabpanel">
             {opponent.formationPending ? null : (
-              <Formations formations={formations} />
+              <Formations
+                formations={formations}
+                kitSideByFormationId={kitSideByFormationId}
+                defaultKitSide={opponentFixtureSide}
+              />
             )}
             {opponent.recentMatches?.length ? (
               <>

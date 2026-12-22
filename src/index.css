@@ -6252,9 +6252,10 @@ a.gacon-ind-row:hover {
   padding-left: 4px;
 }
 .pitch-player.is-suspended {
-  background: #b91c1c;
-  border-color: #fecaca;
-  box-shadow: 0 0 0 2px #dc2626, 0 2px 4px rgba(0, 0, 0, 0.15);
+  background: #b91c1c !important;
+  color: #ffffff !important;
+  border-color: #fecaca !important;
+  box-shadow: 0 0 0 2px #dc2626, 0 2px 4px rgba(0, 0, 0, 0.15) !important;
 }
 .formation-unavailable {
   display: flex;

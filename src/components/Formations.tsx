@@ -4,16 +4,37 @@ import { mediaUrl } from '../utils/mediaUrl';
 import { withGoalkeeperInSystem } from '../utils/formationSystem';
 import { localizePdfPosition } from '../i18n/positions';
 import { suspensionMatchesLabel } from '../utils/availability';
+import { pitchKitStyle, type KitSide } from '../data/teamKits';
+import {
+  colorsForMatchPlayer,
+  colorsForTeamPlayer,
+} from '../utils/pitchKits';
 
 interface FormationsProps {
   formations: Formation[];
   matchSlug?: string;
+  /** When both are set, Home team wears Home kit and Away team wears Away kit. */
+  homeTeamId?: string;
+  awayTeamId?: string;
+  /** Per-formation Home/Away stance (opponent scouted XIs). */
+  kitSideByFormationId?: Record<string, KitSide>;
+  /** Fallback stance when a formation has no match context. */
+  defaultKitSide?: KitSide;
 }
 
-export default function Formations({ formations, matchSlug }: FormationsProps) {
+export default function Formations({
+  formations,
+  matchSlug,
+  homeTeamId,
+  awayTeamId,
+  kitSideByFormationId,
+  defaultKitSide = 'home',
+}: FormationsProps) {
   const { t, L, locale } = useLanguage();
 
-  const renderPitch = (players: PitchPlayer[]) => {
+  const renderPitch = (players: PitchPlayer[], formation: Formation) => {
+    const kitSide =
+      kitSideByFormationId?.[formation.teamId] ?? defaultKitSide;
     const placed = players.filter((player) => !player.positionUnknown);
     const unplaced = players.filter((player) => player.positionUnknown);
     const xiList = unplaced
@@ -27,7 +48,12 @@ export default function Formations({ formations, matchSlug }: FormationsProps) {
               <div className="pitch-center-circle" />
               <div className="pitch-penalty-area bottom" />
               <div className="pitch-penalty-area top" />
-              {placed.map((player) => (
+              {placed.map((player) => {
+                const colors =
+                  homeTeamId && awayTeamId
+                    ? colorsForMatchPlayer(player, homeTeamId, awayTeamId)
+                    : colorsForTeamPlayer(player, formation.teamId, kitSide);
+                return (
                 <div
                   key={`${player.number}-${player.name}-${player.left}`}
                   className={`pitch-player ${player.isGk ? 'gk' : player.teamId}`}
@@ -35,12 +61,14 @@ export default function Formations({ formations, matchSlug }: FormationsProps) {
                     top: player.top,
                     bottom: player.bottom,
                     left: player.left,
+                    ...pitchKitStyle(colors),
                   }}
                 >
                   <span className="pitch-player-name">{player.name}</span>
                   {player.number != null && player.number > 0 ? player.number : ''}
                 </div>
-              ))}
+                );
+              })}
             </div>
             ) : null}
             {xiList ? <div className="pitch-unplaced">{xiList}</div> : null}
@@ -69,14 +97,14 @@ export default function Formations({ formations, matchSlug }: FormationsProps) {
                 />
               </div>
             ) : null}
-            {renderPitch(formation.players)}
+            {renderPitch(formation.players, formation)}
             {(formation.changes ?? []).map((change) => (
               <div className="formation-change" key={`${formation.teamId}-${change.minute}`}>
                 <div className="pitch-header">
                   {change.minute}' · {withGoalkeeperInSystem(change.system)}
                   {change.note ? ` · ${L(change.note)}` : ''}
                 </div>
-                {renderPitch(change.players)}
+                {renderPitch(change.players, formation)}
               </div>
             ))}
             {formation.unavailable && formation.unavailable.length > 0 ? (

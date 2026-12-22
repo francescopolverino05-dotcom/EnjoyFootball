@@ -269,7 +269,11 @@ export default function LeagueMatchStatsPage() {
         <Scoreboard match={match} />
         <Timeline events={match.timeline} />
         {match.formations.length > 0 ? (
-          <Formations formations={match.formations} />
+          <Formations
+            formations={match.formations}
+            homeTeamId={match.homeTeam.id}
+            awayTeamId={match.awayTeam.id}
+          />
         ) : null}
         {match.appearances ? (
           <AppearancesPanel
