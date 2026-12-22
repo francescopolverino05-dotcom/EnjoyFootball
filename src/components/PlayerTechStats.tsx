@@ -10,6 +10,7 @@ import {
 } from '../data/playerMatchStats';
 import { MATCH_COMPETITION_TAB_KEYS } from '../data/matchCompetitions';
 import { useLanguage } from '../i18n/LanguageContext';
+import { localizePdfPosition } from '../i18n/positions';
 import type { UiKey } from '../i18n/translations';
 
 function minutesCell(line: TechStatLine): string {
@@ -66,7 +67,7 @@ function rowClass(entry: PlayerMatchLogEntry): string | undefined {
 }
 
 export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) {
-  const { t, L } = useLanguage();
+  const { t, L, locale } = useLanguage();
   const stats = getPlayerTechStats(playerSlug);
   const coverage = getTechStatsCoverage();
 
@@ -110,6 +111,14 @@ export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) 
           </div>
         ))}
         <div className="player-stat">
+          <dt>{t('techStatsStarts')}</dt>
+          <dd>{stats.total.starts}</dd>
+        </div>
+        <div className="player-stat">
+          <dt>{t('techStatsSubOns')}</dt>
+          <dd>{stats.total.subOns}</dd>
+        </div>
+        <div className="player-stat">
           <dt>{t('techStatsMinutes')}</dt>
           <dd>{minutesCell(stats.total)}</dd>
         </div>
@@ -138,6 +147,7 @@ export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) 
               <th scope="col">{t('techStatsCompetition')}</th>
               <th scope="col">{t('techStatsApps')}</th>
               <th scope="col">{t('techStatsStarts')}</th>
+              <th scope="col">{t('techStatsSubOns')}</th>
               <th scope="col">{t('techStatsMinutes')}</th>
               <th scope="col">{t('techStatsGoals')}</th>
               <th scope="col">{t('techStatsAssists')}</th>
@@ -151,6 +161,7 @@ export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) 
                 <th scope="row">{label}</th>
                 <td>{line.appearances}</td>
                 <td>{line.starts}</td>
+                <td>{line.subOns}</td>
                 <td>{minutesCell(line)}</td>
                 <td>{line.goals}</td>
                 <td>{line.assists}</td>
@@ -161,6 +172,43 @@ export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) 
           </tbody>
         </table>
       </div>
+
+      {stats.positions.length > 0 ? (
+        <p className="player-tech-positions">
+          <strong>{t('techStatsPositions')}:</strong>{' '}
+          {stats.positions
+            .map((role) => localizePdfPosition(role, locale))
+            .join(' · ')}
+        </p>
+      ) : null}
+
+      {stats.gps ? (
+        <dl className="player-stats-grid player-tech-gps">
+          <div className="player-stat">
+            <dt>{t('techStatsGpsDistance')}</dt>
+            <dd>{stats.gps.avgDistanceM} m</dd>
+          </div>
+          <div className="player-stat">
+            <dt>{t('techStatsGpsHighSpeed')}</dt>
+            <dd>{stats.gps.avgHighSpeedM} m</dd>
+          </div>
+          <div className="player-stat">
+            <dt>{t('techStatsGpsSprint')}</dt>
+            <dd>{stats.gps.avgSprintM} m</dd>
+          </div>
+          <div className="player-stat">
+            <dt>{t('techStatsGpsMaxSpeed')}</dt>
+            <dd>{stats.gps.maxSpeedKmh} km/h</dd>
+          </div>
+        </dl>
+      ) : (
+        <p className="video-hint">{t('techStatsGpsEmpty')}</p>
+      )}
+      {stats.gps ? (
+        <p className="video-hint">
+          {t('techStatsGpsCoverage').replace('{n}', String(stats.gps.matches))}
+        </p>
+      ) : null}
 
       {stats.matchLog.length > 0 ? (
         <>
@@ -189,7 +237,7 @@ export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) 
                     <td>{entry.date.slice(5).replace('-', '/')}</td>
                     <th scope="row">
                       {entry.slug ? (
-                        <Link to={`/matches/${entry.slug}`} className="player-tech-log-link">
+                        <Link to={`/match/${entry.slug}`} className="player-tech-log-link">
                           {entry.label}
                         </Link>
                       ) : (
@@ -224,6 +272,16 @@ export default function PlayerTechStats({ playerSlug }: { playerSlug: string }) 
             <br />
           </>
         )}
+        {t('techStatsMinutesCover')
+          .replace(
+            '{with}',
+            String(TECH_STATS_COMPETITIONS.reduce((n, c) => n + coverage.withLineups[c], 0))
+          )
+          .replace(
+            '{played}',
+            String(TECH_STATS_COMPETITIONS.reduce((n, c) => n + coverage.played[c], 0))
+          )}
+        <br />
         {coverageText}
         {missingList && ` ${t('techStatsMissing').replace('{matches}', missingList)}`}
         <br />

@@ -173,6 +173,14 @@ export function playerPhotoUrl(photoPath: string | null | undefined): string | n
   return `${import.meta.env.BASE_URL}${cleaned}`;
 }
 
+export function playerSquadClass(squad: Player['squad']): string {
+  if (squad === 'U18') return 'u18';
+  if (squad === 'Primavera') return 'primavera';
+  if (squad === 'Prima Squadra') return 'prima-squadra';
+  if (squad === 'Trialist') return 'trialist';
+  return '';
+}
+
 export function playerInitials(displayName: string): string {
   const parts = displayName.trim().split(/\s+/).filter(Boolean);
   if (parts.length === 0) return '?';

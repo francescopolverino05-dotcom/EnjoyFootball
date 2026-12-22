@@ -89,6 +89,13 @@ export default function GlobalSearch() {
         haystack: `${t('navOpposition')} opposition avversari`,
       },
       {
+        id: 'page-set-pieces',
+        group: 'pages',
+        title: t('navSetPieces'),
+        path: '/set-pieces',
+        haystack: `${t('navSetPieces')} set pieces piazzati angoli punizioni`,
+      },
+      {
         id: 'page-players',
         group: 'pages',
         title: t('players'),

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import type { MatchClipTabs, VideoClip } from '../types/match';
 import { useLanguage } from '../i18n/LanguageContext';
 import {
@@ -31,6 +32,8 @@ export default function PhaseClipsPanel({
   emptyMessage,
   includeOtherSection = false,
   clipTabs,
+  excludeSetPieces = false,
+  setPieceLibraryHref,
 }: {
   /** Per-match tab override (match.json `clipTabs`); replaces the phase tabs. */
   clipTabs?: MatchClipTabs;
@@ -40,10 +43,16 @@ export default function PhaseClipsPanel({
   emptyMessage: string;
   /** Training often syncs uncategorized clips as `other`. */
   includeOtherSection?: boolean;
+  /** Match pages send set-piece clips to the season library instead of this tab. */
+  excludeSetPieces?: boolean;
+  setPieceLibraryHref?: string;
 }) {
   const { t, L } = useLanguage();
   const [activeGroups, setActiveGroups] = useState<Set<MatchClipGroupId>>(
-    () => new Set<MatchClipGroupId>(['attack', 'setPieces'])
+    () =>
+      new Set<MatchClipGroupId>(
+        excludeSetPieces ? ['attack'] : ['attack', 'setPieces']
+      )
   );
 
   const sectionOrder = useMemo(() => {
@@ -63,6 +72,7 @@ export default function PhaseClipsPanel({
       const key = (clip.section ?? clip.labels[0] ?? 'other') as ClipLabelId;
       if (!includeOtherSection && HIDDEN_CLIP_SECTIONS.has(key)) continue;
       if (key === 'other' && !includeOtherSection) continue;
+      if (excludeSetPieces && matchClipGroupFor(key) === 'setPieces') continue;
       const list = map.get(key) ?? [];
       list.push(clip);
       map.set(key, list);
@@ -71,7 +81,7 @@ export default function PhaseClipsPanel({
       list.sort((a, b) => clipSortKey(a) - clipSortKey(b));
     }
     return map;
-  }, [clips, includeOtherSection]);
+  }, [clips, includeOtherSection, excludeSetPieces]);
 
   const hasAnyClips = clipsBySectionId.size > 0;
 
@@ -87,6 +97,7 @@ export default function PhaseClipsPanel({
         ) {
           return false;
         }
+        if ((clipsBySectionId.get(id)?.length ?? 0) === 0) return false;
         return activeGroups.has(matchClipGroupFor(id));
       })
       .map((id) => ({
@@ -104,23 +115,39 @@ export default function PhaseClipsPanel({
     });
   }
 
-  if (clipTabs && clipTabs.tabs.length > 0) {
+  if (clipTabs && clipTabs.tabs.length > 0 && !excludeSetPieces) {
     return <CustomClipTabs slug={slug} library={library} data={clipTabs} />;
   }
 
+  const libraryLink = setPieceLibraryHref ? (
+    <p className="video-hint set-piece-library-link">
+      <Link to={setPieceLibraryHref}>{t('setPiecesOpenLibrary')}</Link>
+    </p>
+  ) : null;
+
   if (!hasAnyClips) {
-    return <div className="empty-clips">{emptyMessage}</div>;
+    return (
+      <div className="empty-clips">
+        {libraryLink}
+        {libraryLink ? null : emptyMessage}
+      </div>
+    );
   }
+
+  const groupIds = excludeSetPieces
+    ? MATCH_CLIP_GROUP_IDS.filter((id) => id !== 'setPieces')
+    : MATCH_CLIP_GROUP_IDS;
 
   return (
     <div className="video-section">
+      {libraryLink}
 
       <div
         className="opposition-clip-toggles"
         role="group"
         aria-label={t('oppositionClipFilterAria')}
       >
-        {MATCH_CLIP_GROUP_IDS.map((groupId) => {
+        {groupIds.map((groupId) => {
           const on = activeGroups.has(groupId);
           return (
             <button

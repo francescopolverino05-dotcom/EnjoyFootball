@@ -7,6 +7,11 @@ import { useLanguage } from '../i18n/LanguageContext';
 export default function PlayersPage() {
   const players = getAllPlayers();
   const { t } = useLanguage();
+  const squadCounts = {
+    primavera: players.filter((p) => p.squad === 'Primavera').length,
+    u18: players.filter((p) => p.squad === 'U18').length,
+    firstTeam: players.filter((p) => p.squad === 'Prima Squadra').length,
+  };
 
   return (
     <div className="app-shell">
@@ -27,6 +32,17 @@ export default function PlayersPage() {
         <div className="section-title" id="players-list-heading">
           {t('players')} ({players.length})
         </div>
+        <p className="players-squad-legend">
+          <span className="squad-badge primavera">
+            {t('squadPrimavera')} · {squadCounts.primavera}
+          </span>
+          <span className="squad-badge u18">
+            {t('squadU18')} · {squadCounts.u18}
+          </span>
+          <span className="squad-badge prima-squadra">
+            {t('squadPrimaSquadra')} · {squadCounts.firstTeam}
+          </span>
+        </p>
         <PlayersGroupedList players={players} />
       </section>
     </div>

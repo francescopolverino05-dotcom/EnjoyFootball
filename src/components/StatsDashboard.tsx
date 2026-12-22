@@ -7,6 +7,8 @@ import { getRpeSessionByMatchSlug } from '../data/rpeLoad';
 import { getTqrSessionByMatchSlug } from '../data/tqrLoad';
 import MatchMedia from './MatchMedia';
 import PhaseClipsPanel from './PhaseClipsPanel';
+import { setPieceLibraryHref } from '../data/setPieceLibrary';
+import { matchClipGroupFor } from '../i18n/clipLabels';
 import PhysicalLoadPanel from './PhysicalLoadPanel';
 
 export interface PlayerStatsTabData {
@@ -82,7 +84,9 @@ export default function StatsDashboard({
     if (id === 'teamstats') return match.teamStats.length > 0;
     if (id === 'playerstats') return hasPlayerStats;
     if (id === 'gkanalysis') return hasGk;
-    if (id === 'clips') return match.clips.length > 0;
+    if (id === 'clips') {
+      return match.clips.length > 0 || Boolean(match.clipTabs?.tabs.length);
+    }
     if (id === 'videoanalysis') return match.analysisVideos.length > 0;
     if (id === 'physicalload') return hasPhysicalLoad;
     return true;
@@ -167,9 +171,14 @@ export default function StatsDashboard({
         {visibleActive === 'clips' ? (
           <PhaseClipsPanel
             slug={match.slug}
-            clips={match.clips}
+            clips={match.clips.filter((clip) => {
+              const section = clip.section ?? clip.labels[0];
+              return !section || matchClipGroupFor(section) !== 'setPieces';
+            })}
             clipTabs={match.clipTabs}
             library="matches"
+            excludeSetPieces
+            setPieceLibraryHref={setPieceLibraryHref(match)}
             emptyMessage={t('noClips').replace(/\{slug\}/g, match.slug)}
           />
         ) : null}
@@ -477,6 +486,7 @@ function GkAnalysisPanel({
 
   return (
     <div className="gk-analysis-shell">
+      <div className="section-title">{t('tabGk')}</div>
       {statsBlock}
       {videos.length > 0 ? (
         <div className="video-section gk-analysis-videos">

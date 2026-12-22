@@ -1,40 +1,36 @@
 import { Link } from 'react-router-dom';
 import { useLanguage } from '../i18n/LanguageContext';
+import { localizePdfPosition } from '../i18n/positions';
 import {
   playerInitials,
   playerPhotoUrl,
+  playerSquadClass,
 } from '../data/players';
 import type { Player } from '../types/player';
+import type { UiKey } from '../i18n/translations';
+
+function squadLabel(
+  squad: Player['squad'],
+  t: (key: UiKey) => string
+): string {
+  if (squad == null) return t('playerValueTbd');
+  if (squad === 'U18') return t('squadU18');
+  if (squad === 'Primavera') return t('squadPrimavera');
+  if (squad === 'Prima Squadra') return t('squadPrimaSquadra');
+  if (squad === 'Trialist') return t('squadTrialist');
+  return squad;
+}
 
 interface PlayerCardProps {
   player: Player;
 }
 
 export default function PlayerCard({ player }: PlayerCardProps) {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
   const photo = playerPhotoUrl(player.photoPath);
-  const squadClass =
-    player.squad === 'U18'
-      ? 'u18'
-      : player.squad === 'Primavera'
-        ? 'primavera'
-        : player.squad === 'Prima Squadra'
-          ? 'prima-squadra'
-          : player.squad === 'Trialist'
-            ? 'trialist'
-            : '';
-  const squadLabel =
-    player.squad == null
-      ? t('playerValueTbd')
-      : player.squad === 'U18'
-        ? t('squadU18')
-        : player.squad === 'Primavera'
-          ? t('squadPrimavera')
-          : player.squad === 'Prima Squadra'
-            ? t('squadPrimaSquadra')
-            : player.squad === 'Trialist'
-              ? t('squadTrialist')
-              : player.squad;
+  const squadClass = playerSquadClass(player.squad);
+  const label = squadLabel(player.squad, t);
+  const positionLabel = localizePdfPosition(player.positionShort, locale);
 
   return (
     <Link to={`/players/${player.slug}`} className="match-card player-card">
@@ -56,12 +52,12 @@ export default function PlayerCard({ player }: PlayerCardProps) {
             {player.displayName}
           </div>
           <div className="player-card-position notranslate" translate="no">
-            {player.positionShort}
+            {positionLabel}
           </div>
         </div>
       </div>
       <div className="match-card-meta">
-        <span className={`squad-badge ${squadClass}`}>{squadLabel}</span>
+        <span className={`squad-badge ${squadClass}`}>{label}</span>
       </div>
     </Link>
   );

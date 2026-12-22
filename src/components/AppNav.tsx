@@ -16,6 +16,7 @@ export default function AppNav() {
   const matchesActive = path === '/matches' || path.startsWith('/match/');
   const oppositionActive =
     path === '/opposition' || path.startsWith('/opposition/');
+  const setPiecesActive = path === '/set-pieces' || path.startsWith('/set-pieces/');
   const playersActive = path === '/players' || path.startsWith('/players/');
   const statsActive = path === '/stats' || path.startsWith('/stats/');
   const tableActive = path === '/table' || path.startsWith('/table/');
@@ -56,6 +57,14 @@ export default function AppNav() {
         }
       >
         {t('navOpposition')}
+      </NavLink>
+      <NavLink
+        to="/set-pieces"
+        className={() =>
+          setPiecesActive ? 'app-nav-link active' : 'app-nav-link'
+        }
+      >
+        {t('navSetPieces')}
       </NavLink>
       <NavLink
         to="/players"

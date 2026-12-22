@@ -5,7 +5,9 @@ import {
   getPlayerBySlug,
   playerInitials,
   playerPhotoUrl,
+  playerSquadClass,
 } from '../data/players';
+import { localizePdfPosition } from '../i18n/positions';
 import ReportHeader from '../components/ReportHeader';
 import PlayerGaconHistogram from '../components/PlayerGaconHistogram';
 import PlayerLoadTimeline from '../components/PlayerLoadTimeline';
@@ -16,7 +18,7 @@ import { useLanguage } from '../i18n/LanguageContext';
 export default function PlayerPage() {
   const { slug } = useParams<{ slug: string }>();
   const player = slug ? getPlayerBySlug(slug) : undefined;
-  const { t, L } = useLanguage();
+  const { t, L, locale } = useLanguage();
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -86,16 +88,8 @@ export default function PlayerPage() {
             : player.squad === 'Trialist'
               ? t('squadTrialist')
               : player.squad;
-  const squadClass =
-    player.squad === 'U18'
-      ? 'u18'
-      : player.squad === 'Primavera'
-        ? 'primavera'
-        : player.squad === 'Prima Squadra'
-          ? 'prima-squadra'
-          : player.squad === 'Trialist'
-            ? 'trialist'
-            : '';
+  const squadClass = playerSquadClass(player.squad);
+  const positionLabel = localizePdfPosition(player.positionShort, locale);
 
   return (
     <div className="app-shell">
@@ -135,7 +129,7 @@ export default function PlayerPage() {
                 className="player-profile-position notranslate"
                 translate="no"
               >
-                {player.positionShort}
+                {positionLabel}
               </span>
               <span className={`squad-badge ${squadClass}`}>{squadLabel}</span>
             </div>

@@ -17,6 +17,7 @@ import OppositionPage from './pages/OppositionPage';
 import OpponentPage from './pages/OpponentPage';
 import TrainingPage from './pages/TrainingPage';
 import TrainingsPage from './pages/TrainingsPage';
+import SetPiecesPage from './pages/SetPiecesPage';
 
 export default function App() {
   return (
@@ -52,6 +53,7 @@ export default function App() {
         <Route path="/match/:slug" element={<MatchPage />} />
         <Route path="/opposition" element={<OppositionPage />} />
         <Route path="/opposition/:slug" element={<OpponentPage />} />
+        <Route path="/set-pieces" element={<SetPiecesPage />} />
         <Route path="/trainings" element={<TrainingsPage />} />
         <Route path="/training/:slug" element={<TrainingPage />} />
         <Route path="/players" element={<PlayersPage />} />

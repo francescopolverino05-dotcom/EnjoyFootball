@@ -293,9 +293,6 @@ export default function GkStrikerScout({
           {striker.number != null ? `${striker.number} ` : ''}
           {striker.name}
         </h3>
-        {striker.isSample ? (
-          <span className="gk-sample-badge">{t('oppositionGkSampleBadge')}</span>
-        ) : null}
         <span className="gk-striker-count">
           {t('oppositionGkShotCount').replace('{n}', String(striker.shots.length))}
         </span>

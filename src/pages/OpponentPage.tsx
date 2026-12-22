@@ -415,10 +415,12 @@ export default function OpponentPage() {
               })}
             </div>
 
-            {clipsBySection.length === 0 ? (
+            {clipsBySection.every((section) => section.clips.length === 0) ? (
               <p className="home-empty">{t('oppositionClipFilterEmpty')}</p>
             ) : (
-              clipsBySection.map((section) => (
+              clipsBySection
+                .filter((section) => section.clips.length > 0)
+                .map((section) => (
                 <div className="opposition-clip-section" key={section.id}>
                   <div className="section-title">
                     {L(oppositionClipSectionLabel(section.id))}
@@ -451,8 +453,10 @@ export default function OpponentPage() {
           </div>
         ) : null}
 
-        {activeTab === 'gk' ? (
-          <div className="tab-content active" role="tabpanel">
+        {activeTab === 'gk' && gkStrikers.length > 0 ? (
+          <div className="tab-content active gk-analysis-shell" role="tabpanel">
+            <div className="section-title">{t('tabOppositionGk')}</div>
+            <p className="video-hint">{t('oppositionGkAreaHint')}</p>
             <div
               className="gk-striker-picker"
               role="tablist"

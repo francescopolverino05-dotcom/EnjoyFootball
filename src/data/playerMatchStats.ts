@@ -57,6 +57,8 @@ const NAME_ALIASES: Record<string, string> = {
 export interface TechStatLine {
   appearances: number;
   starts: number;
+  /** Came on from the bench. */
+  subOns: number;
   /** Minutes from appearances where they can be computed. */
   minutes: number;
   /** Appearances whose minutes cannot be computed from the data. */
@@ -65,6 +67,15 @@ export interface TechStatLine {
   assists: number;
   yellowCards: number;
   redCards: number;
+}
+
+export interface PlayerGpsSeason {
+  /** Matches with a GPS row for this player. */
+  matches: number;
+  avgDistanceM: number;
+  avgHighSpeedM: number;
+  avgSprintM: number;
+  maxSpeedKmh: number;
 }
 
 export interface MissingMatch {
@@ -123,6 +134,10 @@ export interface PlayerTechStats {
   minutesUnknownIn: MissingMatch[];
   /** Full season fixture list for this player (chronological). */
   matchLog: PlayerMatchLogEntry[];
+  /** Roles recorded on Napoli formations and substitutions, most frequent first. */
+  positions: string[];
+  /** Season GPS averages from match reports, or null when none exist. */
+  gps: PlayerGpsSeason | null;
 }
 
 export interface TechStatsCoverage {
@@ -145,6 +160,7 @@ function emptyLine(): TechStatLine {
   return {
     appearances: 0,
     starts: 0,
+    subOns: 0,
     minutes: 0,
     minutesUnknown: 0,
     goals: 0,
@@ -566,6 +582,7 @@ export function getPlayerTechStats(slug: string): PlayerTechStats {
     const line = byCompetition[competitionId];
     line.appearances += 1;
     if (row.starter) line.starts += 1;
+    else line.subOns += 1;
     const mins = minutesFor(row, sheetHasSubs, matchLength);
     if (mins == null) {
       line.minutesUnknown += 1;
@@ -669,7 +686,106 @@ export function getPlayerTechStats(slug: string): PlayerTechStats {
 
   const total = emptyLine();
   TECH_STATS_COMPETITIONS.forEach((c) => addLine(total, byCompetition[c]));
-  return { byCompetition, total, minutesUnknownIn, matchLog };
+  return {
+    byCompetition,
+    total,
+    minutesUnknownIn,
+    matchLog,
+    positions: positionsForPlayer(slug, players),
+    gps: gpsForPlayer(slug, players),
+  };
+}
+
+function halfLabel(half: Localized | undefined): string {
+  if (half == null) return '';
+  if (typeof half === 'string') return half;
+  return `${half.en} ${half.it}`;
+}
+
+function gpsRowsForMatch(match: MatchData) {
+  const reports = match.gpsStats ?? [];
+  if (reports.length === 0) return [];
+  const full = reports.find((report) =>
+    /full match|partita intera/i.test(halfLabel(report.half))
+  );
+  if (full) return full.players;
+  const byName = new Map<string, (typeof reports)[number]['players'][number]>();
+  for (const report of reports) {
+    for (const row of report.players) {
+      const prev = byName.get(row.player);
+      if (!prev) {
+        byName.set(row.player, { ...row });
+        continue;
+      }
+      byName.set(row.player, {
+        ...prev,
+        totalDistanceM: prev.totalDistanceM + row.totalDistanceM,
+        distanceOver16KmhM: prev.distanceOver16KmhM + row.distanceOver16KmhM,
+        distanceOver24KmhM: prev.distanceOver24KmhM + row.distanceOver24KmhM,
+        maxSpeedKmh: Math.max(prev.maxSpeedKmh, row.maxSpeedKmh),
+      });
+    }
+  }
+  return [...byName.values()];
+}
+
+function gpsForPlayer(slug: string, players: Player[]): PlayerGpsSeason | null {
+  let matches = 0;
+  let distance = 0;
+  let high = 0;
+  let sprint = 0;
+  let maxSpeed = 0;
+  for (const match of getAllMatchData()) {
+    if (!hasMatchScore(match.score)) continue;
+    const competitionId = resolveMatchCompetitionId(match);
+    if (!isTechComp(competitionId)) continue;
+    const row = gpsRowsForMatch(match).find(
+      (entry) => resolvePlayerSlug(entry.player, players) === slug
+    );
+    if (!row) continue;
+    matches += 1;
+    distance += row.totalDistanceM;
+    high += row.distanceOver16KmhM;
+    sprint += row.distanceOver24KmhM;
+    maxSpeed = Math.max(maxSpeed, row.maxSpeedKmh);
+  }
+  if (matches === 0) return null;
+  return {
+    matches,
+    avgDistanceM: Math.round(distance / matches),
+    avgHighSpeedM: Math.round(high / matches),
+    avgSprintM: Math.round(sprint / matches),
+    maxSpeedKmh: Math.round(maxSpeed * 10) / 10,
+  };
+}
+
+function positionsForPlayer(slug: string, players: Player[]): string[] {
+  const counts = new Map<string, number>();
+  const add = (name: string | undefined, role: string | undefined) => {
+    if (!name || !role) return;
+    if (resolvePlayerSlug(name, players) !== slug) return;
+    const code = role.trim().toUpperCase();
+    if (!code) return;
+    counts.set(code, (counts.get(code) ?? 0) + 1);
+  };
+
+  for (const match of getAllMatchData()) {
+    if (!hasMatchScore(match.score)) continue;
+    const competitionId = resolveMatchCompetitionId(match);
+    if (!isTechComp(competitionId)) continue;
+    for (const formation of match.formations ?? []) {
+      if (!isNapoliId(formation.teamId)) continue;
+      for (const player of formation.players ?? []) add(player.name, player.role);
+      for (const change of formation.changes ?? []) {
+        for (const player of change.players ?? []) add(player.name, player.role);
+      }
+      for (const sub of formation.subs ?? []) add(sub.name, sub.role);
+    }
+  }
+
+  return [...counts.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .map(([role]) => role);
 }
 
 /** Appearance names on Napoli sheets that match no squad profile (for audits). */
