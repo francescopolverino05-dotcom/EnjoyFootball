@@ -99,7 +99,7 @@ export default function SetPiecePitch({ panel, label }: { panel?: SpPanel; label
             {a.n != null && (
               <>
                 <circle cx={nx} cy={ny} r={6} fill={a.headerWon && a.nAt === 'end' ? '#ffe9a0' : '#ffd34d'} stroke="#071226" />
-                <text x={nx} y={ny + 3} fontSize={8} textAnchor="middle" fontWeight="bold">{a.n}</text>
+                <text x={nx} y={ny + 3} fontSize={8} textAnchor="middle" fontWeight="bold" fill="#071226">{a.n}</text>
               </>
             )}
             {a.outcome && (

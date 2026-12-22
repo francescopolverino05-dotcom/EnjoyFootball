@@ -249,8 +249,34 @@ body,
 
 .pitch-player {
   background: #007bff;
-  color: #f8fafc;
+  color: #ffffff;
   border-color: #e0f2fe;
+}
+
+.pitch-player-name,
+.squad-depth-stack {
+  background: rgba(7, 18, 38, 0.92);
+  border: 1px solid rgba(148, 174, 203, 0.35);
+  color: #ffffff;
+}
+
+.squad-depth-stack-name,
+.squad-depth-stack-name.primary,
+.squad-depth-stack-label {
+  color: #ffffff;
+}
+
+.squad-depth-starts,
+.squad-depth-birth-year {
+  color: #cbd5e1;
+}
+
+.squad-depth-stack-item.is-suspended .squad-depth-stack-name,
+.squad-depth-stack-item.is-suspended .squad-depth-stack-name.primary,
+.squad-depth-stack-item.is-suspended .squad-depth-starts,
+.squad-depth-stack-item.is-suspended .squad-depth-birth-year,
+.squad-name-suspended {
+  color: #fecaca;
 }
 
 .timeline-event-marker {
@@ -726,5 +752,57 @@ textarea {
   .gps-table tfoot td,
   .gps-table tfoot th {
     color: #0f172a !important;
+  }
+
+  .pitch-canvas,
+  .pitch-canvas-depth,
+  .squad-depth-canvas {
+    background: #ffffff !important;
+    background-image: none !important;
+    border-color: #cbd5e1 !important;
+  }
+
+  .pitch-center-line {
+    background: #334155 !important;
+  }
+
+  .pitch-center-circle,
+  .pitch-penalty-area {
+    border-color: #334155 !important;
+  }
+
+  .pitch-player-name,
+  .squad-depth-stack {
+    background: #ffffff !important;
+    border-color: #cbd5e1 !important;
+    color: #0f172a !important;
+    box-shadow: none !important;
+  }
+
+  .pitch-player-name,
+  .squad-depth-stack-name,
+  .squad-depth-stack-name.primary,
+  .squad-depth-stack-label {
+    color: #0f172a !important;
+  }
+
+  .squad-depth-starts,
+  .squad-depth-birth-year {
+    color: #334155 !important;
+  }
+
+  .squad-depth-stack-item.is-suspended .squad-depth-stack-name,
+  .squad-depth-stack-item.is-suspended .squad-depth-stack-name.primary,
+  .squad-depth-stack-item.is-suspended .squad-depth-starts,
+  .squad-depth-stack-item.is-suspended .squad-depth-birth-year,
+  .squad-name-suspended,
+  .availability-suspended,
+  .formation-unavailable,
+  .formation-unavailable-item strong {
+    color: #991b1b !important;
+  }
+
+  .availability-diffida {
+    color: #854d0e !important;
   }
 }
