@@ -149,7 +149,7 @@ export default function StatsDashboard({
                   />
                 </div>
                 <div className="dynamic-labels-footer">
-                  <span style={{ color: 'var(--napoli-blue-dark)' }}>
+                  <span style={{ color: 'var(--title-ink)' }}>
                     {metric.homeValue}
                     {metric.unit ?? ''} {match.homeTeam.shortName}
                   </span>

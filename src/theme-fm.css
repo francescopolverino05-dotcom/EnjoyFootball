@@ -122,7 +122,7 @@ body,
 .section-title,
 .match-card-score,
 .standings-row--us td {
-  color: #f8fafc;
+  color: #ffffff;
 }
 
 .brand-sub-text,
@@ -136,10 +136,81 @@ body,
   color: var(--fm-muted);
 }
 
+.home-stat-value,
+.stats-val-home,
+.gk-val-blue,
+.rpe-kpi-value,
+.tqr-ind-value,
+.physical-summary-value,
+.readiness-upcoming-count,
+.match-card-score,
+.clips-sidebar-section-count,
+.analysis-section-count,
+.cup-bracket-team--us .cup-bracket-team-score,
+.home-pulse-headline,
+.calendar-view-title,
+.calendar-agenda-title,
+.training-week-title,
+.match-competition-title,
+.player-profile-name,
+.player-group-title,
+.notes-column-title,
+.analysis-section-title,
+.team-stats-section-title,
+.match-card-first-leg,
+.opponent-card-next-date,
+.section-title a,
+.readiness-opponent a,
+.standings-team a,
+.standings-team-link {
+  color: var(--title-ink, #ffffff);
+}
+
 .back-link,
 .upcoming-fixture-last,
-.section-title-link:hover {
-  color: #38bdf8;
+.section-title-link:hover,
+.home-tile-link,
+.home-week-link,
+.home-table-comp-link-arrow,
+.home-cup-chip a,
+.home-credit-strip-name,
+.calendar-event-open,
+.first-leg-links a,
+.player-tech-log-link,
+.pdf-action--secondary,
+.opposition-squad-pdf-btn,
+.standings-matchday-btn,
+.video-hint a,
+.home-section-hint a,
+.physical-load-table a,
+.report-page p a,
+.app-search-hit,
+.app-search-hit-title {
+  color: var(--link, #34d399);
+}
+
+.back-link:hover,
+.upcoming-fixture-last:hover,
+.home-tile-link:hover,
+.home-week-link:hover,
+.home-cup-chip a:hover,
+.calendar-event-card:hover .calendar-event-open,
+.first-leg-links a:hover,
+.player-tech-log-link:hover,
+.pdf-action--secondary:hover,
+.opposition-squad-pdf-btn:hover,
+.standings-matchday-btn:hover:not(:disabled),
+.video-hint a:hover,
+.home-section-hint a:hover,
+.section-title a:hover,
+.readiness-opponent a:hover,
+.standings-team a:hover,
+.physical-load-table a:hover,
+.report-page p a:hover,
+.standings-team-link:hover,
+.stats-match-link:hover,
+.home-table-comp-link:hover {
+  color: var(--link-hover, #6ee7b7);
 }
 
 .napoli-logo,
@@ -613,7 +684,47 @@ textarea {
     display: none !important;
   }
 
-  a {
+  a,
+  .home-pulse-headline,
+  .home-tile-link,
+  .home-week-link,
+  .home-table-comp-link-arrow,
+  .home-credit-strip-name,
+  .calendar-event-open,
+  .calendar-event-time,
+  .calendar-view-title,
+  .calendar-agenda-title,
+  .training-week-title,
+  .match-competition-title,
+  .player-profile-name,
+  .player-group-title,
+  .notes-column-title,
+  .analysis-section-title,
+  .team-stats-section-title,
+  .match-card-first-leg,
+  .opponent-card-next-date,
+  .player-tech-log-link,
+  .pdf-action--secondary,
+  .opposition-squad-pdf-btn,
+  .standings-matchday-btn,
+  .auth-brand,
+  .home-analyst-credit,
+  .clips-sidebar-section-title,
+  .clips-list-time,
+  .clip-card-time,
+  .home-stat-value,
+  .stats-val-home,
+  .gk-val-blue,
+  .rpe-kpi-value,
+  .tqr-ind-value,
+  .physical-summary-value,
+  .readiness-upcoming-count,
+  .match-card-score,
+  .clips-sidebar-section-count,
+  .analysis-section-count,
+  .cup-bracket-team--us .cup-bracket-team-score,
+  .gps-table tfoot td,
+  .gps-table tfoot th {
     color: #0f172a !important;
   }
 }
