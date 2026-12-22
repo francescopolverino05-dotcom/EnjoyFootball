@@ -138,8 +138,63 @@ body,
 
 .back-link,
 .upcoming-fixture-last,
-.section-title-link:hover {
-  color: #38bdf8;
+.section-title-link:hover,
+.home-pulse-headline,
+.home-tile-link,
+.home-week-link,
+.home-table-comp-link-arrow,
+.home-cup-chip a,
+.home-credit-strip-name,
+.calendar-event-open,
+.calendar-view-title,
+.calendar-agenda-title,
+.training-week-title,
+.match-competition-title,
+.player-profile-name,
+.notes-column-title,
+.analysis-section-title,
+.team-stats-section-title,
+.first-leg-links a,
+.match-card-first-leg,
+.opponent-card-next-date,
+.player-tech-log-link,
+.pdf-action--secondary,
+.opposition-squad-pdf-btn,
+.standings-matchday-btn,
+.video-hint a,
+.home-section-hint a,
+.section-title a,
+.readiness-opponent a,
+.standings-team a,
+.physical-load-table a,
+.report-page p a,
+.app-search-hit,
+.app-search-hit-title {
+  color: var(--gold, #f5c451);
+}
+
+.back-link:hover,
+.upcoming-fixture-last:hover,
+.home-tile-link:hover,
+.home-week-link:hover,
+.home-cup-chip a:hover,
+.calendar-event-card:hover .calendar-event-open,
+.first-leg-links a:hover,
+.player-tech-log-link:hover,
+.pdf-action--secondary:hover,
+.opposition-squad-pdf-btn:hover,
+.standings-matchday-btn:hover:not(:disabled),
+.video-hint a:hover,
+.home-section-hint a:hover,
+.section-title a:hover,
+.readiness-opponent a:hover,
+.standings-team a:hover,
+.physical-load-table a:hover,
+.report-page p a:hover,
+.standings-team-link:hover,
+.stats-match-link:hover,
+.home-table-comp-link:hover {
+  color: var(--gold-hover, #ffe08a);
 }
 
 .napoli-logo,
@@ -613,7 +668,34 @@ textarea {
     display: none !important;
   }
 
-  a {
+  a,
+  .home-pulse-headline,
+  .home-tile-link,
+  .home-week-link,
+  .home-table-comp-link-arrow,
+  .home-credit-strip-name,
+  .calendar-event-open,
+  .calendar-event-time,
+  .calendar-view-title,
+  .calendar-agenda-title,
+  .training-week-title,
+  .match-competition-title,
+  .player-profile-name,
+  .player-group-title,
+  .notes-column-title,
+  .analysis-section-title,
+  .team-stats-section-title,
+  .match-card-first-leg,
+  .opponent-card-next-date,
+  .player-tech-log-link,
+  .pdf-action--secondary,
+  .opposition-squad-pdf-btn,
+  .standings-matchday-btn,
+  .auth-brand,
+  .home-analyst-credit,
+  .clips-sidebar-section-title,
+  .clips-list-time,
+  .clip-card-time {
     color: #0f172a !important;
   }
 }
