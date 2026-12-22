@@ -177,6 +177,11 @@ export default function PlayerPage() {
         </div>
 
         <PlayerTechStats playerSlug={player.slug} />
+        <p className="video-hint">
+          <Link to={`/physical-load?view=player&player=${player.slug}`}>
+            {t('physicalLoadOpenDashboard')}
+          </Link>
+        </p>
         <PlayerLoadTimeline playerSlug={player.slug} />
         <PlayerTqrHistogram playerSlug={player.slug} />
         <PlayerGaconHistogram playerSlug={player.slug} />

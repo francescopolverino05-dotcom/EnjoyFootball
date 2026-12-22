@@ -9,6 +9,7 @@ import {
 import type { StatsCompetitionId } from '../types/statsRankings';
 import {
   getLeaderboards,
+  getPrimavera2SeasonExportedAt,
   LEADERBOARD_CATEGORIES,
   type LeaderboardCategory,
 } from '../data/leaderboards';
@@ -73,7 +74,11 @@ export default function StatsPage() {
         <ReportHeader
           pageTitle={t('statsPageTitle')}
           matchTitle={t('stats')}
-          matchDate={dataset.updatedAt}
+          matchDate={
+            competitionId === 'primavera2'
+              ? getPrimavera2SeasonExportedAt()
+              : dataset.updatedAt
+          }
           competition={dataset.season}
         />
       </div>

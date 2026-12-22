@@ -3,7 +3,7 @@ import { useLanguage } from '../i18n/LanguageContext';
 
 /**
  * Top nav: Home first, then alphabetical (Stats after Table per product layout) —
- * Home | Calendar | Matches | Opposition | Players | Table | Stats | Training.
+ * Home | Calendar | Matches | Opposition | Players | Table | Stats | Training | Physical Load.
  * Detail pages light up their parent section.
  */
 export default function AppNav() {
@@ -22,6 +22,8 @@ export default function AppNav() {
   const tableActive = path === '/table' || path.startsWith('/table/');
   const trainingActive =
     path === '/trainings' || path.startsWith('/training/');
+  const physicalLoadActive =
+    path === '/physical-load' || path.startsWith('/physical-load/');
 
   return (
     <nav className="app-nav" aria-label={t('navAria')}>
@@ -93,6 +95,14 @@ export default function AppNav() {
         }
       >
         {t('navTraining')}
+      </NavLink>
+      <NavLink
+        to="/physical-load"
+        className={() =>
+          physicalLoadActive ? 'app-nav-link active' : 'app-nav-link'
+        }
+      >
+        {t('navPhysicalLoad')}
       </NavLink>
     </nav>
   );

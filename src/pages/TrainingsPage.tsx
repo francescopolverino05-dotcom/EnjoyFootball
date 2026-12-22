@@ -39,6 +39,9 @@ export default function TrainingsPage() {
             ? ` (${selectedWeek.sessions.length})`
             : ` (${trainings.length})`}
         </div>
+        <p className="video-hint">
+          <Link to="/physical-load">{t('physicalLoadOpenDashboard')}</Link>
+        </p>
         {trainings.length === 0 || !selectedWeek ? (
           <p className="home-empty">{t('noTrainingsYet')}</p>
         ) : (

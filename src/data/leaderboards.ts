@@ -110,6 +110,7 @@ const METRICS: MetricDef[] = [
   { id: 'shots', cat: 'attacking', label: { en: 'Shots per game', it: 'Tiri a partita' }, names: /^Shots( \(full match\))?$/ },
   { id: 'sot', cat: 'attacking', label: { en: 'Shots on target per game', it: 'Tiri in porta a partita' }, names: /^Shots on [Tt]arget/ },
   { id: 'inbox', cat: 'attacking', label: { en: 'Shots inside the box per game', it: 'Tiri in area a partita' }, names: /^Shots inside box$/ },
+  { id: 'outbox', cat: 'attacking', label: { en: 'Shots outside the box per game', it: 'Tiri da fuori area a partita' }, names: /^Shots outside box$/ },
   { id: 'shotacc', cat: 'attacking', label: { en: 'Shot accuracy %', it: 'Precisione tiri %' }, names: /^Shot accuracy %$/, avg: true },
   { id: 'keypasses', cat: 'attacking', label: { en: 'Key passes per game', it: 'Passaggi chiave a partita' }, names: /^Key passes/ },
   { id: 'intobox', cat: 'attacking', label: { en: 'Passes into the box (completed) per game', it: 'Passaggi in area (riusciti) a partita' }, names: /^Into box/ },
@@ -119,6 +120,7 @@ const METRICS: MetricDef[] = [
   { id: 'blocks', cat: 'defensive', label: { en: 'Blocks per game', it: 'Respinte a partita' }, names: /^Blocks$/ },
   { id: 'recoveries', cat: 'defensive', label: { en: 'Recoveries per game', it: 'Recuperi a partita' }, names: /^Recoveries$/ },
   { id: 'highrec', cat: 'defensive', label: { en: 'High recoveries per game', it: 'Recuperi alti a partita' }, names: /^High recoveries/ },
+  { id: 'duelswon', cat: 'defensive', label: { en: 'Duels won per game', it: 'Duelli vinti a partita' }, names: /^Duels won$/ },
   { id: 'aerial', cat: 'defensive', label: { en: 'Aerial duels won per game', it: 'Duelli aerei vinti a partita' }, names: /^Aerial duels/ },
   { id: 'ground', cat: 'defensive', label: { en: 'Ground duels won per game', it: 'Duelli a terra vinti a partita' }, names: /^Ground duels/ },
   { id: 'ppda', cat: 'defensive', label: { en: 'PPDA (lower = more pressing)', it: 'PPDA (più basso = più pressing)' }, names: /^PPDA full match$/, avg: true, lowerIsBetter: true },
@@ -148,36 +150,92 @@ const METRICS: MetricDef[] = [
  */
 type SeasonTeam = (typeof seasonP2.teams)[number];
 type SeasonField = Exclude<keyof SeasonTeam, 'teamId' | 'team' | 'sourceName'>;
-const SEASON_P2: Record<string, { field: SeasonField; mode: 'perGame' | 'value' | 'total' }> = {
+type SeasonDef =
+  | { field: SeasonField; mode: 'perGame' | 'value' | 'total' }
+  | { won: SeasonField; attempted: SeasonField; mode: 'ratioPct' };
+
+const SEASON_P2: Record<string, SeasonDef> = {
   shots: { field: 'shots', mode: 'perGame' },
   sot: { field: 'shotsOnTarget', mode: 'perGame' },
   inbox: { field: 'shotsInsideBox', mode: 'perGame' },
+  outbox: { field: 'shotsOutsideBox', mode: 'perGame' },
   keypasses: { field: 'keyPasses', mode: 'perGame' },
   intobox: { field: 'passesToOpponentBox', mode: 'perGame' },
   interceptions: { field: 'interceptions', mode: 'perGame' },
   clearances: { field: 'clearances', mode: 'perGame' },
   recoveries: { field: 'ballRecoveries', mode: 'perGame' },
+  duelswon: { field: 'duelsWon', mode: 'perGame' },
+  duelwin: { won: 'duelsWon', attempted: 'duels', mode: 'ratioPct' },
   aerial: { field: 'aerialDuelsWon', mode: 'perGame' },
+  aerialwin: { won: 'aerialDuelsWon', attempted: 'aerialDuels', mode: 'ratioPct' },
   ppda: { field: 'ppda', mode: 'value' },
   saves: { field: 'saves', mode: 'perGame' },
   fouls: { field: 'fouls', mode: 'perGame' },
   yellow: { field: 'yellowCards', mode: 'total' },
   red: { field: 'redCards', mode: 'total' },
+  passes: { field: 'passesAttempted', mode: 'perGame' },
+  passescmp: { field: 'passesCompleted', mode: 'perGame' },
+  passacc: { field: 'passAccuracyPct', mode: 'value' },
+  possession: { field: 'possessionPct', mode: 'value' },
+  prog: { field: 'progressivePasses', mode: 'perGame' },
+  corners: { field: 'corners', mode: 'perGame' },
+  freekicks: { field: 'freeKicks', mode: 'perGame' },
+  throwins: { field: 'throwIns', mode: 'perGame' },
+  offsides: { field: 'offsides', mode: 'perGame' },
 };
 
-/** Matches each Primavera 2 team has registered this season ("Matches Played"). */
-const P2_REGISTERED_MATCHES = 12;
+/** Primavera 2 season-file labels that should read as full words on both locales. */
+const P2_LABELS: Record<string, Localized> = {
+  outbox: { en: 'Shots outside the box per game', it: 'Tiri da fuori area a partita' },
+  duelswon: { en: 'Duels won per game', it: 'Duelli vinti a partita' },
+  duelwin: { en: 'Duel win %', it: 'Percentuale duelli vinti' },
+  aerialwin: { en: 'Aerial duel win %', it: 'Percentuale duelli aerei vinti' },
+  possession: { en: 'Possession %', it: 'Possesso %' },
+  passes: { en: 'Passes attempted per game', it: 'Passaggi tentati a partita' },
+  passescmp: { en: 'Passes completed per game', it: 'Passaggi riusciti a partita' },
+  passacc: { en: 'Pass accuracy %', it: 'Precisione passaggi %' },
+  prog: { en: 'Progressive passes per game', it: 'Passaggi progressivi a partita' },
+  corners: { en: 'Corners per game', it: 'Calci d’angolo a partita' },
+  freekicks: { en: 'Free kicks per game', it: 'Punizioni a partita' },
+  throwins: { en: 'Throw-ins per game', it: 'Rimesse laterali a partita' },
+  offsides: { en: 'Offsides per game', it: 'Fuorigioco a partita' },
+};
+
+/** Highest "Matches Played" in the season file, so MD13/MD14 updates stay visible. */
+export function getPrimavera2RegisteredMatches(): number {
+  const played = seasonP2.teams
+    .map((t) => t.matchesPlayed)
+    .filter((n): n is number => typeof n === 'number' && Number.isFinite(n));
+  return played.length === 0 ? 0 : Math.max(...played);
+}
+
+export function getPrimavera2SeasonExportedAt(): string {
+  return seasonP2.exportedAt;
+}
+
+function seasonNumber(team: SeasonTeam, field: SeasonField): number | null {
+  const value = team[field];
+  return typeof value === 'number' && Number.isFinite(value) ? value : null;
+}
 
 function seasonRows(id: string, lowerIsBetter = false): LeaderRow[] | null {
   const def = SEASON_P2[id];
   if (!def) return null;
   const rows: LeaderRow[] = [];
   for (const t of seasonP2.teams) {
-    const total = t[def.field];
     const played = t.matchesPlayed;
-    if (total == null || played == null || played <= 0) continue;
-    const value =
-      def.mode === 'perGame' ? Math.round((total / played) * 100) / 100 : total;
+    if (played == null || played <= 0) continue;
+    let value: number | null = null;
+    if (def.mode === 'ratioPct') {
+      const won = seasonNumber(t, def.won);
+      const attempted = seasonNumber(t, def.attempted);
+      if (won == null || attempted == null || attempted <= 0) continue;
+      value = Math.round((won / attempted) * 1000) / 10;
+    } else {
+      const total = seasonNumber(t, def.field);
+      if (total == null) continue;
+      value = def.mode === 'perGame' ? Math.round((total / played) * 100) / 100 : total;
+    }
     rows.push({ key: t.teamId, teamId: t.teamId, name: t.team, played, isUs: t.teamId === US, value });
   }
   return rows.sort((a, b) => (lowerIsBetter ? a.value - b.value : b.value - a.value) || a.name.localeCompare(b.name));
@@ -265,13 +323,33 @@ export function getLeaderboards(competitionId: StatsCompetitionId): Record<Leade
     if (p2 && P2_REMOVED_ATTACKING.has(d.id)) continue;
     const rows = (p2 && seasonRows(d.id, d.lowerIsBetter)) || teamTotals((t) => num(statFor(t.stats, d.names)), d.lowerIsBetter, true);
     if (rows.length === 0) continue;
-    out[d.cat].push({ id: d.id, label: d.label, unit: d.avg && d.id !== 'ppda' ? '%' : 'perGame', rows });
+    out[d.cat].push({
+      id: d.id,
+      label: (p2 && P2_LABELS[d.id]) || d.label,
+      unit: d.avg && d.id !== 'ppda' ? '%' : 'perGame',
+      rows,
+    });
   }
   if (p2) {
-    // Primavera 2: keep only tables where every listed team covers all 12 registered matches.
+    const derived: { id: string; cat: 'defensive'; unit: '%' }[] = [
+      { id: 'duelwin', cat: 'defensive', unit: '%' },
+      { id: 'aerialwin', cat: 'defensive', unit: '%' },
+    ];
+    for (const item of derived) {
+      const rows = seasonRows(item.id);
+      if (!rows || rows.length === 0) continue;
+      out[item.cat].push({
+        id: item.id,
+        label: P2_LABELS[item.id],
+        unit: item.unit,
+        rows,
+      });
+    }
+    // Primavera 2: keep only tables where every listed team covers the latest registered matchday.
+    const registered = getPrimavera2RegisteredMatches();
     for (const cat of LEADERBOARD_CATEGORIES) {
       out[cat] = out[cat].filter(
-        (b) => b.rows.length > 0 && b.rows.every((r) => r.played === P2_REGISTERED_MATCHES)
+        (b) => b.rows.length > 0 && b.rows.every((r) => r.played === registered)
       );
     }
   }

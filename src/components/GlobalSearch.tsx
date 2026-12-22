@@ -123,6 +123,13 @@ export default function GlobalSearch() {
         path: '/trainings',
         haystack: `${t('navTraining')} training allenamenti`,
       },
+      {
+        id: 'page-physical-load',
+        group: 'pages',
+        title: t('navPhysicalLoad'),
+        path: '/physical-load',
+        haystack: `${t('navPhysicalLoad')} physical load carico fisico gps rpe tqr gacon`,
+      },
     ];
 
     const matches = getAllMatches().map((m) => {

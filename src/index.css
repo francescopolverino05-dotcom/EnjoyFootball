@@ -6214,3 +6214,53 @@ a.gacon-ind-row:hover {
 .formation-unavailable-item strong {
   color: #991b1b;
 }
+
+.physical-coverage {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+.physical-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+.physical-summary > div {
+  border: 1px solid rgba(127, 127, 127, 0.25);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.physical-summary-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  color: var(--text-gray);
+}
+.physical-summary-value {
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: 700;
+}
+.physical-summary-note {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--text-gray);
+}
+.physical-load-table th,
+.physical-load-table td {
+  white-space: nowrap;
+}
+.physical-sort {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 0;
+}
+.physical-team-average td {
+  font-weight: 700;
+  background: rgba(0, 84, 166, 0.08);
+}

@@ -17,6 +17,7 @@ import OppositionPage from './pages/OppositionPage';
 import OpponentPage from './pages/OpponentPage';
 import TrainingPage from './pages/TrainingPage';
 import TrainingsPage from './pages/TrainingsPage';
+import PhysicalLoadPage from './pages/PhysicalLoadPage';
 import SetPiecesPage from './pages/SetPiecesPage';
 
 export default function App() {
@@ -56,6 +57,7 @@ export default function App() {
         <Route path="/set-pieces" element={<SetPiecesPage />} />
         <Route path="/trainings" element={<TrainingsPage />} />
         <Route path="/training/:slug" element={<TrainingPage />} />
+        <Route path="/physical-load" element={<PhysicalLoadPage />} />
         <Route path="/players" element={<PlayersPage />} />
         <Route path="/players/:slug" element={<PlayerPage />} />
         <Route path="/table" element={<TablesPage />} />
