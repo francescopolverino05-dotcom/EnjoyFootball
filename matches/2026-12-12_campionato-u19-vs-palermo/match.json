@@ -298,7 +298,7 @@
         },
         {
           "number": 3,
-          "name": "Melnik",
+          "name": "Melnyk",
           "teamId": "u19",
           "role": "RB",
           "bottom": "26%",
@@ -867,7 +867,7 @@
         "onMinute": 0
       },
       {
-        "name": "Melnik",
+        "name": "Melnyk",
         "teamId": "u19",
         "number": 3,
         "starter": true,

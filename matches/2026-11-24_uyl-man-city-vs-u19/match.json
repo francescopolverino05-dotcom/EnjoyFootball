@@ -40,11 +40,680 @@
     "home": 4,
     "away": 1
   },
-  "goals": [],
-  "timeline": [],
-  "formations": [],
+  "goals": [
+    {
+      "minute": 2,
+      "scorer": "Oliver",
+      "assist": "Parker",
+      "teamId": "man-city"
+    },
+    {
+      "minute": 32,
+      "scorer": "Parker",
+      "assist": "Headley",
+      "teamId": "man-city"
+    },
+    {
+      "minute": 38,
+      "scorer": "Parker",
+      "assist": "Midwood",
+      "teamId": "man-city"
+    },
+    {
+      "minute": 57,
+      "scorer": "Riccio",
+      "assist": "Rovetini",
+      "teamId": "u19"
+    },
+    {
+      "minute": 73,
+      "scorer": "Lamb",
+      "assist": null,
+      "teamId": "man-city"
+    }
+  ],
+  "timeline": [
+    {
+      "minute": 1,
+      "label": {
+        "en": "Kick-off",
+        "it": "Inizio partita"
+      },
+      "type": "other",
+      "teamId": "man-city",
+      "positionPercent": 1
+    },
+    {
+      "minute": 2,
+      "label": {
+        "en": "Oliver 1-0",
+        "it": "Oliver 1-0"
+      },
+      "type": "goal",
+      "teamId": "man-city",
+      "positionPercent": 2
+    },
+    {
+      "minute": 5,
+      "label": {
+        "en": "Rovetini 🟨",
+        "it": "Rovetini 🟨"
+      },
+      "type": "other",
+      "teamId": "u19",
+      "positionPercent": 5
+    },
+    {
+      "minute": 30,
+      "label": {
+        "en": "Baridò on (D'Angelo)",
+        "it": "Entra Baridò (D'Angelo)"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 32
+    },
+    {
+      "minute": 32,
+      "label": {
+        "en": "Parker 2-0",
+        "it": "Parker 2-0"
+      },
+      "type": "goal",
+      "teamId": "man-city",
+      "positionPercent": 34
+    },
+    {
+      "minute": 38,
+      "label": {
+        "en": "Parker 3-0",
+        "it": "Parker 3-0"
+      },
+      "type": "goal",
+      "teamId": "man-city",
+      "positionPercent": 41
+    },
+    {
+      "minute": 45,
+      "label": {
+        "en": "Half-time 3-0",
+        "it": "Intervallo 3-0"
+      },
+      "type": "other",
+      "teamId": "man-city",
+      "positionPercent": 48
+    },
+    {
+      "minute": 46,
+      "label": {
+        "en": "Esposito on (Saviano)",
+        "it": "Entra Esposito (Saviano)"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 49
+    },
+    {
+      "minute": 57,
+      "label": {
+        "en": "Riccio 3-1",
+        "it": "Riccio 3-1"
+      },
+      "type": "goal",
+      "teamId": "u19",
+      "positionPercent": 61
+    },
+    {
+      "minute": 70,
+      "label": {
+        "en": "Favicchio on (Rovetini)",
+        "it": "Entra Favicchio (Rovetini)"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 75
+    },
+    {
+      "minute": 72,
+      "label": {
+        "en": "Miles 🟨",
+        "it": "Miles 🟨"
+      },
+      "type": "other",
+      "teamId": "man-city",
+      "positionPercent": 77
+    },
+    {
+      "minute": 73,
+      "label": {
+        "en": "Lamb 4-1",
+        "it": "Lamb 4-1"
+      },
+      "type": "goal",
+      "teamId": "man-city",
+      "positionPercent": 78
+    },
+    {
+      "minute": 75,
+      "label": {
+        "en": "Natale on (Marotta)",
+        "it": "Entra Natale (Marotta)"
+      },
+      "type": "substitution",
+      "teamId": "u19",
+      "positionPercent": 81
+    },
+    {
+      "minute": 76,
+      "label": {
+        "en": "Gorman on (Nfonkeu)",
+        "it": "Entra Gorman (Nfonkeu)"
+      },
+      "type": "substitution",
+      "teamId": "man-city",
+      "positionPercent": 82
+    },
+    {
+      "minute": 76,
+      "label": {
+        "en": "Oliver 🟨",
+        "it": "Oliver 🟨"
+      },
+      "type": "other",
+      "teamId": "man-city",
+      "positionPercent": 82
+    },
+    {
+      "minute": 85,
+      "label": {
+        "en": "Gorman 🟨",
+        "it": "Gorman 🟨"
+      },
+      "type": "other",
+      "teamId": "man-city",
+      "positionPercent": 91
+    },
+    {
+      "minute": 89,
+      "label": {
+        "en": "Whisker on (Midwood)",
+        "it": "Entra Whisker (Midwood)"
+      },
+      "type": "substitution",
+      "teamId": "man-city",
+      "positionPercent": 96
+    },
+    {
+      "minute": 90,
+      "label": {
+        "en": "Full time 4-1",
+        "it": "Fine partita 4-1"
+      },
+      "type": "other",
+      "teamId": "man-city",
+      "positionPercent": 97
+    }
+  ],
+  "formations": [
+    {
+      "teamId": "man-city",
+      "label": {
+        "en": "Manchester City",
+        "it": "Manchester City"
+      },
+      "system": "4-3-3",
+      "players": [
+        {
+          "number": 1,
+          "name": "Chabot",
+          "teamId": "man-city",
+          "role": "GK",
+          "isGk": true,
+          "bottom": "8%",
+          "left": "50%"
+        },
+        {
+          "number": 2,
+          "name": "Nfonkeu",
+          "teamId": "man-city",
+          "role": "RB",
+          "bottom": "22%",
+          "left": "18%"
+        },
+        {
+          "number": 3,
+          "name": "Drake",
+          "teamId": "man-city",
+          "role": "RCB",
+          "bottom": "20%",
+          "left": "38%"
+        },
+        {
+          "number": 4,
+          "name": "Noble",
+          "teamId": "man-city",
+          "role": "LCB",
+          "bottom": "20%",
+          "left": "62%"
+        },
+        {
+          "number": 5,
+          "name": "Braithwaite",
+          "teamId": "man-city",
+          "role": "LB",
+          "bottom": "22%",
+          "left": "82%"
+        },
+        {
+          "number": 8,
+          "name": "Headley",
+          "teamId": "man-city",
+          "role": "RCM",
+          "bottom": "42%",
+          "left": "28%"
+        },
+        {
+          "number": 6,
+          "name": "Miles",
+          "teamId": "man-city",
+          "role": "CM",
+          "bottom": "40%",
+          "left": "50%"
+        },
+        {
+          "number": 10,
+          "name": "Oliver",
+          "teamId": "man-city",
+          "role": "LCM",
+          "bottom": "42%",
+          "left": "72%"
+        },
+        {
+          "number": 7,
+          "name": "Midwood",
+          "teamId": "man-city",
+          "role": "RW",
+          "bottom": "68%",
+          "left": "20%"
+        },
+        {
+          "number": 9,
+          "name": "Lamb",
+          "teamId": "man-city",
+          "role": "ST",
+          "bottom": "78%",
+          "left": "50%"
+        },
+        {
+          "number": 11,
+          "name": "Parker",
+          "teamId": "man-city",
+          "role": "LW",
+          "bottom": "68%",
+          "left": "80%"
+        }
+      ]
+    },
+    {
+      "teamId": "u19",
+      "label": {
+        "en": "Napoli Primavera",
+        "it": "Napoli Primavera"
+      },
+      "system": "4-4-2",
+      "players": [
+        {
+          "number": 1,
+          "name": "Merone",
+          "teamId": "u19",
+          "role": "GK",
+          "isGk": true,
+          "top": "8%",
+          "left": "50%"
+        },
+        {
+          "number": 2,
+          "name": "Liccardo",
+          "teamId": "u19",
+          "role": "RB",
+          "top": "22%",
+          "left": "85%"
+        },
+        {
+          "number": 5,
+          "name": "Zappalà",
+          "teamId": "u19",
+          "role": "RCB",
+          "top": "20%",
+          "left": "62%"
+        },
+        {
+          "number": 6,
+          "name": "Marotta",
+          "teamId": "u19",
+          "role": "LCB",
+          "top": "20%",
+          "left": "38%"
+        },
+        {
+          "number": 3,
+          "name": "Candela",
+          "teamId": "u19",
+          "role": "LB",
+          "top": "22%",
+          "left": "15%"
+        },
+        {
+          "number": 10,
+          "name": "Riccio",
+          "teamId": "u19",
+          "role": "RM",
+          "top": "45%",
+          "left": "88%"
+        },
+        {
+          "number": 4,
+          "name": "De Stefano",
+          "teamId": "u19",
+          "role": "RCM",
+          "top": "42%",
+          "left": "62%"
+        },
+        {
+          "number": 8,
+          "name": "D'Angelo",
+          "teamId": "u19",
+          "role": "LCM",
+          "top": "42%",
+          "left": "38%"
+        },
+        {
+          "number": 7,
+          "name": "Rovetini",
+          "teamId": "u19",
+          "role": "LM",
+          "top": "45%",
+          "left": "12%"
+        },
+        {
+          "number": 11,
+          "name": "Saviano",
+          "teamId": "u19",
+          "role": "ST",
+          "top": "72%",
+          "left": "65%"
+        },
+        {
+          "number": 9,
+          "name": "Pereyra",
+          "teamId": "u19",
+          "role": "ST",
+          "top": "72%",
+          "left": "35%"
+        }
+      ]
+    }
+  ],
   "dynamics": [],
-  "teamStats": [],
+  "teamStats": [
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Goals",
+        "it": "Gol"
+      },
+      "home": "4",
+      "away": "1"
+    },
+    {
+      "category": {
+        "en": "Possession",
+        "it": "Possesso"
+      },
+      "name": {
+        "en": "Possession % (share of passes)",
+        "it": "Possesso Palla % (quota passaggi)"
+      },
+      "home": "63.4%",
+      "away": "36.6%"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes (completed)",
+        "it": "Passaggi (riusciti)"
+      },
+      "home": "623 (545)",
+      "away": "363 (267)"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Pass accuracy",
+        "it": "Precisione passaggi"
+      },
+      "home": "87.5%",
+      "away": "73.6%"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shots",
+        "it": "Tiri"
+      },
+      "home": "21",
+      "away": "8"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "On target",
+        "it": "In porta"
+      },
+      "home": "10",
+      "away": "2"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Blocked",
+        "it": "Bloccati"
+      },
+      "home": "2",
+      "away": "3"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Off target",
+        "it": "Fuori"
+      },
+      "home": "9",
+      "away": "6"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Estimated xG",
+        "it": "xG stimato"
+      },
+      "home": "3.69",
+      "away": "0.70"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d'angolo"
+      },
+      "home": "9",
+      "away": "4"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Fouls",
+        "it": "Falli"
+      },
+      "home": "11",
+      "away": "14"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "3",
+      "away": "1"
+    },
+    {
+      "category": {
+        "en": "Goalkeeping",
+        "it": "Portieri"
+      },
+      "name": {
+        "en": "Keeper saves",
+        "it": "Parate portiere"
+      },
+      "home": "Chabot 1",
+      "away": "Merone 6"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Interceptions",
+        "it": "Intercetti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Recoveries",
+        "it": "Recuperi"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Duels won",
+        "it": "Duelli vinti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Aerials won",
+        "it": "Duelli aerei vinti"
+      },
+      "home": "9",
+      "away": "5"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA (lower = more pressing)",
+        "it": "PPDA (più basso = più pressing)"
+      },
+      "home": "6.00",
+      "away": "8.89"
+    }
+  ],
+  "mainStats": {
+    "panel": "Main Stats",
+    "matchday": 5,
+    "exportedAt": "2026-12-29",
+    "home": {
+      "xP": 2.75,
+      "xG": 3.69,
+      "xGoT": 4.04,
+      "shots": 21,
+      "possessionPct": 63,
+      "fieldTiltPct": 80,
+      "touchesInOppBox": 44,
+      "passAccuracyPct": 87,
+      "ppda": 6,
+      "medianTimeToReleaseSec": 1.49
+    },
+    "away": {
+      "xP": 0.18,
+      "xG": 0.7,
+      "xGoT": 0.22,
+      "shots": 8,
+      "possessionPct": 37,
+      "fieldTiltPct": 20,
+      "touchesInOppBox": 17,
+      "passAccuracyPct": 74,
+      "ppda": 8.89,
+      "medianTimeToReleaseSec": 1.17
+    }
+  },
   "goalkeepers": [],
   "clips": [
     {
@@ -984,7 +1653,320 @@
   },
   "gpsStats": [],
   "appearances": {
-    "home": [],
-    "away": []
+    "home": [
+      {
+        "name": "Chabot",
+        "teamId": "man-city",
+        "number": 1,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Nfonkeu",
+        "teamId": "man-city",
+        "number": 2,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 76
+      },
+      {
+        "name": "Drake",
+        "teamId": "man-city",
+        "number": 3,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Noble",
+        "teamId": "man-city",
+        "number": 4,
+        "starter": true,
+        "onMinute": 0,
+        "notes": {
+          "en": "Captain",
+          "it": "Capitano"
+        }
+      },
+      {
+        "name": "Braithwaite",
+        "teamId": "man-city",
+        "number": 5,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Miles",
+        "teamId": "man-city",
+        "number": 6,
+        "starter": true,
+        "onMinute": 0,
+        "yellowCards": [
+          72
+        ]
+      },
+      {
+        "name": "Midwood",
+        "teamId": "man-city",
+        "number": 7,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 89,
+        "assists": [
+          38
+        ]
+      },
+      {
+        "name": "Headley",
+        "teamId": "man-city",
+        "number": 8,
+        "starter": true,
+        "onMinute": 0,
+        "assists": [
+          32
+        ]
+      },
+      {
+        "name": "Lamb",
+        "teamId": "man-city",
+        "number": 9,
+        "starter": true,
+        "onMinute": 0,
+        "goals": [
+          73
+        ]
+      },
+      {
+        "name": "Oliver",
+        "teamId": "man-city",
+        "number": 10,
+        "starter": true,
+        "onMinute": 0,
+        "goals": [
+          2
+        ],
+        "yellowCards": [
+          76
+        ]
+      },
+      {
+        "name": "Parker",
+        "teamId": "man-city",
+        "number": 11,
+        "starter": true,
+        "onMinute": 0,
+        "goals": [
+          32,
+          38
+        ],
+        "assists": [
+          2
+        ]
+      },
+      {
+        "name": "Lawrie",
+        "teamId": "man-city",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Vickery",
+        "teamId": "man-city",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Barrett",
+        "teamId": "man-city",
+        "number": 14,
+        "starter": false
+      },
+      {
+        "name": "Thornton",
+        "teamId": "man-city",
+        "number": 15,
+        "starter": false
+      },
+      {
+        "name": "Gorman",
+        "teamId": "man-city",
+        "number": 16,
+        "starter": false,
+        "onMinute": 76,
+        "yellowCards": [
+          85
+        ]
+      },
+      {
+        "name": "Whisker",
+        "teamId": "man-city",
+        "number": 17,
+        "starter": false,
+        "onMinute": 89
+      },
+      {
+        "name": "Cadamarteri",
+        "teamId": "man-city",
+        "number": 18,
+        "starter": false
+      }
+    ],
+    "away": [
+      {
+        "name": "Merone",
+        "teamId": "u19",
+        "number": 1,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Liccardo",
+        "teamId": "u19",
+        "number": 2,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Candela",
+        "teamId": "u19",
+        "number": 3,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "De Stefano",
+        "teamId": "u19",
+        "number": 4,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Zappalà",
+        "teamId": "u19",
+        "number": 5,
+        "starter": true,
+        "onMinute": 0
+      },
+      {
+        "name": "Marotta",
+        "teamId": "u19",
+        "number": 6,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 75
+      },
+      {
+        "name": "Rovetini",
+        "teamId": "u19",
+        "number": 7,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 70,
+        "assists": [
+          57
+        ],
+        "yellowCards": [
+          5
+        ]
+      },
+      {
+        "name": "D'Angelo",
+        "teamId": "u19",
+        "number": 8,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 30
+      },
+      {
+        "name": "Pereyra",
+        "teamId": "u19",
+        "number": 9,
+        "starter": true,
+        "onMinute": 0,
+        "notes": {
+          "en": "Captain",
+          "it": "Capitano"
+        }
+      },
+      {
+        "name": "Riccio",
+        "teamId": "u19",
+        "number": 10,
+        "starter": true,
+        "onMinute": 0,
+        "goals": [
+          57
+        ]
+      },
+      {
+        "name": "Saviano",
+        "teamId": "u19",
+        "number": 11,
+        "starter": true,
+        "onMinute": 0,
+        "offMinute": 46
+      },
+      {
+        "name": "Amendola",
+        "teamId": "u19",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Napoletano",
+        "teamId": "u19",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Natale",
+        "teamId": "u19",
+        "number": 14,
+        "starter": false,
+        "onMinute": 75
+      },
+      {
+        "name": "Santella",
+        "teamId": "u19",
+        "number": 15,
+        "starter": false
+      },
+      {
+        "name": "Esposito",
+        "teamId": "u19",
+        "number": 16,
+        "starter": false,
+        "onMinute": 46
+      },
+      {
+        "name": "Russo",
+        "teamId": "u19",
+        "number": 17,
+        "starter": false
+      },
+      {
+        "name": "Baridò",
+        "teamId": "u19",
+        "number": 18,
+        "starter": false,
+        "onMinute": 30
+      },
+      {
+        "name": "Mané",
+        "teamId": "u19",
+        "number": 19,
+        "starter": false
+      },
+      {
+        "name": "Favicchio",
+        "teamId": "u19",
+        "number": 20,
+        "starter": false,
+        "onMinute": 70
+      }
+    ]
+  },
+  "statsSource": {
+    "en": "Goals, assists, line-ups, benches, subs and cards from UEFA match data. Starting shapes, positions, Main Stats and advanced team stats from the advanced data provider. Shots on target, off-target shots, corners, fouls, offsides, yellow cards and saves from UEFA. Rows marked — have no published value yet.",
+    "it": "Gol, assist, formazioni, panchine, cambi e cartellini dai dati gara UEFA. Moduli iniziali, posizioni, Statistiche principali e statistiche avanzate dal fornitore di dati avanzati. Tiri in porta, tiri fuori, angoli, falli, fuorigioco, ammonizioni e parate da UEFA. Le righe con — non hanno ancora un valore pubblicato."
   }
 }

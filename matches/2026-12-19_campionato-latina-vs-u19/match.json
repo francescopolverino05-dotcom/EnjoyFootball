@@ -469,11 +469,251 @@
         "it": "Generale"
       },
       "name": {
+        "en": "Penalties",
+        "it": "Rigori"
+      },
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shots / on target",
+        "it": "Tiri / in porta"
+      },
+      "home": "13 / 4",
+      "away": "13 / 5"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shot accuracy",
+        "it": "Precisione tiri"
+      },
+      "home": "30.8%",
+      "away": "38.5%"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shots inside / outside box",
+        "it": "Tiri in / fuori area"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Expected Goals (xG)",
+        "it": "Expected Goals (xG)"
+      },
+      "home": "1.380",
+      "away": "2.820"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "xG per shot",
+        "it": "xG per tiro"
+      },
+      "home": "0.106",
+      "away": "0.217"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Big chances (xG ≥ 0.25)",
+        "it": "Grand occasioni (xG ≥ 0.25)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Possession",
+        "it": "Possesso"
+      },
+      "name": {
+        "en": "Possession %",
+        "it": "Possesso %"
+      },
+      "home": "40.8%",
+      "away": "59.2%"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes (completed)",
+        "it": "Passaggi (completati)"
+      },
+      "home": "358 (275), 76.8%",
+      "away": "510 (438), 85.9%"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Progressive passes (attempted / completed / %)",
+        "it": "Passaggi progressivi (tentati / completati / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA (full match)",
+        "it": "PPDA (gara)"
+      },
+      "home": "10.50",
+      "away": "6.94"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA (opponent passes / defensive actions)",
+        "it": "PPDA (passaggi avversari / azioni difensive)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Interceptions",
+        "it": "Intercetti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Clearances",
+        "it": "Spazzate"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Recoveries",
+        "it": "Recuperi"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Ground duels won",
+        "it": "Duelli a terra vinti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Aerial duels won",
+        "it": "Duelli aerei vinti"
+      },
+      "home": "9 / 14 (64.3%)",
+      "away": "5 / 14 (35.7%)"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
         "en": "Corners",
-        "it": "Calci d'angolo"
+        "it": "Calci d’angolo"
       },
       "home": "5",
       "away": "3"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Free kicks",
+        "it": "Punizioni"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Throw-ins",
+        "it": "Rimesse laterali"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Fouls",
+        "it": "Falli"
+      },
+      "home": "—",
+      "away": "—"
     },
     {
       "category": {
@@ -498,8 +738,133 @@
       },
       "home": "2",
       "away": "0"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Goalkeeping",
+        "it": "Portieri"
+      },
+      "name": {
+        "en": "Saves",
+        "it": "Parate"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d’angolo"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d’angolo"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "—",
+      "away": "—"
     }
   ],
+  "mainStats": {
+    "panel": "Main Stats",
+    "matchday": 13,
+    "exportedAt": "2026-12-29",
+    "home": {
+      "xP": 0.66,
+      "xG": 1.38,
+      "xGoT": 1.44,
+      "shots": 13,
+      "possessionPct": 41,
+      "fieldTiltPct": 54,
+      "touchesInOppBox": 16,
+      "passAccuracyPct": 77,
+      "ppda": 10.5,
+      "medianTimeToReleaseSec": 3.59
+    },
+    "away": {
+      "xP": 2.18,
+      "xG": 2.82,
+      "xGoT": 2.46,
+      "shots": 13,
+      "possessionPct": 59,
+      "fieldTiltPct": 46,
+      "touchesInOppBox": 21,
+      "passAccuracyPct": 86,
+      "ppda": 6.94,
+      "medianTimeToReleaseSec": 3.67
+    }
+  },
   "goalkeepers": [],
   "clips": [
     {
@@ -1779,7 +2144,7 @@
   },
   "durationMinutes": 97,
   "statsSource": {
-    "en": "Line-ups, goals, cards, subs and corners from the official match sheet. Referee: Ferdinando Carluccio (sez. AQU); assistants Andrea Mantuano (sez. LAT), J. Latte Do Rosario (sez. APR). Coaches: A. Esposito (Latina, booked), A. Nocerino (Napoli). Stoppage time: 2' + 5'.",
-    "it": "Formazioni, gol, cartellini, cambi e angoli dalla distinta ufficiale. Arbitro: Ferdinando Carluccio (sez. AQU); assistenti Andrea Mantuano (sez. LAT), J. Latte Do Rosario (sez. APR). Allenatori: A. Esposito (Latina, ammonito), A. Nocerino (Napoli). Recupero: 2' + 5'."
+    "en": "Line-ups, goals, cards, subs and corners from the official match sheet. Referee: Ferdinando Carluccio (sez. AQU); assistants Andrea Mantuano (sez. LAT), J. Latte Do Rosario (sez. APR). Coaches: A. Esposito (Latina, booked), A. Nocerino (Napoli). Stoppage time: 2' + 5'. Additional team stats and Main Stats from the advanced data provider; corners from the official match sheet retained.",
+    "it": "Formazioni, gol, cartellini, cambi e angoli dalla distinta ufficiale. Arbitro: Ferdinando Carluccio (sez. AQU); assistenti Andrea Mantuano (sez. LAT), J. Latte Do Rosario (sez. APR). Allenatori: A. Esposito (Latina, ammonito), A. Nocerino (Napoli). Recupero: 2' + 5'. Statistiche aggiuntive e Statistiche principali dal fornitore di dati avanzati; mantenuti i calci d'angolo della distinta ufficiale."
   }
 }

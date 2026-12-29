@@ -206,9 +206,593 @@
       "positionPercent": 98
     }
   ],
-  "formations": [],
+  "formations": [
+    {
+      "teamId": "bari",
+      "label": {
+        "en": "Bari",
+        "it": "Bari"
+      },
+      "system": "4-4-1-1",
+      "players": [
+        {
+          "number": 1,
+          "name": "Mezzapesa",
+          "teamId": "bari",
+          "role": "GK",
+          "isGk": true,
+          "bottom": "10%",
+          "left": "50%"
+        },
+        {
+          "number": 2,
+          "name": "Emiliano",
+          "teamId": "bari",
+          "role": "RB",
+          "bottom": "26%",
+          "left": "15%"
+        },
+        {
+          "number": 5,
+          "name": "Dimonte",
+          "teamId": "bari",
+          "role": "CB",
+          "bottom": "22%",
+          "left": "38%"
+        },
+        {
+          "number": 6,
+          "name": "De Lucia",
+          "teamId": "bari",
+          "role": "CB",
+          "bottom": "22%",
+          "left": "62%"
+        },
+        {
+          "number": 3,
+          "name": "Legrottaglie",
+          "teamId": "bari",
+          "role": "LB",
+          "bottom": "26%",
+          "left": "85%"
+        },
+        {
+          "number": 11,
+          "name": "Keita",
+          "teamId": "bari",
+          "role": "RW",
+          "bottom": "48%",
+          "left": "15%"
+        },
+        {
+          "number": 4,
+          "name": "Mundo",
+          "teamId": "bari",
+          "role": "CM",
+          "bottom": "46%",
+          "left": "38%"
+        },
+        {
+          "number": 8,
+          "name": "Grimaldi",
+          "teamId": "bari",
+          "role": "DM",
+          "bottom": "36%",
+          "left": "62%"
+        },
+        {
+          "number": 10,
+          "name": "Campagna",
+          "teamId": "bari",
+          "role": "LW",
+          "bottom": "48%",
+          "left": "85%"
+        },
+        {
+          "number": 7,
+          "name": "Vitale",
+          "teamId": "bari",
+          "role": "AM",
+          "bottom": "62%",
+          "left": "50%"
+        },
+        {
+          "number": 9,
+          "name": "Scifoni",
+          "teamId": "bari",
+          "role": "ST",
+          "bottom": "78%",
+          "left": "50%"
+        }
+      ]
+    },
+    {
+      "teamId": "u19",
+      "label": {
+        "en": "Napoli Primavera",
+        "it": "Napoli Primavera"
+      },
+      "system": "4-5-1",
+      "players": [
+        {
+          "number": 1,
+          "name": "Spinelli",
+          "teamId": "u19",
+          "role": "GK",
+          "isGk": true,
+          "top": "8%",
+          "left": "50%"
+        },
+        {
+          "number": 5,
+          "name": "Branchizio",
+          "teamId": "u19",
+          "role": "LB",
+          "top": "22%",
+          "left": "15%"
+        },
+        {
+          "number": 6,
+          "name": "Marotta",
+          "teamId": "u19",
+          "role": "CB",
+          "top": "20%",
+          "left": "38%"
+        },
+        {
+          "number": 7,
+          "name": "Liccardo",
+          "teamId": "u19",
+          "role": "CB",
+          "top": "20%",
+          "left": "62%"
+        },
+        {
+          "number": 2,
+          "name": "Zappalà",
+          "teamId": "u19",
+          "role": "RB",
+          "top": "22%",
+          "left": "85%"
+        },
+        {
+          "number": 11,
+          "name": "Mané",
+          "teamId": "u19",
+          "role": "LW",
+          "top": "45%",
+          "left": "12%"
+        },
+        {
+          "number": 10,
+          "name": "Riccio",
+          "teamId": "u19",
+          "role": "CM",
+          "top": "42%",
+          "left": "32%"
+        },
+        {
+          "number": 4,
+          "name": "De Stefano",
+          "teamId": "u19",
+          "role": "CM",
+          "top": "40%",
+          "left": "50%"
+        },
+        {
+          "number": 8,
+          "name": "Chiummariello",
+          "teamId": "u19",
+          "role": "CM",
+          "top": "42%",
+          "left": "68%"
+        },
+        {
+          "number": 3,
+          "name": "Melnyk",
+          "teamId": "u19",
+          "role": "RM",
+          "top": "45%",
+          "left": "88%"
+        },
+        {
+          "number": 9,
+          "name": "Pereyra",
+          "teamId": "u19",
+          "role": "ST",
+          "top": "76%",
+          "left": "50%"
+        }
+      ]
+    }
+  ],
   "dynamics": [],
-  "teamStats": [],
+  "teamStats": [
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Goals",
+        "it": "Gol"
+      },
+      "home": "1",
+      "away": "1"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Penalties",
+        "it": "Rigori"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shots / on target",
+        "it": "Tiri / in porta"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shot accuracy",
+        "it": "Precisione tiri"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Shots inside / outside box",
+        "it": "Tiri in / fuori area"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Expected Goals (xG)",
+        "it": "Expected Goals (xG)"
+      },
+      "home": "0.68",
+      "away": "1.05"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "xG per shot",
+        "it": "xG per tiro"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Big chances (xG ≥ 0.25)",
+        "it": "Grand occasioni (xG ≥ 0.25)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Possession",
+        "it": "Possesso"
+      },
+      "name": {
+        "en": "Possession %",
+        "it": "Possesso %"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes (completed)",
+        "it": "Passaggi (completati)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Progressive passes (attempted / completed / %)",
+        "it": "Passaggi progressivi (tentati / completati / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA (full match)",
+        "it": "PPDA (gara)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA (opponent passes / defensive actions)",
+        "it": "PPDA (passaggi avversari / azioni difensive)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Interceptions",
+        "it": "Intercetti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Clearances",
+        "it": "Spazzate"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Recoveries",
+        "it": "Recuperi"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Ground duels won",
+        "it": "Duelli a terra vinti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Aerial duels won",
+        "it": "Duelli aerei vinti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d’angolo"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Free kicks",
+        "it": "Punizioni"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Throw-ins",
+        "it": "Rimesse laterali"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Fouls",
+        "it": "Falli"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "1",
+      "away": "2"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Red cards",
+        "it": "Cartellini rossi"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Goalkeeping",
+        "it": "Portieri"
+      },
+      "name": {
+        "en": "Saves",
+        "it": "Parate"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d’angolo"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "1st Half",
+        "it": "1° Tempo"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "0",
+      "away": "1"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Corners",
+        "it": "Calci d’angolo"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Offsides",
+        "it": "Fuorigioco"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "2nd Half",
+        "it": "2° Tempo"
+      },
+      "name": {
+        "en": "Yellow cards",
+        "it": "Cartellini gialli"
+      },
+      "home": "1",
+      "away": "1"
+    }
+  ],
   "mainStats": {
     "panel": "Main Stats",
     "matchday": 5,
@@ -217,11 +801,11 @@
       "xP": 1.03,
       "xG": 0.68,
       "xGoT": 1.58,
-      "shots": 6.0,
-      "possessionPct": 43.0,
-      "fieldTiltPct": 34.0,
-      "touchesInOppBox": 10.0,
-      "passAccuracyPct": 74.0,
+      "shots": 6,
+      "possessionPct": 43,
+      "fieldTiltPct": 34,
+      "touchesInOppBox": 10,
+      "passAccuracyPct": 74,
       "ppda": 6.73,
       "medianTimeToReleaseSec": 3.45
     },
@@ -229,13 +813,13 @@
       "xP": 1.65,
       "xG": 1.05,
       "xGoT": 0.92,
-      "shots": 15.0,
-      "possessionPct": 57.0,
-      "fieldTiltPct": 66.0,
-      "touchesInOppBox": 16.0,
-      "passAccuracyPct": 83.0,
+      "shots": 15,
+      "possessionPct": 57,
+      "fieldTiltPct": 66,
+      "touchesInOppBox": 16,
+      "passAccuracyPct": 83,
       "ppda": 4.52,
-      "medianTimeToReleaseSec": 3.40
+      "medianTimeToReleaseSec": 3.4
     }
   },
   "goalkeepers": [],
@@ -358,6 +942,54 @@
         "number": 19,
         "starter": false,
         "onMinute": 61
+      },
+      {
+        "name": "Falbo",
+        "teamId": "bari",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Vilums",
+        "teamId": "bari",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Pizzo",
+        "teamId": "bari",
+        "number": 15,
+        "starter": false
+      },
+      {
+        "name": "Napoleone",
+        "teamId": "bari",
+        "number": 17,
+        "starter": false
+      },
+      {
+        "name": "Italia",
+        "teamId": "bari",
+        "number": 20,
+        "starter": false
+      },
+      {
+        "name": "De Ruvo",
+        "teamId": "bari",
+        "number": 21,
+        "starter": false
+      },
+      {
+        "name": "Felice",
+        "teamId": "bari",
+        "number": 22,
+        "starter": false
+      },
+      {
+        "name": "Pietraniello",
+        "teamId": "bari",
+        "number": 23,
+        "starter": false
       }
     ],
     "away": [
@@ -500,6 +1132,24 @@
         "starter": false,
         "onMinute": 71,
         "offMinute": null
+      },
+      {
+        "name": "Merone",
+        "teamId": "u19",
+        "number": 12,
+        "starter": false
+      },
+      {
+        "name": "Lieto",
+        "teamId": "u19",
+        "number": 13,
+        "starter": false
+      },
+      {
+        "name": "Anic",
+        "teamId": "u19",
+        "number": 15,
+        "starter": false
       }
     ]
   },
@@ -661,5 +1311,9 @@
       ]
     }
   ],
-  "durationMinutes": 94
+  "durationMinutes": 94,
+  "statsSource": {
+    "en": "Shapes and positions from the Transfermarkt line-up (Bari 4-4-1-1, Napoli 4-5-1); benches from the official match sheet. Main Stats from the advanced data provider. Team-stat rows marked — have no source value yet.",
+    "it": "Moduli e posizioni dalla formazione Transfermarkt (Bari 4-4-1-1, Napoli 4-5-1); panchine dalla distinta ufficiale. Statistiche principali dal fornitore di dati avanzati. Le righe con — non hanno ancora un valore."
+  }
 }
