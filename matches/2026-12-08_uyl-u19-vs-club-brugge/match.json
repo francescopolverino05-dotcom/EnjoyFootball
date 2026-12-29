@@ -504,44 +504,32 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Goals",
-        "it": "Gol"
+        "en": "Formation",
+        "it": "Modulo"
+      },
+      "home": "4-3-3",
+      "away": "4-3-3"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Goals / xG",
+        "it": "Gol / xG"
       },
       "home": "0",
       "away": "2"
     },
     {
       "category": {
-        "en": "Possession",
-        "it": "Possesso"
+        "en": "General",
+        "it": "Generale"
       },
       "name": {
-        "en": "Possession % (share of passes)",
-        "it": "Possesso Palla % (quota passaggi)"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Passes",
-        "it": "Passaggi"
-      },
-      "name": {
-        "en": "Passes (completed)",
-        "it": "Passaggi (riusciti)"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Passes",
-        "it": "Passaggi"
-      },
-      "name": {
-        "en": "Pass accuracy",
-        "it": "Precisione passaggi"
+        "en": "Possession %",
+        "it": "Possesso %"
       },
       "home": "—",
       "away": "—"
@@ -552,11 +540,11 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Shots",
-        "it": "Tiri"
+        "en": "Shots (On Target / Accuracy %)",
+        "it": "Tiri (In Porta / Precisione %)"
       },
-      "home": "8",
-      "away": "18"
+      "home": "8 (1 / 12.50%)",
+      "away": "18 (7 / 38.89%)"
     },
     {
       "category": {
@@ -564,32 +552,8 @@
         "it": "Generale"
       },
       "name": {
-        "en": "On target",
-        "it": "In porta"
-      },
-      "home": "1",
-      "away": "7"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Blocked",
-        "it": "Bloccati"
-      },
-      "home": "5",
-      "away": "4"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Off target",
-        "it": "Fuori"
+        "en": "Attempts off Target",
+        "it": "Tiri fuori"
       },
       "home": "2",
       "away": {
@@ -603,11 +567,11 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Estimated xG",
-        "it": "xG stimato"
+        "en": "Blocked Attempts",
+        "it": "Tiri bloccati"
       },
-      "home": "—",
-      "away": "—"
+      "home": "5",
+      "away": "4"
     },
     {
       "category": {
@@ -615,8 +579,8 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Corners",
-        "it": "Calci d'angolo"
+        "en": "Corners (With Shot / %)",
+        "it": "Calci d'angolo (Con Tiro / %)"
       },
       "home": "5",
       "away": "3"
@@ -627,11 +591,11 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Fouls",
-        "it": "Falli"
+        "en": "Fouls / Yellow Cards / Red Cards",
+        "it": "Falli / Cartellini Gialli / Rossi"
       },
-      "home": "15",
-      "away": "13"
+      "home": "15 / 5 / 0",
+      "away": "13 / 3 / 0"
     },
     {
       "category": {
@@ -639,11 +603,11 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Offsides",
-        "it": "Fuorigioco"
+        "en": "Game Pace",
+        "it": "Ritmo di gioco"
       },
-      "home": "5",
-      "away": "1"
+      "home": "—",
+      "away": "—"
     },
     {
       "category": {
@@ -651,32 +615,8 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Yellow cards",
-        "it": "Cartellini gialli"
-      },
-      "home": "5",
-      "away": "3"
-    },
-    {
-      "category": {
-        "en": "Goalkeeping",
-        "it": "Portieri"
-      },
-      "name": {
-        "en": "Keeper saves",
-        "it": "Parate portiere"
-      },
-      "home": "Capasso 5",
-      "away": "Ostoici 1"
-    },
-    {
-      "category": {
-        "en": "Defence",
-        "it": "Difesa"
-      },
-      "name": {
-        "en": "Interceptions",
-        "it": "Intercetti"
+        "en": "PPDA",
+        "it": "PPDA"
       },
       "home": "—",
       "away": "—"
@@ -687,8 +627,20 @@
         "it": "Difesa"
       },
       "name": {
-        "en": "Recoveries",
-        "it": "Recuperi"
+        "en": "Interceptions / Clearances",
+        "it": "Intercetti / Spazzate"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Sliding Tackles (Successful / %)",
+        "it": "Tackle scivolati (Riusciti / %)"
       },
       "home": "—",
       "away": "—"
@@ -699,8 +651,8 @@
         "it": "Duelli"
       },
       "name": {
-        "en": "Duels won",
-        "it": "Duelli vinti"
+        "en": "Duels Total (Won / Win %)",
+        "it": "Duelli Totali (Vinti / %)"
       },
       "home": "—",
       "away": "—"
@@ -711,20 +663,260 @@
         "it": "Duelli"
       },
       "name": {
-        "en": "Aerials won",
-        "it": "Duelli aerei vinti"
+        "en": "Defensive Duels (Won / Win %)",
+        "it": "Duelli Difensivi (Vinti / %)"
       },
       "home": "—",
       "away": "—"
     },
     {
       "category": {
-        "en": "Defence",
-        "it": "Difesa"
+        "en": "Duels",
+        "it": "Duelli"
       },
       "name": {
-        "en": "PPDA (lower = more pressing)",
-        "it": "PPDA (più basso = più pressing)"
+        "en": "Offensive Duels (Won / Win %)",
+        "it": "Duelli Offensivi (Vinti / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Duels",
+        "it": "Duelli"
+      },
+      "name": {
+        "en": "Aerial Duels (Won / Win %)",
+        "it": "Duelli Aerei (Vinti / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Transitions",
+        "it": "Transizioni"
+      },
+      "name": {
+        "en": "Ball Recoveries (Low/Med/High)",
+        "it": "Recuperi (Basso/Medio/Alto)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Transitions",
+        "it": "Transizioni"
+      },
+      "name": {
+        "en": "Ball Losses (Low/Med/High)",
+        "it": "Perdite (Basso/Medio/Alto)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Positional Attacks (Shots / %)",
+        "it": "Attacchi di posizione (Tiri / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Counterattacks (Shots / %)",
+        "it": "Contropiedi (Tiri / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Avg Shot Distance (m)",
+        "it": "Distanza media di tiro (m)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes (Accurate / Accuracy %)",
+        "it": "Passaggi (Precisi / Precisione %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Progressive Passes (Accurate / %)",
+        "it": "Passaggi Progressivi (Precisi / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes into Final 3rd (Accurate / %)",
+        "it": "Passaggi Ultimo Terzo (Precisi / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Crosses (Accurate / %)",
+        "it": "Cross (Precisi / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Forward Passes (Accurate / %)",
+        "it": "Passaggi in avanti (Precisi / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Back Passes (Accurate / %)",
+        "it": "Retropassaggi (Precisi / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Lateral Passes (Accurate / %)",
+        "it": "Passaggi laterali (Precisi / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Long Passes (Accurate / %)",
+        "it": "Lanci lunghi (Precisi / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Through Passes (Accurate / %)",
+        "it": "Passaggi smarcanti (Precisi / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Throw-ins (Accurate / %)",
+        "it": "Rimesse laterali (Precise / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Goal Kicks",
+        "it": "Calci di rinvio"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes per Possession",
+        "it": "Media passaggi per possesso"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Long Pass %",
+        "it": "Lanci lunghi %"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Avg Pass Length (m)",
+        "it": "Lunghezza media passaggi (m)"
       },
       "home": "—",
       "away": "—"

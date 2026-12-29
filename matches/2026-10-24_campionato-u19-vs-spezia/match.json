@@ -967,83 +967,11 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Expected Goals (xG) (shots with a value)",
-        "it": "Expected Goals (xG) (tiri con valore)"
+        "en": "Possession %",
+        "it": "Possesso palla %"
       },
-      "home": "1.97 (15/19)",
-      "away": "0.63 (9/12)"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shots",
-        "it": "Tiri"
-      },
-      "home": "19",
-      "away": "12"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shots on Target (goals + saved)",
-        "it": "Tiri in Porta (gol + parati)"
-      },
-      "home": "8",
-      "away": "5"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shots off Target (missed + blocked)",
-        "it": "Tiri non in Porta (fuori + respinti)"
-      },
-      "home": "11 (7 missed, 4 blocked)",
-      "away": "7 (3 missed, 4 blocked)"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shot accuracy %",
-        "it": "Precisione Tiri %"
-      },
-      "home": "42.1",
-      "away": "41.7"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shots inside box",
-        "it": "Tiri da Dentro l'Area"
-      },
-      "home": "12",
-      "away": "5"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shots outside box",
-        "it": "Tiri da Fuori Area"
-      },
-      "home": "7",
-      "away": "7"
+      "home": "57.2",
+      "away": "42.8"
     },
     {
       "category": {
@@ -1052,7 +980,7 @@
       },
       "name": {
         "en": "Corners",
-        "it": "Calci d'Angolo"
+        "it": "Calci d'angolo"
       },
       "home": "2",
       "away": "5"
@@ -1063,8 +991,8 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Free kicks within ~30 m",
-        "it": "Calci di Punizione entro ~30 m"
+        "en": "Free kicks",
+        "it": "Punizioni"
       },
       "home": "3",
       "away": "6"
@@ -1075,8 +1003,32 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Fouls committed (tagged only)",
-        "it": "Falli Commessi (solo taggati)"
+        "en": "Goal kicks",
+        "it": "Rinvii dal fondo"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Throw-ins",
+        "it": "Rimesse laterali"
+      },
+      "home": "4",
+      "away": "3"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
+        "en": "Fouls committed",
+        "it": "Falli commessi"
       },
       "home": "5",
       "away": "9"
@@ -1088,7 +1040,7 @@
       },
       "name": {
         "en": "Yellow cards",
-        "it": "Cartellini Gialli"
+        "it": "Cartellini gialli"
       },
       "home": "1",
       "away": "3"
@@ -1100,7 +1052,7 @@
       },
       "name": {
         "en": "Red cards",
-        "it": "Cartellini Rossi"
+        "it": "Cartellini rossi"
       },
       "home": "0",
       "away": "0"
@@ -1111,35 +1063,83 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Free Kicks (all)",
-        "it": "Calci di Punizione (totali)"
+        "en": "Offsides",
+        "it": "Fuorigioco"
       },
-      "home": "3",
-      "away": "6"
+      "home": "—",
+      "away": "—"
     },
     {
       "category": {
-        "en": "General",
-        "it": "Generale"
+        "en": "Attack",
+        "it": "Attacco"
       },
       "name": {
-        "en": "Throw-ins",
-        "it": "Rimesse Laterali"
+        "en": "Shots / on target",
+        "it": "Tiri / in porta"
       },
-      "home": "4",
-      "away": "3"
+      "home": "19 / 8",
+      "away": "12 / 5"
     },
     {
       "category": {
-        "en": "Possession",
-        "it": "Possesso"
+        "en": "Attack",
+        "it": "Attacco"
       },
       "name": {
-        "en": "Possession % (share of passes attempted)",
-        "it": "Possesso Palla % (quota passaggi tentati)"
+        "en": "Shot accuracy",
+        "it": "Precisione tiri"
       },
-      "home": "57.2",
-      "away": "42.8"
+      "home": "42.1",
+      "away": "41.7"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Shots inside / outside box",
+        "it": "Tiri in / fuori area"
+      },
+      "home": "12 / 7",
+      "away": "5 / 7"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Expected Goals (xG)",
+        "it": "Expected Goals (xG)"
+      },
+      "home": "1.97 (15/19)",
+      "away": "0.63 (9/12)"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "xG per shot",
+        "it": "xG per tiro"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Big chances (xG ≥ 0.25)",
+        "it": "Grandi occasioni (xG ≥ 0.25)"
+      },
+      "home": "—",
+      "away": "—"
     },
     {
       "category": {
@@ -1147,11 +1147,11 @@
         "it": "Passaggi"
       },
       "name": {
-        "en": "Passes",
-        "it": "Passaggi Totali"
+        "en": "Passes (completed)",
+        "it": "Passaggi (completati)"
       },
-      "home": "1131",
-      "away": "846"
+      "home": "1131 (946)",
+      "away": "846 (676)"
     },
     {
       "category": {
@@ -1159,20 +1159,8 @@
         "it": "Passaggi"
       },
       "name": {
-        "en": "Passes completed",
-        "it": "Passaggi Riusciti"
-      },
-      "home": "946",
-      "away": "676"
-    },
-    {
-      "category": {
-        "en": "Passes",
-        "it": "Passaggi"
-      },
-      "name": {
-        "en": "Pass accuracy %",
-        "it": "Precisione Passaggi %"
+        "en": "Pass accuracy",
+        "it": "Precisione passaggi"
       },
       "home": "83.6",
       "away": "79.9"
@@ -1183,35 +1171,23 @@
         "it": "Passaggi"
       },
       "name": {
-        "en": "Progressive passes (attempted / completed / %)",
-        "it": "Passaggi Progressivi (tentati / riusciti / %)"
+        "en": "Progressive Passes (attempted / completed / %)",
+        "it": "Passaggi progressivi (tentati / completati / %)"
       },
       "home": "242 / 100 / 41.3%",
       "away": "201 / 74 / 36.8%"
     },
     {
       "category": {
-        "en": "Passes",
-        "it": "Passaggi"
+        "en": "Defence",
+        "it": "Difesa"
       },
       "name": {
-        "en": "Key passes (incl. assists)",
-        "it": "Passaggi Chiave (incl. assist)"
+        "en": "PPDA",
+        "it": "PPDA"
       },
-      "home": "9",
-      "away": "2"
-    },
-    {
-      "category": {
-        "en": "Passes",
-        "it": "Passaggi"
-      },
-      "name": {
-        "en": "Crosses (completed / attempted)",
-        "it": "Cross (riusciti / tentati)"
-      },
-      "home": "4 / 29",
-      "away": "2 / 35"
+      "home": "7.7",
+      "away": "12.5"
     },
     {
       "category": {
@@ -1219,11 +1195,11 @@
         "it": "Difesa"
       },
       "name": {
-        "en": "Tackles (won / logged)",
-        "it": "Contrasti (vinti / registrati)"
+        "en": "PPDA: opponent passes / defensive actions",
+        "it": "PPDA: passaggi avversari / azioni difensive"
       },
-      "home": "22 / 22",
-      "away": "27 / 27"
+      "home": "687 / 89",
+      "away": "922 / 74"
     },
     {
       "category": {
@@ -1231,8 +1207,8 @@
         "it": "Difesa"
       },
       "name": {
-        "en": "Interceptions (incl. regains of misplaced passes)",
-        "it": "Intercettazioni (incl. recuperi su passaggi sbagliati)"
+        "en": "Interceptions",
+        "it": "Intercetti"
       },
       "home": "117",
       "away": "135"
@@ -1243,11 +1219,11 @@
         "it": "Difesa"
       },
       "name": {
-        "en": "PPDA (opp. passes in their first 60% / def. actions)",
-        "it": "PPDA (passaggi avv. nel loro primo 60% / azioni dif.)"
+        "en": "Clearances",
+        "it": "Spazzate"
       },
-      "home": "7.7 (687 / 89)",
-      "away": "12.5 (922 / 74)"
+      "home": "—",
+      "away": "—"
     },
     {
       "category": {
@@ -1255,71 +1231,47 @@
         "it": "Difesa"
       },
       "name": {
-        "en": "Balls lost (miscontrol / dispossession)",
-        "it": "Palle Perse (controllo errato / sottrazione)"
+        "en": "Recoveries",
+        "it": "Recuperi"
       },
-      "home": "3",
-      "away": "2"
+      "home": "—",
+      "away": "—"
     },
     {
       "category": {
-        "en": "Duels",
-        "it": "Duelli"
+        "en": "Defence",
+        "it": "Difesa"
       },
       "name": {
-        "en": "Aerial duels won / total",
-        "it": "Duelli Aerei Vinti / Totali"
+        "en": "Ground duels won",
+        "it": "Duelli a terra vinti"
       },
-      "home": "16 / 18",
-      "away": "10 / 14"
+      "home": "—",
+      "away": "—"
     },
     {
       "category": {
-        "en": "Goalkeeping",
-        "it": "Portieri"
+        "en": "Defence",
+        "it": "Difesa"
       },
       "name": {
-        "en": "GK saves",
-        "it": "Parate Portiere"
+        "en": "Aerial duels won",
+        "it": "Duelli aerei vinti"
+      },
+      "home": "16 / 18 (88.9%)",
+      "away": "10 / 14 (71.4%)"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Saves",
+        "it": "Parate"
       },
       "home": "4",
       "away": "5"
-    },
-    {
-      "category": {
-        "en": "Goalkeeping",
-        "it": "Portieri"
-      },
-      "name": {
-        "en": "GK goals conceded",
-        "it": "Gol Subiti Portiere"
-      },
-      "home": "1",
-      "away": "3"
-    },
-    {
-      "category": {
-        "en": "Goalkeeping",
-        "it": "Portieri"
-      },
-      "name": {
-        "en": "GK save %",
-        "it": "Percentuale Parate Portiere %"
-      },
-      "home": "80.0",
-      "away": "62.5"
-    },
-    {
-      "category": {
-        "en": "Goalkeeping",
-        "it": "Portieri"
-      },
-      "name": {
-        "en": "GK passes (completed / tagged)",
-        "it": "Passaggi Portiere (riusciti / taggati)"
-      },
-      "home": "42 / 43",
-      "away": "26 / 27"
     }
   ],
   "goalkeepers": [

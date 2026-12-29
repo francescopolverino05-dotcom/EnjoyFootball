@@ -469,203 +469,11 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Penalties",
-        "it": "Rigori"
-      },
-      "home": "1",
-      "away": "2"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shots / on target",
-        "it": "Tiri / in porta"
-      },
-      "home": "13 / 4",
-      "away": "13 / 5"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shot accuracy",
-        "it": "Precisione tiri"
-      },
-      "home": "30.8%",
-      "away": "38.5%"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Shots inside / outside box",
-        "it": "Tiri in / fuori area"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Expected Goals (xG)",
-        "it": "Expected Goals (xG)"
-      },
-      "home": "1.380",
-      "away": "2.820"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "xG per shot",
-        "it": "xG per tiro"
-      },
-      "home": "0.106",
-      "away": "0.217"
-    },
-    {
-      "category": {
-        "en": "General",
-        "it": "Generale"
-      },
-      "name": {
-        "en": "Big chances (xG ≥ 0.25)",
-        "it": "Grand occasioni (xG ≥ 0.25)"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Possession",
-        "it": "Possesso"
-      },
-      "name": {
         "en": "Possession %",
-        "it": "Possesso %"
+        "it": "Possesso palla %"
       },
       "home": "40.8%",
       "away": "59.2%"
-    },
-    {
-      "category": {
-        "en": "Passes",
-        "it": "Passaggi"
-      },
-      "name": {
-        "en": "Passes (completed)",
-        "it": "Passaggi (completati)"
-      },
-      "home": "358 (275), 76.8%",
-      "away": "510 (438), 85.9%"
-    },
-    {
-      "category": {
-        "en": "Passes",
-        "it": "Passaggi"
-      },
-      "name": {
-        "en": "Progressive passes (attempted / completed / %)",
-        "it": "Passaggi progressivi (tentati / completati / %)"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Defence",
-        "it": "Difesa"
-      },
-      "name": {
-        "en": "PPDA (full match)",
-        "it": "PPDA (gara)"
-      },
-      "home": "10.50",
-      "away": "6.94"
-    },
-    {
-      "category": {
-        "en": "Defence",
-        "it": "Difesa"
-      },
-      "name": {
-        "en": "PPDA (opponent passes / defensive actions)",
-        "it": "PPDA (passaggi avversari / azioni difensive)"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Defence",
-        "it": "Difesa"
-      },
-      "name": {
-        "en": "Interceptions",
-        "it": "Intercetti"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Defence",
-        "it": "Difesa"
-      },
-      "name": {
-        "en": "Clearances",
-        "it": "Spazzate"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Defence",
-        "it": "Difesa"
-      },
-      "name": {
-        "en": "Recoveries",
-        "it": "Recuperi"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Duels",
-        "it": "Duelli"
-      },
-      "name": {
-        "en": "Ground duels won",
-        "it": "Duelli a terra vinti"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "Duels",
-        "it": "Duelli"
-      },
-      "name": {
-        "en": "Aerial duels won",
-        "it": "Duelli aerei vinti"
-      },
-      "home": "9 / 14 (64.3%)",
-      "away": "5 / 14 (35.7%)"
     },
     {
       "category": {
@@ -674,7 +482,7 @@
       },
       "name": {
         "en": "Corners",
-        "it": "Calci d’angolo"
+        "it": "Calci d'angolo"
       },
       "home": "5",
       "away": "3"
@@ -697,6 +505,18 @@
         "it": "Generale"
       },
       "name": {
+        "en": "Goal kicks",
+        "it": "Rinvii dal fondo"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "General",
+        "it": "Generale"
+      },
+      "name": {
         "en": "Throw-ins",
         "it": "Rimesse laterali"
       },
@@ -709,8 +529,8 @@
         "it": "Generale"
       },
       "name": {
-        "en": "Fouls",
-        "it": "Falli"
+        "en": "Fouls committed",
+        "it": "Falli commessi"
       },
       "home": "—",
       "away": "—"
@@ -753,84 +573,204 @@
     },
     {
       "category": {
-        "en": "Goalkeeping",
-        "it": "Portieri"
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Shots / on target",
+        "it": "Tiri / in porta"
+      },
+      "home": "13 / 4",
+      "away": "13 / 5"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Shot accuracy",
+        "it": "Precisione tiri"
+      },
+      "home": "30.8%",
+      "away": "38.5%"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Shots inside / outside box",
+        "it": "Tiri in / fuori area"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Expected Goals (xG)",
+        "it": "Expected Goals (xG)"
+      },
+      "home": "1.380",
+      "away": "2.820"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "xG per shot",
+        "it": "xG per tiro"
+      },
+      "home": "0.106",
+      "away": "0.217"
+    },
+    {
+      "category": {
+        "en": "Attack",
+        "it": "Attacco"
+      },
+      "name": {
+        "en": "Big chances (xG ≥ 0.25)",
+        "it": "Grandi occasioni (xG ≥ 0.25)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Passes (completed)",
+        "it": "Passaggi (completati)"
+      },
+      "home": "358 (275)",
+      "away": "510 (438)"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Pass accuracy",
+        "it": "Precisione passaggi"
+      },
+      "home": "76.8%",
+      "away": "85.9%"
+    },
+    {
+      "category": {
+        "en": "Passes",
+        "it": "Passaggi"
+      },
+      "name": {
+        "en": "Progressive Passes (attempted / completed / %)",
+        "it": "Passaggi progressivi (tentati / completati / %)"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA",
+        "it": "PPDA"
+      },
+      "home": "10.50",
+      "away": "6.94"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "PPDA: opponent passes / defensive actions",
+        "it": "PPDA: passaggi avversari / azioni difensive"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Interceptions",
+        "it": "Intercetti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Clearances",
+        "it": "Spazzate"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Recoveries",
+        "it": "Recuperi"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Ground duels won",
+        "it": "Duelli a terra vinti"
+      },
+      "home": "—",
+      "away": "—"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
+      },
+      "name": {
+        "en": "Aerial duels won",
+        "it": "Duelli aerei vinti"
+      },
+      "home": "9 / 14 (64.3%)",
+      "away": "5 / 14 (35.7%)"
+    },
+    {
+      "category": {
+        "en": "Defence",
+        "it": "Difesa"
       },
       "name": {
         "en": "Saves",
         "it": "Parate"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "1st Half",
-        "it": "1° Tempo"
-      },
-      "name": {
-        "en": "Corners",
-        "it": "Calci d’angolo"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "1st Half",
-        "it": "1° Tempo"
-      },
-      "name": {
-        "en": "Offsides",
-        "it": "Fuorigioco"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "1st Half",
-        "it": "1° Tempo"
-      },
-      "name": {
-        "en": "Yellow cards",
-        "it": "Cartellini gialli"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "2nd Half",
-        "it": "2° Tempo"
-      },
-      "name": {
-        "en": "Corners",
-        "it": "Calci d’angolo"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "2nd Half",
-        "it": "2° Tempo"
-      },
-      "name": {
-        "en": "Offsides",
-        "it": "Fuorigioco"
-      },
-      "home": "—",
-      "away": "—"
-    },
-    {
-      "category": {
-        "en": "2nd Half",
-        "it": "2° Tempo"
-      },
-      "name": {
-        "en": "Yellow cards",
-        "it": "Cartellini gialli"
       },
       "home": "—",
       "away": "—"
