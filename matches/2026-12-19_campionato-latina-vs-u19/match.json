@@ -43,7 +43,7 @@
   "goals": [
     {
       "minute": 2,
-      "scorer": "Lieto",
+      "scorer": "Melnyk",
       "teamId": "u19"
     },
     {
@@ -81,8 +81,8 @@
     {
       "minute": 2,
       "label": {
-        "en": "Goal Lieto (0–1)",
-        "it": "Gol Lieto (0–1)"
+        "en": "Goal Melnyk (0–1)",
+        "it": "Gol Melnyk (0–1)"
       },
       "type": "goal",
       "teamId": "u19",
@@ -1932,7 +1932,10 @@
         "teamId": "u19",
         "number": 3,
         "starter": true,
-        "onMinute": 0
+        "onMinute": 0,
+        "goals": [
+          2
+        ]
       },
       {
         "name": "De Stefano",
@@ -1951,9 +1954,6 @@
         "offMinute": 62,
         "yellowCards": [
           null
-        ],
-        "goals": [
-          2
         ]
       },
       {
