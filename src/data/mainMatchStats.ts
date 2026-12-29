@@ -54,6 +54,10 @@ const TEAMSTAT_DUPLICATES: RegExp[] = [
   /^Possession %$/,
   /^PPDA$/,
   /^PPDA \(full match\)$/,
+  /^Possession estimate % \(full match\)$/,
+  /^xG \(estimated, distance\/angle model\)$/,
+  /^PPDA full match$/,
+  /^Shots \(full match\)$/,
 ];
 
 const enName = (n: Localized): string => (typeof n === 'string' ? n : n.en);
@@ -85,7 +89,7 @@ export function applyMainStats(match: MatchData): MatchData {
     const n = enName(s.name);
     if (!TEAMSTAT_DUPLICATES.some((re) => re.test(n))) return true;
     // Hide the tagged duplicate only when the main stats have that value for both teams.
-    const key: Key = /xG/.test(n) ? 'xG' : /^Possession/.test(n) ? 'possessionPct' : 'ppda';
+    const key: Key = /^Shots/.test(n) ? 'shots' : /xG/.test(n) ? 'xG' : /^Possession/.test(n) ? 'possessionPct' : 'ppda';
     return home[key] == null || away[key] == null;
   });
 

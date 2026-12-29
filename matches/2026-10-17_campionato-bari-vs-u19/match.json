@@ -209,6 +209,35 @@
   "formations": [],
   "dynamics": [],
   "teamStats": [],
+  "mainStats": {
+    "panel": "Main Stats",
+    "matchday": 5,
+    "exportedAt": "2026-12-14",
+    "home": {
+      "xP": 1.03,
+      "xG": 0.68,
+      "xGoT": 1.58,
+      "shots": 6.0,
+      "possessionPct": 43.0,
+      "fieldTiltPct": 34.0,
+      "touchesInOppBox": 10.0,
+      "passAccuracyPct": 74.0,
+      "ppda": 6.73,
+      "medianTimeToReleaseSec": 3.45
+    },
+    "away": {
+      "xP": 1.65,
+      "xG": 1.05,
+      "xGoT": 0.92,
+      "shots": 15.0,
+      "possessionPct": 57.0,
+      "fieldTiltPct": 66.0,
+      "touchesInOppBox": 16.0,
+      "passAccuracyPct": 83.0,
+      "ppda": 4.52,
+      "medianTimeToReleaseSec": 3.40
+    }
+  },
   "goalkeepers": [],
   "appearances": {
     "home": [
