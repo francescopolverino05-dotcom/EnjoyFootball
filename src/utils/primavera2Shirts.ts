@@ -148,12 +148,36 @@ export function shirtNumberForPrimavera2Role(
   teamId?: string | null
 ): number | null {
   if (!role) return null;
-  const teamMap = teamId ? PRIMAVERA2_TEAM_POSITION_SHIRT[teamId] : undefined;
+  const systemKey = system?.trim().replace(/–/g, '-');
+  const teamMap =
+    teamId === 'cosenza' && (systemKey === '3-4-3' || systemKey === '1-3-4-3')
+      ? COSENZA_343_POSITION_SHIRT
+      : teamId
+        ? PRIMAVERA2_TEAM_POSITION_SHIRT[teamId]
+        : undefined;
   const map = isPrimavera24312System(system)
     ? PRIMAVERA2_4312_POSITION_SHIRT
     : teamMap ?? PRIMAVERA2_POSITION_SHIRT;
   return map[role.trim().toUpperCase()] ?? null;
 }
+
+/**
+ * Cosenza's 3-4-3 (vs Palermo, 19 Dec 2026) uses different positions for some
+ * shirt numbers than its usual 5-3-2. Other Cosenza formations keep the default map.
+ */
+export const COSENZA_343_POSITION_SHIRT: Record<string, number> = {
+  GK: 1,
+  RCB: 5,
+  CB: 6,
+  LCB: 2,
+  RWB: 3,
+  LWB: 7,
+  RCM: 4,
+  LCM: 8,
+  RW: 10,
+  LW: 11,
+  ST: 9,
+};
 
 /** Replace XI/starter numbers with the P2 position map (0 = unmapped / blank). */
 export function applyPrimavera2PitchNumbers(

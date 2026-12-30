@@ -1898,7 +1898,7 @@ export const cosenzaOpponent: OppositionOpponent = {
         "en": "vs Palermo (0–0)",
         "it": "vs Palermo (0–0)"
       },
-      "system": "5-3-2",
+      "system": "3-4-3",
       "players": [
         {
           "number": 1,
@@ -1906,7 +1906,7 @@ export const cosenzaOpponent: OppositionOpponent = {
           "role": "GK",
           "teamId": "cosenza",
           "isGk": true,
-          "top": "10%",
+          "top": "8%",
           "left": "50%"
         },
         {
@@ -1914,7 +1914,7 @@ export const cosenzaOpponent: OppositionOpponent = {
           "name": "Cuconato",
           "role": "RWB",
           "teamId": "cosenza",
-          "top": "34%",
+          "top": "46%",
           "left": "10%"
         },
         {
@@ -1923,12 +1923,12 @@ export const cosenzaOpponent: OppositionOpponent = {
           "role": "RCB",
           "teamId": "cosenza",
           "top": "24%",
-          "left": "30%"
+          "left": "28%"
         },
         {
           "number": 6,
           "name": "Ziccarelli",
-          "role": "CCB",
+          "role": "CB",
           "teamId": "cosenza",
           "top": "22%",
           "left": "50%"
@@ -1939,60 +1939,60 @@ export const cosenzaOpponent: OppositionOpponent = {
           "role": "LCB",
           "teamId": "cosenza",
           "top": "24%",
-          "left": "70%"
+          "left": "72%"
         },
         {
           "number": 7,
           "name": "Carbone",
           "role": "LWB",
           "teamId": "cosenza",
-          "top": "34%",
+          "top": "46%",
           "left": "90%"
         },
         {
           "number": 11,
           "name": "Popescu",
-          "role": "RCM",
+          "role": "LW",
           "teamId": "cosenza",
-          "top": "56%",
-          "left": "30%"
+          "top": "70%",
+          "left": "80%"
         },
         {
           "number": 4,
           "name": "Cotroneo",
-          "role": "CDM",
+          "role": "RCM",
           "teamId": "cosenza",
-          "top": "44%",
-          "left": "50%"
+          "top": "46%",
+          "left": "38%"
         },
         {
           "number": 8,
           "name": "Tedeschi",
           "role": "LCM",
           "teamId": "cosenza",
-          "top": "56%",
-          "left": "70%"
+          "top": "46%",
+          "left": "62%"
         },
         {
           "number": 9,
           "name": "Balsamo",
-          "role": "RST",
+          "role": "ST",
           "teamId": "cosenza",
-          "top": "78%",
-          "left": "40%"
+          "top": "80%",
+          "left": "50%"
         },
         {
           "number": 10,
           "name": "Mazzulla",
-          "role": "LST",
+          "role": "RW",
           "teamId": "cosenza",
-          "top": "78%",
-          "left": "60%"
+          "top": "70%",
+          "left": "20%"
         }
       ],
       "notes": {
-        "en": "Primavera 2 MD13, 19 Dec 2026, away, Palermo 0–0 Cosenza (HT 0–0), 13:30 at Centro sportivo A. Cardinale, Capaci (official distinta). Coach Fabio Carotenuto. Yellow card: Bonofiglio 17′ 2nd half (62′). Corners: Palermo 4, Cosenza 4. 5-3-2 (Cosenza numbering): Rantuccio 1; Cuconato 3, Bonofiglio 5 (C), Ziccarelli 6, Mazza 2, Carbone 7; Popescu 11, Cotroneo 4, Tedeschi 8; Balsamo 9, Mazzulla 10 (VC). Subs: Grande for Tedeschi 12′ st (57′), Caruso for Popescu 20′ st (65′), Guarneri for Balsamo 37′ st (82′), Lisi for Mazzulla 37′ st (82′).",
-        "it": "Primavera 2 gior. 13, 19 dic 2026, trasferta, Palermo 0–0 Cosenza (intervallo 0–0), ore 13:30 al Centro sportivo A. Cardinale di Capaci (distinta ufficiale). Allenatore Fabio Carotenuto. Ammonito: Bonofiglio 17′ st (62′). Angoli: Palermo 4, Cosenza 4. 5-3-2 (numerazione Cosenza): Rantuccio 1; Cuconato 3, Bonofiglio 5 (C), Ziccarelli 6, Mazza 2, Carbone 7; Popescu 11, Cotroneo 4, Tedeschi 8; Balsamo 9, Mazzulla 10 (VC). Sostituzioni: Grande per Tedeschi 12′ st (57′), Caruso per Popescu 20′ st (65′), Guarneri per Balsamo 37′ st (82′), Lisi per Mazzulla 37′ st (82′)."
+        "en": "Primavera 2 MD13, 19 Dec 2026, away, Palermo 0–0 Cosenza (HT 0–0), 13:30 at Centro sportivo A. Cardinale, Capaci (official distinta). Coach Fabio Carotenuto. Yellow card: Bonofiglio 17′ 2nd half (62′). Corners: Palermo 4, Cosenza 4. 3-4-3 (Cosenza numbering): Rantuccio 1; Bonofiglio 5 (C), Ziccarelli 6, Mazza 2; Cuconato 3, Cotroneo 4, Tedeschi 8, Carbone 7; Mazzulla 10 (VC), Balsamo 9, Popescu 11. Subs: Grande for Tedeschi 12′ st (57′), Caruso for Popescu 20′ st (65′), Guarneri for Balsamo 37′ st (82′), Lisi for Mazzulla 37′ st (82′).",
+        "it": "Primavera 2 gior. 13, 19 dic 2026, trasferta, Palermo 0–0 Cosenza (intervallo 0–0), ore 13:30 al Centro sportivo A. Cardinale di Capaci (distinta ufficiale). Allenatore Fabio Carotenuto. Ammonito: Bonofiglio 17′ st (62′). Angoli: Palermo 4, Cosenza 4. 3-4-3 (numerazione Cosenza): Rantuccio 1; Bonofiglio 5 (C), Ziccarelli 6, Mazza 2; Cuconato 3, Cotroneo 4, Tedeschi 8, Carbone 7; Mazzulla 10 (VC), Balsamo 9, Popescu 11. Sostituzioni: Grande per Tedeschi 12′ st (57′), Caruso per Popescu 20′ st (65′), Guarneri per Balsamo 37′ st (82′), Lisi per Mazzulla 37′ st (82′)."
       },
       "subs": [
         {
@@ -2005,19 +2005,19 @@ export const cosenzaOpponent: OppositionOpponent = {
           "playerIn": "Caruso",
           "playerOut": "Popescu",
           "minute": "65′",
-          "role": "RCM"
+          "role": "LW"
         },
         {
           "playerIn": "Guarneri",
           "playerOut": "Balsamo",
           "minute": "82′",
-          "role": "RST"
+          "role": "ST"
         },
         {
           "playerIn": "Lisi",
           "playerOut": "Mazzulla",
           "minute": "82′",
-          "role": "LST"
+          "role": "RW"
         }
       ]
     },
