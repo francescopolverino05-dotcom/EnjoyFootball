@@ -87,7 +87,14 @@ export default function OpponentPage() {
     tabFromQuery === 'setPieces' || tabFromQuery === 'gk' ? tabFromQuery : 'formation',
   );
   const [activeGroups, setActiveGroups] = useState<Set<OppositionClipGroupId>>(
-    () => new Set<OppositionClipGroupId>(['attack'])
+    () => {
+      // Open on the first group that has clips (many opponents only have set pieces).
+      const available = new Set(
+        (opponent?.clips ?? []).map((clip) => oppositionClipGroupFor(clip.section))
+      );
+      const first = OPPOSITION_CLIP_GROUP_IDS.find((id) => available.has(id));
+      return new Set<OppositionClipGroupId>([first ?? 'attack']);
+    }
   );
   const [gkStrikerId, setGkStrikerId] = useState<string | null>(null);
   const today = todayIsoDate();

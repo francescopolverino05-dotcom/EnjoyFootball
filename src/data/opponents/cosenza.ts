@@ -350,7 +350,1448 @@ export const cosenzaOpponent: OppositionOpponent = {
       "dateOfBirth": "2010-01-20"
     }
   ],
-  "clips": [],
+  "clips": [
+    {
+      "id": "cosenza-sp-attackingcorners-1258758594",
+      "title": {
+        "en": "Corner 1",
+        "it": "Angolo 1"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Ascoli · 15:04",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Ascoli · 15:04"
+      },
+      "videoFile": "https://vimeo.com/1258758594/20fed906ac",
+      "section": "attacking-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingcorners-1258757093",
+      "title": {
+        "en": "Corner 2",
+        "it": "Angolo 2"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 37'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 37'"
+      },
+      "videoFile": "https://vimeo.com/1258757093/bc2c3c9bd7",
+      "section": "attacking-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingcorners-1258757090",
+      "title": {
+        "en": "Corner 3",
+        "it": "Angolo 3"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 45'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 45'"
+      },
+      "videoFile": "https://vimeo.com/1258757090/bc760c7554",
+      "section": "attacking-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingcorners-1258757089",
+      "title": {
+        "en": "Corner 4",
+        "it": "Angolo 4"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 48'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 48'"
+      },
+      "videoFile": "https://vimeo.com/1258757089/5192f106f7",
+      "section": "attacking-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258758508",
+      "title": {
+        "en": "Free kick 1 · Direct shot, taker #10",
+        "it": "Punizione 1 · Tiro diretto, battitore n. 10"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Ascoli · 1:22 · Direct shot, taker #10",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Ascoli · 1:22 · Tiro diretto, battitore n. 10"
+      },
+      "videoFile": "https://vimeo.com/1258758508/20051959ae",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258758509",
+      "title": {
+        "en": "Free kick 2",
+        "it": "Punizione 2"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Ascoli · 14:36",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Ascoli · 14:36"
+      },
+      "videoFile": "https://vimeo.com/1258758509/b18e719875",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757128",
+      "title": {
+        "en": "Free kick 3",
+        "it": "Punizione 3"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Perugia · 11'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Perugia · 11'"
+      },
+      "videoFile": "https://vimeo.com/1258757128/8e0c37f7e1",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757129",
+      "title": {
+        "en": "Free kick 4",
+        "it": "Punizione 4"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Perugia · 16'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Perugia · 16'"
+      },
+      "videoFile": "https://vimeo.com/1258757129/bc16022b65",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757148",
+      "title": {
+        "en": "Free kick 5",
+        "it": "Punizione 5"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Perugia · 25'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Perugia · 25'"
+      },
+      "videoFile": "https://vimeo.com/1258757148/6917eb6e1c",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757152",
+      "title": {
+        "en": "Free kick 6",
+        "it": "Punizione 6"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Perugia · 38'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Perugia · 38'"
+      },
+      "videoFile": "https://vimeo.com/1258757152/5e1fddefbf",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757149",
+      "title": {
+        "en": "Free kick 7",
+        "it": "Punizione 7"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Perugia · 56'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Perugia · 56'"
+      },
+      "videoFile": "https://vimeo.com/1258757149/d666a64cbf",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757150",
+      "title": {
+        "en": "Free kick 8",
+        "it": "Punizione 8"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Perugia · 57'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Perugia · 57'"
+      },
+      "videoFile": "https://vimeo.com/1258757150/81bf4072f8",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757186",
+      "title": {
+        "en": "Free kick 9",
+        "it": "Punizione 9"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Perugia · 86'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Perugia · 86'"
+      },
+      "videoFile": "https://vimeo.com/1258757186/00455a329f",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757038",
+      "title": {
+        "en": "Free kick 10",
+        "it": "Punizione 10"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 3'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 3'"
+      },
+      "videoFile": "https://vimeo.com/1258757038/0316956dce",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757036",
+      "title": {
+        "en": "Free kick 11",
+        "it": "Punizione 11"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 9'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 9'"
+      },
+      "videoFile": "https://vimeo.com/1258757036/ac890af0e4",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757035",
+      "title": {
+        "en": "Free kick 12",
+        "it": "Punizione 12"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 10'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 10'"
+      },
+      "videoFile": "https://vimeo.com/1258757035/cccf4de59b",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757034",
+      "title": {
+        "en": "Free kick 13",
+        "it": "Punizione 13"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 14'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 14'"
+      },
+      "videoFile": "https://vimeo.com/1258757034/e043d69e02",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757091",
+      "title": {
+        "en": "Free kick 14",
+        "it": "Punizione 14"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 52'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 52'"
+      },
+      "videoFile": "https://vimeo.com/1258757091/74e481195d",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757127",
+      "title": {
+        "en": "Free kick 15",
+        "it": "Punizione 15"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 76'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 76'"
+      },
+      "videoFile": "https://vimeo.com/1258757127/39aab8f127",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-attackingfreekicks-1258757130",
+      "title": {
+        "en": "Free kick 16",
+        "it": "Punizione 16"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Palermo · 86'",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Palermo · 86'"
+      },
+      "videoFile": "https://vimeo.com/1258757130/073a008af4",
+      "section": "attacking-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758137",
+      "title": {
+        "en": "Defending corner 1",
+        "it": "Angolo subito 1"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 16:55",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 16:55"
+      },
+      "videoFile": "https://vimeo.com/1258758137/e876cf35bf",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758140",
+      "title": {
+        "en": "Defending corner 2",
+        "it": "Angolo subito 2"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 25:59",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 25:59"
+      },
+      "videoFile": "https://vimeo.com/1258758140/35b46f1861",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758142",
+      "title": {
+        "en": "Defending corner 3",
+        "it": "Angolo subito 3"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 32:02",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 32:02"
+      },
+      "videoFile": "https://vimeo.com/1258758142/4d3fd161bd",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758141",
+      "title": {
+        "en": "Defending corner 4",
+        "it": "Angolo subito 4"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 44:26",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 44:26"
+      },
+      "videoFile": "https://vimeo.com/1258758141/9d91dfa24d",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758243",
+      "title": {
+        "en": "Defending corner 5",
+        "it": "Angolo subito 5"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 65:08",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 65:08"
+      },
+      "videoFile": "https://vimeo.com/1258758243/811ff97c18",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758246",
+      "title": {
+        "en": "Defending corner 6",
+        "it": "Angolo subito 6"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 67:01",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 67:01"
+      },
+      "videoFile": "https://vimeo.com/1258758246/ad700522e9",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758248",
+      "title": {
+        "en": "Defending corner 7",
+        "it": "Angolo subito 7"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 70:17",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 70:17"
+      },
+      "videoFile": "https://vimeo.com/1258758248/65841f284b",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758247",
+      "title": {
+        "en": "Defending corner 8",
+        "it": "Angolo subito 8"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 73:46",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 73:46"
+      },
+      "videoFile": "https://vimeo.com/1258758247/82c653e798",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258758344",
+      "title": {
+        "en": "Defending corner 9",
+        "it": "Angolo subito 9"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 83:34",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 83:34"
+      },
+      "videoFile": "https://vimeo.com/1258758344/283c330daf",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757718",
+      "title": {
+        "en": "Defending corner 10",
+        "it": "Angolo subito 10"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 6'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 6'"
+      },
+      "videoFile": "https://vimeo.com/1258757718/0fd8913a2f",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757716",
+      "title": {
+        "en": "Defending corner 11",
+        "it": "Angolo subito 11"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 13'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 13'"
+      },
+      "videoFile": "https://vimeo.com/1258757716/353de8b449",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757735",
+      "title": {
+        "en": "Defending corner 12",
+        "it": "Angolo subito 12"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 23'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 23'"
+      },
+      "videoFile": "https://vimeo.com/1258757735/ca06b5430c",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757734",
+      "title": {
+        "en": "Defending corner 13",
+        "it": "Angolo subito 13"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 26'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 26'"
+      },
+      "videoFile": "https://vimeo.com/1258757734/824e98a874",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757756",
+      "title": {
+        "en": "Defending corner 14",
+        "it": "Angolo subito 14"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 44'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 44'"
+      },
+      "videoFile": "https://vimeo.com/1258757756/deb2eb44a3",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757843",
+      "title": {
+        "en": "Defending corner 15",
+        "it": "Angolo subito 15"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 89'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 89'"
+      },
+      "videoFile": "https://vimeo.com/1258757843/8f0e539815",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757323",
+      "title": {
+        "en": "Defending corner 16",
+        "it": "Angolo subito 16"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 13'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 13'"
+      },
+      "videoFile": "https://vimeo.com/1258757323/7702f7c500",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757407",
+      "title": {
+        "en": "Defending corner 17",
+        "it": "Angolo subito 17"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 28'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 28'"
+      },
+      "videoFile": "https://vimeo.com/1258757407/1a07a49324",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757406",
+      "title": {
+        "en": "Defending corner 18",
+        "it": "Angolo subito 18"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 33'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 33'"
+      },
+      "videoFile": "https://vimeo.com/1258757406/d110042ba6",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757521",
+      "title": {
+        "en": "Defending corner 19",
+        "it": "Angolo subito 19"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 40'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 40'"
+      },
+      "videoFile": "https://vimeo.com/1258757521/8ac5c19065",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757527",
+      "title": {
+        "en": "Defending corner 20",
+        "it": "Angolo subito 20"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 56'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 56'"
+      },
+      "videoFile": "https://vimeo.com/1258757527/1a18769f39",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingcorners-1258757888",
+      "title": {
+        "en": "Defending corner 21",
+        "it": "Angolo subito 21"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi"
+      },
+      "videoFile": "https://vimeo.com/1258757888/1f334e4614",
+      "section": "defending-corners",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258758346",
+      "title": {
+        "en": "Defending free kick 1",
+        "it": "Punizione subita 1"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 31:29",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 31:29"
+      },
+      "videoFile": "https://vimeo.com/1258758346/13ec95913f",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258758377",
+      "title": {
+        "en": "Defending free kick 2",
+        "it": "Punizione subita 2"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 33:15",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 33:15"
+      },
+      "videoFile": "https://vimeo.com/1258758377/1cb8423da6",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258758389",
+      "title": {
+        "en": "Defending free kick 3",
+        "it": "Punizione subita 3"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 71:20",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 71:20"
+      },
+      "videoFile": "https://vimeo.com/1258758389/3e76211b70",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258758404",
+      "title": {
+        "en": "Defending free kick 4",
+        "it": "Punizione subita 4"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 85:50",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 85:50"
+      },
+      "videoFile": "https://vimeo.com/1258758404/0c1202ee03",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757717",
+      "title": {
+        "en": "Defending free kick 5",
+        "it": "Punizione subita 5"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 4'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 4'"
+      },
+      "videoFile": "https://vimeo.com/1258757717/dccd78245b",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757733",
+      "title": {
+        "en": "Defending free kick 6",
+        "it": "Punizione subita 6"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 31'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 31'"
+      },
+      "videoFile": "https://vimeo.com/1258757733/e8c010ee49",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757762",
+      "title": {
+        "en": "Defending free kick 7",
+        "it": "Punizione subita 7"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 53'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 53'"
+      },
+      "videoFile": "https://vimeo.com/1258757762/f478cd1bb5",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757771",
+      "title": {
+        "en": "Defending free kick 8",
+        "it": "Punizione subita 8"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 73'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 73'"
+      },
+      "videoFile": "https://vimeo.com/1258757771/562ab154b6",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757804",
+      "title": {
+        "en": "Defending free kick 9",
+        "it": "Punizione subita 9"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 80'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 80'"
+      },
+      "videoFile": "https://vimeo.com/1258757804/bfa1fc6290",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757811",
+      "title": {
+        "en": "Defending free kick 10",
+        "it": "Punizione subita 10"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 89'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 89'"
+      },
+      "videoFile": "https://vimeo.com/1258757811/4c13ead704",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757859",
+      "title": {
+        "en": "Defending free kick 11",
+        "it": "Punizione subita 11"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 92'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 92'"
+      },
+      "videoFile": "https://vimeo.com/1258757859/b5df9f777a",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757325",
+      "title": {
+        "en": "Defending free kick 12",
+        "it": "Punizione subita 12"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 6'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 6'"
+      },
+      "videoFile": "https://vimeo.com/1258757325/f0661a8214",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757324",
+      "title": {
+        "en": "Defending free kick 13",
+        "it": "Punizione subita 13"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 12'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 12'"
+      },
+      "videoFile": "https://vimeo.com/1258757324/9c816fa9b2",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757326",
+      "title": {
+        "en": "Defending free kick 14",
+        "it": "Punizione subita 14"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 15'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 15'"
+      },
+      "videoFile": "https://vimeo.com/1258757326/eaeab4ee32",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757405",
+      "title": {
+        "en": "Defending free kick 15",
+        "it": "Punizione subita 15"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 28'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 28'"
+      },
+      "videoFile": "https://vimeo.com/1258757405/0ee196b5da",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757522",
+      "title": {
+        "en": "Defending free kick 16",
+        "it": "Punizione subita 16"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 48'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 48'"
+      },
+      "videoFile": "https://vimeo.com/1258757522/e4bfca1595",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757607",
+      "title": {
+        "en": "Defending free kick 17",
+        "it": "Punizione subita 17"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 59'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 59'"
+      },
+      "videoFile": "https://vimeo.com/1258757607/5c98605543",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757608",
+      "title": {
+        "en": "Defending free kick 18",
+        "it": "Punizione subita 18"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 63'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 63'"
+      },
+      "videoFile": "https://vimeo.com/1258757608/a55a2435b5",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757609",
+      "title": {
+        "en": "Defending free kick 19",
+        "it": "Punizione subita 19"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 73'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 73'"
+      },
+      "videoFile": "https://vimeo.com/1258757609/89aa936720",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757681",
+      "title": {
+        "en": "Defending free kick 20",
+        "it": "Punizione subita 20"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 78'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 78'"
+      },
+      "videoFile": "https://vimeo.com/1258757681/c8872ed5d5",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757680",
+      "title": {
+        "en": "Defending free kick 21",
+        "it": "Punizione subita 21"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 80'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 80'"
+      },
+      "videoFile": "https://vimeo.com/1258757680/427716537c",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757858",
+      "title": {
+        "en": "Defending free kick 22",
+        "it": "Punizione subita 22"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi"
+      },
+      "videoFile": "https://vimeo.com/1258757858/d170e7f1fb",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757862",
+      "title": {
+        "en": "Defending free kick 23",
+        "it": "Punizione subita 23"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi"
+      },
+      "videoFile": "https://vimeo.com/1258757862/0122a08c08",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-defendingfreekicks-1258757884",
+      "title": {
+        "en": "Defending free kick 24",
+        "it": "Punizione subita 24"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi"
+      },
+      "videoFile": "https://vimeo.com/1258757884/7e38a86c4c",
+      "section": "defending-free-kicks",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-kickoffs-1258758557",
+      "title": {
+        "en": "Kickoff 1",
+        "it": "Calcio d'inizio 1"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Ascoli · 46:09",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Ascoli · 46:09"
+      },
+      "videoFile": "https://vimeo.com/1258758557/99ea643f55",
+      "section": "kickoffs",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-kickoffs-1258758558",
+      "title": {
+        "en": "Kickoff 2",
+        "it": "Calcio d'inizio 2"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Offensivi · vs Ascoli · 67:54",
+        "it": "Palle inattive Cosenza · Vimeo Offensivi · vs Ascoli · 67:54"
+      },
+      "videoFile": "https://vimeo.com/1258758558/e89c027481",
+      "section": "kickoffs",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-kickoffs-1258758345",
+      "title": {
+        "en": "Defending kickoff 1",
+        "it": "Calcio d'inizio subito 1"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 0:00",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 0:00"
+      },
+      "videoFile": "https://vimeo.com/1258758345/e27392c23e",
+      "section": "kickoffs",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-kickoffs-1258758347",
+      "title": {
+        "en": "Defending kickoff 2",
+        "it": "Calcio d'inizio subito 2"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Ascoli · 50:19",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Ascoli · 50:19"
+      },
+      "videoFile": "https://vimeo.com/1258758347/cd571b66c0",
+      "section": "kickoffs",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757715",
+      "title": {
+        "en": "Defending set piece 1",
+        "it": "Palla inattiva subita 1"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 20'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 20'"
+      },
+      "videoFile": "https://vimeo.com/1258757715/1d6b52a92b",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757736",
+      "title": {
+        "en": "Defending set piece 2",
+        "it": "Palla inattiva subita 2"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 38'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 38'"
+      },
+      "videoFile": "https://vimeo.com/1258757736/7adf942af5",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757763",
+      "title": {
+        "en": "Defending set piece 3",
+        "it": "Palla inattiva subita 3"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 46'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 46'"
+      },
+      "videoFile": "https://vimeo.com/1258757763/b3e8395aef",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757801",
+      "title": {
+        "en": "Defending set piece 4",
+        "it": "Palla inattiva subita 4"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 73'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 73'"
+      },
+      "videoFile": "https://vimeo.com/1258757801/2ee76b4aa6",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757805",
+      "title": {
+        "en": "Defending set piece 5",
+        "it": "Palla inattiva subita 5"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Perugia · 78'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Perugia · 78'"
+      },
+      "videoFile": "https://vimeo.com/1258757805/69297bc18c",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757408",
+      "title": {
+        "en": "Defending set piece 6",
+        "it": "Palla inattiva subita 6"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 39'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 39'"
+      },
+      "videoFile": "https://vimeo.com/1258757408/ddb57bc27a",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757526",
+      "title": {
+        "en": "Defending set piece 7",
+        "it": "Palla inattiva subita 7"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 54'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 54'"
+      },
+      "videoFile": "https://vimeo.com/1258757526/69caf88dc4",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757606",
+      "title": {
+        "en": "Defending set piece 8",
+        "it": "Palla inattiva subita 8"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 64'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 64'"
+      },
+      "videoFile": "https://vimeo.com/1258757606/86267f44a0",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757679",
+      "title": {
+        "en": "Defending set piece 9",
+        "it": "Palla inattiva subita 9"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 76'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 76'"
+      },
+      "videoFile": "https://vimeo.com/1258757679/acd1966fc3",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757678",
+      "title": {
+        "en": "Defending set piece 10",
+        "it": "Palla inattiva subita 10"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi · vs Palermo · 77'",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi · vs Palermo · 77'"
+      },
+      "videoFile": "https://vimeo.com/1258757678/8de9fca362",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    },
+    {
+      "id": "cosenza-sp-set-piece-1258757887",
+      "title": {
+        "en": "Defending set piece 11",
+        "it": "Palla inattiva subita 11"
+      },
+      "comments": {
+        "en": "Cosenza set pieces · Vimeo Difensivi",
+        "it": "Palle inattive Cosenza · Vimeo Difensivi"
+      },
+      "videoFile": "https://vimeo.com/1258757887/06d223b7af",
+      "section": "set-piece",
+      "tags": [
+        "vimeo",
+        "opposition",
+        "set-piece"
+      ]
+    }
+  ],
   "gkStrikers": [],
   "fixturePacks": {
     "2027-01-09_campionato-cosenza-vs-u19": {
